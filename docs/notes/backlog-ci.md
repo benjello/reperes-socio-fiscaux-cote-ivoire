@@ -33,3 +33,11 @@
 - Registre des sources (`sources/registre.yml`) et catalogue de séries (`catalog.yml`) — non montés
   dans cette première preuve.
 - Pages suivantes : TVA et droits de douane (TEC CEDEAO), séries macro (PIB, TOFE) via EDEN.
+
+## Modèle openfisca-cote-d-ivoire en retard sur la loi (2026-11-30)
+La page IR utilise le barème ITS 2024 (ordonnance 2023-719, 6 tranches mensuelles 0/16/21/24/28/32 %).
+Le modèle `openfisca-cote-d-ivoire` porte encore l'ancien **IGR** (paramètre `impot_revenu.bareme`,
+date 1950-01-01, 8 tranches 0/9/13/16,7/20/26/31/37,5 %, seuils annuels 300 000→10 106 000) : il
+**ne reflète pas la réforme 2024**. À faire (modéliste) : dater/sourcer le nouveau barème ITS dans
+le modèle (année de revenu 2024, ordonnance 2023-719, J.O. CI). Modèle non ajouté en dépendance ici
+(obsolète + openfisca-core<35). La page reste la source à jour, d'après la loi.
