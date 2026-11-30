@@ -1,0 +1,28 @@
+# Repères socio-fiscaux de la Côte d'Ivoire {.unnumbered}
+
+::: {.callout-tip appearance="simple"}
+Ces repères documentent, dispositif par dispositif, la fiscalité de la Côte d'Ivoire : son
+**histoire**, les **textes** qui la régissent — chacun rattaché à sa source —, et les **chiffres**
+quand des barèmes existent.
+:::
+
+Chaque affirmation renvoie au texte ou à la source qui la fonde, pour que le lecteur puisse la
+vérifier. Les dispositifs sont présentés dans leur durée : les périodes de stabilité (continuités)
+et les changements (ruptures), datés et rattachés à leur texte.
+
+## Ce que couvrent ces repères
+
+- **[L'impôt sur le revenu](impot-revenu.html)** — le barème progressif de l'impôt sur les
+  traitements et salaires (ITS), issu de la réforme de 2024 qui a fusionné trois anciens impôts
+  cédulaires, et son héritage.
+
+## Périmètre {.unnumbered}
+
+Ce volume traite, à ce stade, l'**imposition des salaires**. Les autres impôts directs, la fiscalité
+indirecte (TVA, droits de douane) et les séries macro-économiques feront l'objet de pages
+ultérieures.
+
+## En savoir plus {.unnumbered}
+
+- [Comment ces repères sont constitués](comment-constitue.html)
+- [Glossaire](_glossaire.html)

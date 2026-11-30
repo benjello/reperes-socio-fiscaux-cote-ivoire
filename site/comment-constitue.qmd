@@ -1,0 +1,23 @@
+# Comment ces repères sont constitués {.unnumbered}
+
+## Les sources
+
+Les textes de loi sont lus dans les ordonnances, lois de finances et leurs annexes fiscales, et dans
+les éditions officielles du Code général des impôts. **Chaque affirmation renvoie au texte qui la
+fonde**, pour que le lecteur puisse la vérifier lui-même. Les barèmes sont saisis d'après ces textes
+et les publications de la Direction générale des impôts, citées avec leur source. On distingue
+toujours ce qui est **vérifié** de ce qui reste **à reconstituer**.
+
+## La datation : continuités et ruptures
+
+Chaque dispositif est présenté **dans sa durée**, et non comme un état figé. On y lit les périodes
+où la règle ne change pas (continuités) et les changements (ruptures), datés et rattachés au texte
+qui les introduit — ordonnance, loi de finances, article du Code. On remonte aussi loin que les
+textes le permettent, l'époque coloniale comprise ; ce qui n'a pu être établi est signalé comme
+**à reconstituer**, jamais inventé.
+
+## Les barèmes chiffrés
+
+Les barèmes ne sont pas commentés hors de leur texte : ils sont saisis d'après la loi et rattachés à
+leur source. Un barème n'est jamais prolongé ni comparé à travers une rupture sans que celle-ci soit
+dite — en particulier, la réforme de 2024 crée une rupture nette avec le régime cédulaire antérieur.

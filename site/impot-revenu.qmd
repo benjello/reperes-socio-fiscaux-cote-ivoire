@@ -1,0 +1,134 @@
+# L'impôt sur le revenu {#sec-ir}
+
+En Côte d'Ivoire, les salaires, pensions et rentes viagères sont frappés depuis 2024 par un impôt
+unique et progressif : l'**impôt sur les traitements, salaires, pensions et rentes viagères**
+([ITS](#g-its)). Il est calculé par un **barème mensuel par tranches**, puis réduit d'une
+[réduction d'impôt pour charges de famille](#g-ricf). Les taux marginal et moyen sont calculés par
+tranche.
+
+```{python}
+#| echo: false
+# Pas de modèle de calcul : le barème est saisi d'après les textes (ordonnance n° 2023-719,
+# article 119 bis du CGI). Mensuel, en FCFA.
+from socle import bareme as bar
+
+bareme_its = [
+    (0, 0.0),
+    (75_000, 0.16),
+    (240_000, 0.21),
+    (800_000, 0.24),
+    (2_400_000, 0.28),
+    (8_000_000, 0.32),
+]
+```
+
+## Avant la réforme : trois impôts cédulaires superposés
+
+Jusqu'aux revenus de 2023, les salaires ivoiriens supportaient **trois
+[impôts cédulaires](#g-impot-cedulaire) distincts**, codifiés au Code général des impôts : l'impôt
+sur salaire (IS), la contribution nationale (CN) et l'[impôt général sur le revenu](#g-igr) (IGR).
+L'IGR était calculé sur un système de parts, le [quotient familial](#g-quotient-familial), et la
+base salariale bénéficiait d'un abattement général de 20 % [@deloitte2024ci]. Cette architecture
+cédulaire est l'héritière du modèle français, introduit dans l'empire colonial — la Côte d'Ivoire
+relevant alors de l'Afrique occidentale française.
+
+::: {.callout-note title="À reconstituer via les Journaux officiels"}
+Les barèmes détaillés des trois cédules (IS, CN, IGR) et les lois qui les ont modifiés entre
+**1960 et 2023**, ainsi que les textes fiscaux de l'**époque coloniale (AOF)**, n'ont pas été
+retrouvés en ligne. Ils restent à reconstituer dans les **Journaux officiels de la République de
+Côte d'Ivoire** et de l'AOF.
+:::
+
+## Le barème progressif (depuis 2024)
+
+L'ordonnance n° 2023-719 du 13 septembre 2023 a **fusionné les trois impôts cédulaires** en un
+impôt unique, l'ITS, entré en vigueur avec la loi de finances pour 2024 [@ci2023ord719;
+@deloitte2024ci]. Le barème est **mensuel** et comporte **six tranches**, de 0 % à 32 %. Le bloc
+ci-dessous présente, en onglets, le **graphique** des taux, les **données** du barème, les
+**sources** et la **base législative**.
+
+```{python}
+#| output: asis
+from socle import quarto
+from IPython.display import Markdown
+
+fig = bar.figure({"barème ITS (2024)": bareme_its}, assiette_max=10_000_000, unite="FCFA")
+table_md = bar.tranches_markdown(bareme_its, unite="FCFA")
+sources_md = (
+    "- Barème : article 119 bis du Code général des impôts, issu de l'ordonnance "
+    "n° 2023-719 du 13 septembre 2023.\n"
+    "- Tranches mensuelles reproduites dans le document *Impôts et taxes en Côte d'Ivoire* "
+    "de la Direction générale des impôts."
+)
+base_md = (
+    "- **Ordonnance n° 2023-719 du 13 septembre 2023** portant réforme des impôts sur les "
+    "traitements et salaires (barème progressif, article 119 bis du CGI).\n"
+    "- **Loi de finances n° 2023-1000 du 18 décembre 2023** (Budget 2024) et son annexe fiscale : "
+    "entrée en vigueur de la réforme."
+)
+Markdown(quarto.figure_tabs(
+    fig, table_md, slug="ir-bareme",
+    caption="Taux marginal et taux moyen de l'ITS sur le revenu mensuel, Côte d'Ivoire",
+    sources_md=sources_md, base_md=base_md,
+    note_lecture="Taux marginal en escalier, taux moyen en courbe, sur le revenu mensuel imposable "
+                 "jusqu'à 10 M FCFA.",
+))
+```
+
+### Quelques montants
+
+Le @tbl-ir-exemples applique le barème mensuel à des revenus imposables donnés (avant réduction pour
+charges de famille).
+
+```{python}
+#| label: tbl-ir-exemples
+#| tbl-cap: "Impôt mensuel dû selon le revenu mensuel imposable (barème 2024)"
+#| output: asis
+revenus = [100_000, 300_000, 600_000, 1_200_000, 3_000_000, 9_000_000]
+lignes = ["| Revenu mensuel imposable (FCFA) | Impôt dû (FCFA) | Taux moyen |", "|---|---|---|"]
+for r in revenus:
+    m = bar.montant_du(bareme_its, r)
+    tm = bar.taux_moyen(bareme_its, r)
+    lignes.append(f"| {r:,.0f} | {m:,.0f} | {tm:.1%} |".replace(",", " "))
+Markdown("\n".join(lignes))
+```
+
+## Ce que la réforme a changé
+
+La réforme de 2024 ne s'est pas limitée à fusionner les trois cédules. Elle a aussi
+[@deloitte2024ci] :
+
+- **supprimé l'abattement général de 20 %** qui réduisait la base salariale ;
+- **supprimé le [quotient familial](#g-quotient-familial)** de l'IGR, remplacé par une
+  [réduction d'impôt pour charges de famille](#g-ricf) imputée sur l'impôt brut ;
+- **relevé de 300 000 à 320 000 FCFA** la fraction mensuelle exonérée pour les plus bas salaires,
+  selon la doctrine administrative [@dgi2024doctrineits].
+
+## Continuités et ruptures
+
+On remonte aussi loin que les textes le permettent. Les périodes sont des **périodes
+d'application**, rattachées à chaque texte :
+
+```{python}
+#| output: asis
+from socle import dispositif
+from socle.quarto import racine
+disp = dispositif.charger(racine() / "dispositifs" / "impot-revenu.yml")
+Markdown(dispositif.chronologie_md(disp))
+```
+
+::: {.callout-important title="Portée de ces repères"}
+Cette page documente l'**impôt sur les salaires**. Les revenus non salariaux (bénéfices
+industriels et commerciaux, revenus fonciers, etc.) relèvent d'autres chapitres du Code général des
+impôts, non traités ici. Les barèmes antérieurs à 2024 restent **à reconstituer à partir des
+Journaux officiels**.
+:::
+
+## Base législative {.unnumbered}
+
+Les textes qui régissent le dispositif, du plus ancien au plus récent :
+
+```{python}
+#| output: asis
+Markdown(dispositif.base_legislative_md(disp))
+```

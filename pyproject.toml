@@ -1,0 +1,36 @@
+[project]
+name = "reperes-socio-fiscaux-cote-ivoire"
+version = "0.1.0"
+description = "Repères socio-fiscaux de la Côte d'Ivoire : sources, fiscalité et Journal officiel. Bâti sur le cœur socle-socio-fiscal."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Mahdi Ben Jelloul" }]
+dependencies = [
+    "socle-socio-fiscal",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.5"]
+# Pas de modèle OpenFisca Côte d'Ivoire disponible comme dépôt voisin (cf. docs/notes/backlog-ci.md).
+# Quand il existera, l'ajouter ici et dans [tool.uv.sources] :
+#   site = ["jupyter>=1.0", "pandas>=2.0", "tabulate>=0.9", "matplotlib>=3.7", "openfisca-cote-divoire"]
+site = ["jupyter>=1.0", "pandas>=2.0", "tabulate>=0.9", "matplotlib>=3.7"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/reperes_cote_ivoire"]
+
+[tool.uv.sources]
+# Le cœur est un dépôt privé : on le tire par git (SSH). Pour un dev hors-ligne, remplacer par
+# { path = "../socle-socio-fiscal", editable = true }.
+socle-socio-fiscal = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
+# Modèle OpenFisca Côte d'Ivoire : ABSENT pour l'instant. Quand un dépôt voisin existera :
+#   openfisca-cote-divoire = { path = "../openfisca-cote-divoire", editable = true }
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

@@ -1,0 +1,49 @@
+# Dispositif « impôt sur le revenu des salaires » de la Côte d'Ivoire — étapes datées et textes.
+# Validé par socle.dispositif ; alimente la chronologie ET la base législative de la page IR.
+# Dates = périodes d'application (revenus). statut : verifie | annonce | a_reconstituer.
+
+id: impot-revenu
+titre: Impôt sur les traitements, salaires, pensions et rentes viagères (ITS)
+etapes:
+  - periode: 1903-1960 (époque coloniale, AOF)
+    nature: >
+      Fiscalité directe coloniale de l'Afrique occidentale française, dont la Côte d'Ivoire est une
+      colonie (fédération dirigée depuis Dakar) : impôt de capitation (forfait par tête), puis
+      impôts cédulaires sur le revenu hérités du modèle français dans les années 1930-1940. Barèmes
+      et textes précis à reconstituer dans les Journaux officiels de l'AOF et de la colonie de Côte
+      d'Ivoire.
+    statut: a_reconstituer
+    textes:
+      - loi: Décret du 18 octobre 1904 réorganisant l'Afrique occidentale française (budgets fédéral et territoriaux)
+
+  - periode: 1960-2023
+    nature: >
+      Après l'indépendance (1960), les salaires sont frappés par TROIS impôts cédulaires distincts,
+      codifiés au Code général des impôts : l'impôt sur les traitements et salaires (IS, dit « impôt
+      sur salaire »), la contribution nationale pour le développement économique, culturel et social
+      de la Nation (CN) et l'impôt général sur le revenu (IGR). L'IGR est calculé sur un système de
+      parts (quotient familial) et peut, cumulé aux autres cédules, porter le taux marginal effectif
+      très haut. La base salariale bénéficie d'un abattement général de 20 %. Barèmes détaillés et
+      lois modificatrices successives à reconstituer dans les Journaux officiels.
+    statut: a_reconstituer
+    textes:
+      - loi: Code général des impôts (impôts cédulaires sur les traitements et salaires — IS, CN, IGR)
+
+  - periode: revenus à partir de 2024
+    nature: >
+      Rupture majeure : la réforme des impôts sur les traitements et salaires fusionne les trois
+      impôts cédulaires (IS, CN, IGR) en un impôt unique et progressif, l'impôt sur les traitements,
+      salaires, pensions et rentes viagères (ITS). Barème mensuel à six tranches de 0 % à 32 % ;
+      l'abattement général de 20 % et le quotient familial de l'IGR sont supprimés, ce dernier
+      remplacé par une réduction d'impôt pour charges de famille (RICF). La fraction mensuelle
+      exonérée est portée de 300 000 à 320 000 FCFA.
+    date_effet: "2024-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Ordonnance n° 2023-719 du 13 septembre 2023 portant réforme des impôts sur les traitements et salaires
+        article: art. 119 bis (barème progressif) du CGI
+        url: https://cotedivoirepaie.ci/wp-content/uploads/2023/10/ORDONNANCE-2023-719-DU-13-09-23-REFORME-DES-IMPOTS.pdf
+      - titre: Annexe fiscale à la loi de finances n° 2023-1000 du 18 décembre 2023 portant Budget de l'État pour l'année 2024 (entrée en vigueur de la réforme)
+        article: art. 5 (déclaration unique des impôts sur salaires et des cotisations sociales)
+        url: https://www.dgbf.ci/wp-content/uploads/2024/03/Loi-de-Finances-Portant-Budget-de-lEtat-pour-lannee-2024.pdf
