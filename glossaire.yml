@@ -110,6 +110,44 @@ entries:
         0 %, 5 %, 10 %, 20 % et 35 %.
       synonymes: []
 
+  - id: annee-de-base
+    acronyme: null
+    statut: valide
+    references: [anstat2025rebasage]
+    voir_aussi: [rebasing, scn]
+    fr:
+      terme: Année de base
+      definition: >
+        Année de référence des comptes nationaux : les prix de cette année servent à mesurer le PIB
+        en volume et la structure de l'économie y est figée. Elle est périodiquement actualisée. En
+        Côte d'Ivoire, la base est passée de 1996 à 2015.
+      synonymes: []
+
+  - id: rebasing
+    acronyme: null
+    statut: valide
+    references: [anstat2025rebasage, ecofin2020pib]
+    voir_aussi: [annee-de-base, scn]
+    fr:
+      terme: Changement de base
+      definition: >
+        Rénovation des comptes nationaux qui actualise l'année de base (et parfois le système
+        comptable). En Côte d'Ivoire, le passage à la base 2015 (SCN 2008), annoncé en mars 2020, a
+        relevé le PIB d'environ +38,2 %. Un changement de base crée une rupture dans les séries.
+      synonymes: [rebasage]
+
+  - id: scn
+    acronyme: SCN
+    statut: valide
+    references: [anstat2025rebasage]
+    voir_aussi: [annee-de-base]
+    fr:
+      terme: Système de comptabilité nationale
+      definition: >
+        Cadre international normalisant la mesure du PIB et des agrégats. La Côte d'Ivoire est passée
+        du SCN 1993 (base 1996) au SCN 2008 (base 2015).
+      synonymes: []
+
   - id: prelevements-communautaires
     acronyme: null
     statut: valide
