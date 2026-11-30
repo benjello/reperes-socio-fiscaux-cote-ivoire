@@ -1,0 +1,46 @@
+# Dispositif « droits de douane » de la Côte d'Ivoire (tarif extérieur commun). Validé par socle.dispositif.
+# Dates = périodes d'application. statut : verifie | annonce | a_reconstituer.
+# Source citée : les textes communautaires (CEDEAO/UEMOA) et les circulaires des Douanes ivoiriennes.
+
+id: droits-douane
+titre: Droits de douane (tarif extérieur commun)
+etapes:
+  - periode: 1960-1999 (tarifs nationaux)
+    nature: >
+      Avant l'union douanière régionale, la Côte d'Ivoire appliquait ses propres tarifs douaniers
+      à l'importation. Les quotités et les textes successifs sont à reconstituer sur source primaire
+      (Journaux officiels, Code des douanes).
+    statut: a_reconstituer
+    textes:
+      - loi: Code des douanes et tarifs douaniers nationaux — textes à reconstituer
+
+  - periode: 2000-2014
+    nature: >
+      Mise en place du tarif extérieur commun de l'UEMOA (union douanière) : quatre bandes de droit
+      de douane (0 %, 5 %, 10 %, 20 %), auxquelles s'ajoutent la redevance statistique et le
+      prélèvement communautaire de solidarité de l'UEMOA.
+    date_effet: "2000-01-01"
+    rupture: true
+    statut: annonce
+    textes:
+      - titre: Tarif extérieur commun de l'UEMOA (quatre catégories de droit de douane)
+        url: https://www.uemoa.int/
+
+  - periode: depuis le 1er janvier 2015
+    nature: >
+      La Côte d'Ivoire migre vers le tarif extérieur commun de la CEDEAO. Il ajoute une cinquième
+      bande (catégorie 4, « biens spécifiques pour le développement économique ») aux quatre bandes
+      héritées de l'UEMOA, portant la structure à cinq taux de droit de douane ad valorem :
+      0 %, 5 %, 10 %, 20 % et 35 %. S'y ajoutent les prélèvements communautaires : redevance
+      statistique (RS) 1 %, prélèvement communautaire de la CEDEAO (PCC) 0,5 %, prélèvement
+      communautaire de solidarité de l'UEMOA (PCS) 0,8 % et prélèvement de l'Union africaine (PUA)
+      0,2 %.
+    date_effet: "2015-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Décision A/DEC.17/01/06 du 12 janvier 2006 portant adoption du tarif extérieur commun de la CEDEAO (cinquième bande ajoutée par l'Acte additionnel A/SA.1/06/09 du 22 juin 2009)
+      - titre: Circulaire n° 1687/MPMB/DGD du 29 décembre 2014 des Douanes ivoiriennes (entrée en vigueur du TEC CEDEAO au 1er janvier 2015)
+        url: https://www.douanes.ci/info/tec
+      - titre: Circulaire n° 1883 du 12 décembre 2017 des Douanes ivoiriennes (taux RS 1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %)
+        url: https://www.douanes.ci/node/40613

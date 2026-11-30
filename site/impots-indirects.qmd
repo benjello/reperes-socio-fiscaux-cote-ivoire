@@ -1,0 +1,133 @@
+# Les impôts indirects {#sec-indirects}
+
+Les deux grands impôts indirects de la Côte d'Ivoire sont la **taxe sur la valeur ajoutée**
+([TVA](#g-tva)), qui frappe la consommation intérieure, et les **droits de douane**, qui frappent
+les importations et sont encadrés par le [tarif extérieur commun](#g-tarif-exterieur-commun) de la
+CEDEAO. Les taux sont **saisis d'après les textes** (Code général des impôts, textes communautaires
+et circulaires des Douanes), sans modèle de calcul.
+
+```{python}
+#| echo: false
+from socle import dispositif
+from socle.quarto import racine
+from IPython.display import Markdown
+
+R = racine() / "dispositifs"
+```
+
+## La taxe sur la valeur ajoutée
+
+La [TVA](#g-tva) est un impôt général sur la consommation, assis sur la valeur ajoutée à chaque
+stade et supporté in fine par le consommateur. En Côte d'Ivoire, elle est codifiée au Code général
+des impôts : seules les entreprises relevant d'un régime réel (chiffre d'affaires supérieur à
+200 M FCFA) la facturent [@civoirejuriste2025tva]. Elle comporte un **taux normal** et un
+[**taux réduit**](#g-taux-reduit).
+
+```{python}
+#| output: asis
+Markdown("""
+| Taux | Niveau | Champ |
+|---|---|---|
+| Taux normal | **18 %** | cas général (art. 359 du CGI) |
+| [Taux réduit](#g-taux-reduit) | **9 %** | lait et lait infantile, pâtes alimentaires à base de semoule de blé dur à 100 %, produits pétroliers, viande et riz de luxe |
+""")
+```
+
+Le taux normal, longtemps fixé à 20 %, a été **ramené à 18 % par la loi de finances pour 2003**, en
+cohérence avec la fourchette communautaire de l'UEMOA (15 % à 20 %) [@ciocde2016ci]. Le taux réduit
+de 9 % est prévu par l'**article 359 du CGI** pour une liste limitative de produits
+[@civoirejuriste2025tva].
+
+De nombreuses opérations sont **exonérées** (articles 355 à 357 du CGI) : produits alimentaires non
+transformés de première nécessité (riz, igname, manioc, poisson et viande non transformés), ventes
+de journaux, périodiques et livres, soins médicaux, activité d'enseignement, tranche sociale d'eau
+et d'électricité, vente et transport de gaz butane, ainsi que les exportations [@civoirejuriste2025tva].
+
+::: {.callout-note title="Évolution récente (2026)"}
+L'annexe fiscale à la loi de finances pour 2026 a supprimé plusieurs exonérations (aliments pour
+bétail et leurs intrants, intrants des engrais, fibres de jute et de sisal). Pour atténuer l'impact,
+l'**ordonnance n° 2026-03 du 7 janvier 2026** leur applique le taux réduit de 9 % au lieu de 18 %, à
+compter du 17 janvier 2026 [@cidgi2026tauxreduit].
+:::
+
+### Continuités et ruptures
+
+```{python}
+#| output: asis
+Markdown(dispositif.chronologie_md(dispositif.charger(R / "tva.yml")))
+```
+
+::: {.callout-note title="À confirmer"}
+Les quotités de TVA **antérieures à 2003** et les textes d'origine (passage au taux de 20 %, puis
+historique des taux réduits) restent à reconstituer sur les versions anciennes du Code général des
+impôts et les Journaux officiels.
+:::
+
+## Les droits de douane
+
+Les importations originaires de pays tiers (hors zone CEDEAO) supportent un droit de douane selon le
+[tarif extérieur commun](#g-tarif-exterieur-commun) de la CEDEAO, appliqué en Côte d'Ivoire depuis
+le 1ᵉʳ janvier 2015 [@cidouanes2017tec]. Il comporte **cinq bandes** de taux ad valorem, auxquelles
+s'ajoutent des [prélèvements communautaires](#g-prelevements-communautaires).
+
+```{python}
+#| output: asis
+bandes = [
+    ("0 %", "Catégorie 0 — biens sociaux essentiels (médicaments, livres, intrants agricoles de base)"),
+    ("5 %", "Catégorie 1 — matières premières de base, biens d'équipement, intrants spécifiques"),
+    ("10 %", "Catégorie 2 — intrants et produits intermédiaires"),
+    ("20 %", "Catégorie 3 — biens de consommation finale"),
+    ("35 %", "Catégorie 4 — biens spécifiques pour le développement économique"),
+]
+lignes = ["| Taux | Catégorie de biens |", "|---|---|"]
+for taux, lib in bandes:
+    lignes.append(f"| **{taux}** | {lib} |")
+Markdown("\n".join(lignes))
+```
+
+S'ajoutent au droit de douane les **prélèvements communautaires** assis sur la valeur CAF, dont les
+taux sont fixés par le TEC et les textes des Douanes ivoiriennes [@cidouanes2017tec] :
+
+```{python}
+#| output: asis
+prelevements = [
+    ("Redevance statistique (RS)", "1 %"),
+    ("Prélèvement communautaire de la CEDEAO (PCC)", "0,5 %"),
+    ("Prélèvement communautaire de solidarité de l'UEMOA (PCS)", "0,8 %"),
+    ("Prélèvement de l'Union africaine (PUA)", "0,2 %"),
+]
+lignes = ["| Prélèvement | Taux |", "|---|---|"]
+for lib, taux in prelevements:
+    lignes.append(f"| {lib} | **{taux}** |")
+Markdown("\n".join(lignes))
+```
+
+Avant 2015, la Côte d'Ivoire appliquait le tarif extérieur commun de l'**UEMOA**, à quatre bandes
+(0 %, 5 %, 10 %, 20 %). Le TEC CEDEAO y a ajouté une cinquième bande à 35 % (catégorie 4), instituée
+par l'Acte additionnel A/SA.1/06/09 du 22 juin 2009 [@cicedeao2006tec].
+
+### Continuités et ruptures
+
+```{python}
+#| output: asis
+Markdown(dispositif.chronologie_md(dispositif.charger(R / "droits-douane.yml")))
+```
+
+::: {.callout-important title="Portée de ces repères"}
+Cette page documente les **taux en vigueur** de la TVA et des droits de douane. Les droits d'accises
+(tabac, alcools, produits pétroliers), les taxes spécifiques et les régimes dérogatoires
+(exonérations d'investissement, zones franches) relèvent d'autres chapitres, non traités ici. Les
+tarifs douaniers nationaux antérieurs à l'union douanière restent **à reconstituer à partir des
+Journaux officiels**.
+:::
+
+## Base législative {.unnumbered}
+
+Les textes qui régissent les deux dispositifs, du plus ancien au plus récent :
+
+```{python}
+#| output: asis
+tva = dispositif.charger(R / "tva.yml")
+douane = dispositif.charger(R / "droits-douane.yml")
+Markdown(dispositif.base_legislative_md(tva) + "\n" + dispositif.base_legislative_md(douane))
+```

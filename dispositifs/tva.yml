@@ -1,0 +1,59 @@
+# Dispositif « taxe sur la valeur ajoutée » de la Côte d'Ivoire — étapes datées et textes.
+# Validé par socle.dispositif ; alimente la chronologie ET la base législative de la page indirects.
+# Dates = périodes d'application. statut : verifie | annonce | a_reconstituer.
+# Source citée : le Code général des impôts (CGI), jamais un modèle de calcul.
+
+id: tva
+titre: Taxe sur la valeur ajoutée (TVA)
+etapes:
+  - periode: origines (avant 2003)
+    nature: >
+      La Côte d'Ivoire a introduit une taxe sur la valeur ajoutée dans le sillage du modèle français
+      et de l'harmonisation régionale. Le taux normal a d'abord été fixé à 20 %. Les textes
+      d'origine et les barèmes antérieurs sont à reconstituer sur source primaire (Journaux
+      officiels, versions anciennes du Code général des impôts).
+    statut: a_reconstituer
+    textes:
+      - loi: Code général des impôts (TVA au taux normal de 20 %) — textes d'origine à reconstituer
+
+  - periode: à partir de 2003
+    nature: >
+      La loi de finances pour 2003 ramène le taux normal de la TVA de 20 % à 18 %, niveau comparable
+      à celui des pays voisins de l'UEMOA (fourchette communautaire de 15 % à 20 %).
+    date_effet: "2003-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - loi: Loi de finances pour la gestion 2003 (taux normal de TVA ramené de 20 % à 18 %)
+
+  - periode: régime en vigueur (codifié au CGI)
+    nature: >
+      Le Code général des impôts fixe un taux normal de 18 % (cas général) et un taux réduit de 9 %
+      limitativement applicable à certains produits (lait et lait infantile, pâtes alimentaires à
+      base de semoule de blé dur à 100 %, produits pétroliers, viande et riz de luxe). Le champ de
+      la TVA (livraisons de biens et prestations de services d'un assujetti au régime réel, seuil de
+      chiffre d'affaires de 200 M FCFA) et les exonérations (produits alimentaires non transformés
+      de première nécessité, presse et livres, soins médicaux, enseignement, gaz butane, etc.) sont
+      codifiés aux mêmes articles.
+    date_effet: "2003-01-01"
+    statut: verifie
+    textes:
+      - titre: Code général des impôts de la Côte d'Ivoire
+        article: art. 339 (champ), art. 347 (seuil 200 M), art. 355-357 (exonérations), art. 359 (taux 18 % et 9 %)
+        url: https://dgi.cgici.com/
+
+  - periode: à partir de 2026
+    nature: >
+      L'annexe fiscale à la loi de finances pour 2026 (article 6) supprime plusieurs exonérations de
+      TVA (fibres de jute et de sisal, aliments pour bétail et leurs intrants et emballages, intrants
+      des engrais), soumettant les produits concernés au taux de 18 %. Pour en atténuer l'impact,
+      l'ordonnance n° 2026-03 du 7 janvier 2026 institue un taux réduit de 9 % en lieu et place du
+      taux de 18 % pour ces produits ; la mesure entre en vigueur le 17 janvier 2026.
+    date_effet: "2026-01-17"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Annexe fiscale à la loi de finances n° 2025-987 du 19 décembre 2025 portant Budget de l'État pour l'année 2026
+        article: art. 6 (suppression d'exonérations de TVA)
+      - titre: Ordonnance n° 2026-03 du 7 janvier 2026 instituant un taux réduit de TVA de 9 % (communiqué DGI du 16 janvier 2026)
+        url: https://www.fne.dgi.gouv.ci/uploads/communiques/pdf_696e12da46ae5_COMMUNIQUE_TAUX_REDUIT.pdf

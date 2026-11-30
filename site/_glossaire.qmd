@@ -20,6 +20,12 @@ Impôt unique et progressif frappant les revenus salariaux en Côte d'Ivoire dep
 
 *Voir aussi :* [Impôt cédulaire](#g-impot-cedulaire), [Réduction d'impôt pour charges de famille](#g-ricf).
 
+## Prélèvements communautaires {#g-prelevements-communautaires}
+
+Prélèvements additionnels aux droits de douane finançant les institutions régionales. En Côte d'Ivoire : redevance statistique (1 %), prélèvement communautaire de la CEDEAO (0,5 %), prélèvement communautaire de solidarité de l'UEMOA (0,8 %) et prélèvement de l'Union africaine (0,2 %).
+
+*Voir aussi :* [Tarif extérieur commun](#g-tarif-exterieur-commun).
+
 ## Quotient familial {#g-quotient-familial}
 
 Mécanisme de parts modulant l'impôt selon la composition du foyer (conjoint, enfants à charge). Il régissait l'ancien IGR ivoirien ; la réforme de 2024 l'a remplacé, pour les salaires, par une réduction d'impôt forfaitaire selon la situation de famille.
@@ -33,3 +39,21 @@ Mécanisme de parts modulant l'impôt selon la composition du foyer (conjoint, e
 Réduction imputée sur l'impôt brut selon la situation de famille du salarié, instaurée par la réforme de 2024. Elle remplace le quotient familial de l'ancien IGR : l'allègement familial n'agit plus sur la base imposable mais directement sur le montant de l'impôt.
 
 *Voir aussi :* [Impôt sur les traitements, salaires, pensions et rentes viagères](#g-its), [Quotient familial](#g-quotient-familial).
+
+## Tarif extérieur commun (TEC) {#g-tarif-exterieur-commun}
+
+Droit de douane uniforme appliqué par les États d'une union douanière aux importations hors zone. Le TEC de la CEDEAO, appliqué en Côte d'Ivoire depuis 2015, comporte cinq bandes : 0 %, 5 %, 10 %, 20 % et 35 %.
+
+*Voir aussi :* [Prélèvements communautaires](#g-prelevements-communautaires).
+
+## Taux réduit (TVA) {#g-taux-reduit}
+
+Taux de TVA inférieur au taux normal, appliqué à certains biens limitativement énumérés par l'article 359 du Code général des impôts ; en Côte d'Ivoire, 9 % pour le lait, les pâtes de blé dur à 100 %, les produits pétroliers, la viande et le riz de luxe.
+
+*Voir aussi :* [Taxe sur la valeur ajoutée](#g-tva).
+
+## Taxe sur la valeur ajoutée (TVA) {#g-tva}
+
+Impôt général sur la consommation, assis sur la valeur ajoutée à chaque stade et supporté in fine par le consommateur. En Côte d'Ivoire : taux normal de 18 % et taux réduit de 9 %, codifiés au Code général des impôts ; seules les entreprises au régime réel (chiffre d'affaires supérieur à 200 M FCFA) la facturent.
+
+*Voir aussi :* [Taux réduit (TVA)](#g-taux-reduit).

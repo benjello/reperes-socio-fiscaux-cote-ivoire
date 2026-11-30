@@ -15,12 +15,14 @@ et les changements (ruptures), datés et rattachés à leur texte.
 - **[L'impôt sur le revenu](impot-revenu.html)** — le barème progressif de l'impôt sur les
   traitements et salaires (ITS), issu de la réforme de 2024 qui a fusionné trois anciens impôts
   cédulaires, et son héritage.
+- **[Les impôts indirects](impots-indirects.html)** — la taxe sur la valeur ajoutée (TVA) et les
+  droits de douane (tarif extérieur commun de la CEDEAO), leurs taux en vigueur et leur base légale.
 
 ## Périmètre {.unnumbered}
 
-Ce volume traite, à ce stade, l'**imposition des salaires**. Les autres impôts directs, la fiscalité
-indirecte (TVA, droits de douane) et les séries macro-économiques feront l'objet de pages
-ultérieures.
+Ce volume traite, à ce stade, l'**imposition des salaires** et les principaux **impôts indirects**
+(TVA, droits de douane). Les autres impôts directs, les droits d'accises et les séries
+macro-économiques feront l'objet de pages ultérieures.
 
 ## En savoir plus {.unnumbered}
 

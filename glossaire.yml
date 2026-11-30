@@ -69,3 +69,57 @@ entries:
         la réforme de 2024. Elle remplace le quotient familial de l'ancien IGR : l'allègement
         familial n'agit plus sur la base imposable mais directement sur le montant de l'impôt.
       synonymes: []
+
+  - id: tva
+    acronyme: TVA
+    statut: valide
+    references: [civoirejuriste2025tva]
+    voir_aussi: [taux-reduit]
+    fr:
+      terme: Taxe sur la valeur ajoutée
+      definition: >
+        Impôt général sur la consommation, assis sur la valeur ajoutée à chaque stade et supporté in
+        fine par le consommateur. En Côte d'Ivoire : taux normal de 18 % et taux réduit de 9 %,
+        codifiés au Code général des impôts ; seules les entreprises au régime réel (chiffre
+        d'affaires supérieur à 200 M FCFA) la facturent.
+      synonymes: []
+
+  - id: taux-reduit
+    acronyme: null
+    statut: valide
+    references: [civoirejuriste2025tva]
+    voir_aussi: [tva]
+    fr:
+      terme: Taux réduit (TVA)
+      definition: >
+        Taux de TVA inférieur au taux normal, appliqué à certains biens limitativement énumérés par
+        l'article 359 du Code général des impôts ; en Côte d'Ivoire, 9 % pour le lait, les pâtes de
+        blé dur à 100 %, les produits pétroliers, la viande et le riz de luxe.
+      synonymes: []
+
+  - id: tarif-exterieur-commun
+    acronyme: TEC
+    statut: valide
+    references: [cicedeao2006tec, cidouanes2017tec]
+    voir_aussi: [prelevements-communautaires]
+    fr:
+      terme: Tarif extérieur commun
+      definition: >
+        Droit de douane uniforme appliqué par les États d'une union douanière aux importations hors
+        zone. Le TEC de la CEDEAO, appliqué en Côte d'Ivoire depuis 2015, comporte cinq bandes :
+        0 %, 5 %, 10 %, 20 % et 35 %.
+      synonymes: []
+
+  - id: prelevements-communautaires
+    acronyme: null
+    statut: valide
+    references: [cidouanes2017tec]
+    voir_aussi: [tarif-exterieur-commun]
+    fr:
+      terme: Prélèvements communautaires
+      definition: >
+        Prélèvements additionnels aux droits de douane finançant les institutions régionales. En
+        Côte d'Ivoire : redevance statistique (1 %), prélèvement communautaire de la CEDEAO (0,5 %),
+        prélèvement communautaire de solidarité de l'UEMOA (0,8 %) et prélèvement de l'Union
+        africaine (0,2 %).
+      synonymes: []
