@@ -1,0 +1,30 @@
+---
+title: Repères socio-fiscaux — Côte d'Ivoire
+subtitle: Sources, fiscalité et comptes nationaux
+---
+
+::: {.objet-precis}
+Ces repères documentent, dispositif par dispositif, la fiscalité de la Côte d'Ivoire : son histoire, les textes qui la régissent — chacun rattaché à sa source —, et les chiffres quand des barèmes existent. Chaque affirmation renvoie au texte ou à la source qui la fonde, pour que le lecteur puisse la vérifier.
+:::
+
+## Les parties
+
+::: {.sommaire-parties}
+
+### I. Les prélèvements
+
+Ce que l'État prélève : l'impôt sur les traitements et salaires et les impôts indirects (taxe sur la valeur ajoutée, droits de douane), leur histoire et la réforme de 2024.
+
+- [Fiscalité](./fiscalite/)
+
+  L'impôt sur les traitements et salaires — barème progressif issu de la réforme de 2024 qui a fusionné trois anciens impôts cédulaires — et les impôts indirects — taxe sur la valeur ajoutée et droits de douane sous le tarif extérieur commun de la CEDEAO.
+
+### II. Les comptes nationaux
+
+Le cadre macro-économique : les dispositifs replacés dans les comptes nationaux et le TOFE, les recettes rapportées au produit intérieur brut, et les bases successives du PIB.
+
+- [Les comptes nationaux](./comptes-nationaux/)
+
+  Les dispositifs replacés dans le cadre macro-économique — catégorie de recette, ligne du TOFE, part dans le PIB — et, en annexe, les comptes nationaux et le produit intérieur brut de la Côte d'Ivoire avec leurs bases successives.
+
+:::

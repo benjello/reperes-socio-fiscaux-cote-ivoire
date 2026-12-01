@@ -1,0 +1,236 @@
+# Par les comptes nationaux {#sec-comptes-nationaux-plan}
+
+::: {.callout-tip appearance="simple"}
+Cette page offre la **seconde perspective** sur les mêmes instruments : non plus dispositif par
+dispositif (voir l'[entrée par thème](../fiscalite/)), mais **replacés dans le cadre
+macro-économique** — recettes de l'État dans le [TOFE](../fiscalite/_glossaire.html#g-tofe) et grandeurs rapportées au
+[PIB](_annexe_comptes_nation.html).
+:::
+
+Les dispositifs documentés dans ces repères sont ici reliés au cadre de la **comptabilité
+nationale** : à quelle catégorie de recette ils appartiennent, et sur quelle ligne du
+[Tableau des opérations financières de l'État (TOFE)](../fiscalite/_glossaire.html#g-tofe) ils s'imputent. Les chiffres ne
+sont lus que dans les **instantanés versionnés** du cache (le rendu ne dépend pas d'une source
+vive), et aucun ratio n'est calculé pour une année où l'une des deux séries manque.
+
+## Les dispositifs replacés par catégorie
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, ".")
+from socle import plan as socle_plan
+from socle.quarto import racine
+from IPython.display import Markdown
+
+p = socle_plan.charger(racine() / "plan-macro.yml")
+
+lignes = ["| Dispositif | Catégorie | Ligne du TOFE |", "|---|---|---|"]
+for r in p.rattachements:
+    lignes.append(f"| [{r.nom()}](../fiscalite/) | {r.categorie} | {r.ligne_tofe or '—'} |")
+table = "\n".join(lignes) + "\n\n: Rattachement des dispositifs au cadre macro {#tbl-rattachements}\n"
+Markdown(table)
+```
+
+Les deux catégories *recette fiscale* et *cotisation* forment les
+[**prélèvements obligatoires**](../fiscalite/_glossaire.html#g-prelevements-obligatoires). Pour l'instant, seuls des
+dispositifs de **recette fiscale** (impôt sur les traitements et salaires, TVA, droits de douane)
+sont rattachés ; les cotisations sociales et les prestations seront ajoutées à mesure que leurs
+dispositifs et leurs séries de rendement entreront au catalogue.
+
+## Rendement par catégorie d'impôt
+
+Le [TOFE](../fiscalite/_glossaire.html#g-tofe) détaillé de la BCEAO (base EDEN) isole quelques **lignes de rendement**. On en
+tire des **instantanés versionnés** du cache, reliés aux dispositifs par `serie_rendement` dans le
+plan comptes nationaux. À ce stade, deux lignes seulement sont isolables sur la période
+2018-2022 : l'agrégat **« Recettes fiscales »** et les **« Impôts sur le commerce extérieur »**
+(rendement des [droits de douane](../fiscalite/_impots_indirects.html)). Les rendements propres de l'[impôt sur
+les traitements et salaires](../fiscalite/_impot_revenu.html) et de la [TVA](../fiscalite/_impots_indirects.html) ne sont pas
+isolables dans cette source (voir « Ce qui manque »).
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, ".")
+from socle import plan as socle_plan, cache, quarto as _q
+from socle.quarto import racine
+from IPython.display import Markdown
+
+p = socle_plan.charger(racine() / "plan-macro.yml")
+base_dir = racine() / "data" / "seriescache"
+
+def _num(cell):
+    c = str(cell or "").strip().replace(" ", "").replace("\u202f", "").replace(",", ".")
+    if c in ("", "-"):
+        return None
+    try:
+        return float(c)
+    except ValueError:
+        return None
+
+def _serie(sid):
+    if not sid:
+        return {}
+    try:
+        return {l["periode"]: _num(l["valeur"]) for l in cache.lire(sid, base_dir)}
+    except FileNotFoundError:
+        return {}
+
+pib = _serie("ci-pib-nominal")
+recfisc = _serie("ci-recettes-fiscales")
+# Rattachements dotés d'une série de rendement isolable (ici : droits de douane)
+rends = [(r, _serie(r.serie_rendement)) for r in p.rattachements if r.serie_rendement]
+
+# Table : rendement par catégorie (Md FCFA), agrégat « Recettes fiscales » + lignes isolées
+cols = [("Recettes fiscales (agrégat)", recfisc)] + [(r.nom(), s) for r, s in rends]
+annees = sorted({a for _, s in cols for a in s})
+entete = "| Année | " + " | ".join(n for n, _ in cols) + " |"
+sep = "|---|" + "---:|" * len(cols)
+corps = [entete, sep]
+for a in annees:
+    cells = []
+    for _, s in cols:
+        v = s.get(a)
+        cells.append(f"{v:,.1f}".replace(",", " ") if v is not None else "—")
+    corps.append(f"| {a} | " + " | ".join(cells) + " |")
+table = "\n".join(corps) + "\n\n: Rendement par catégorie d'impôt, en Md FCFA {#tbl-rendement-cat}\n"
+
+# Figure : rendement des droits de douane (seule ligne par impôt isolée)
+fig = None
+if rends:
+    r0, s0 = rends[0]
+    xs = sorted(a for a in s0 if str(a).isdigit())
+    if xs:
+        fig = _q.figure_serie([int(a) for a in xs], [s0[a] for a in xs],
+                              xlabel="Année", ylabel=f"{r0.nom()} (Md FCFA)")
+sources = ("- BCEAO EDEN, TOFE détaillé de la Côte d'Ivoire, lignes « Recettes fiscales » et\n"
+           "  « Impôts sur le commerce extérieur », 2018-2022 [@bceaoeden].")
+Markdown(_q.figure_tabs(
+    fig, table, slug="rendement-cat",
+    caption="Rendement des droits de douane (impôts sur le commerce extérieur), Md FCFA",
+    sources_md=sources,
+    note_lecture=("« Recettes fiscales » est l'agrégat de toutes les recettes fiscales ; les « Impôts "
+                  "sur le commerce extérieur » en sont une composante (rendement des droits de "
+                  "douane). Ne pas additionner les deux."),
+))
+```
+
+## Recettes totales de l'État rapportées au PIB
+
+La [pression fiscale](../fiscalite/_glossaire.html#g-pression-fiscale) rapporte les recettes de l'État au PIB. On présente
+deux lectures, pour les seules années où **les deux séries existent** : (i) la **pression fiscale
+stricto sensu**, recettes fiscales (`ci-recettes-fiscales`) sur **PIB nominal** (`ci-pib-nominal`) ;
+(ii) la ligne **« Recettes totales et dons »** (`ci-tofe-recettes`) sur le même PIB, qui inclut les
+dons et les recettes non fiscales et constitue donc un **majorant** de la pression fiscale.
+
+```{python}
+#| echo: false
+#| output: asis
+from socle import cache as _cache, quarto as _q2
+from socle.quarto import racine as _racine
+from IPython.display import Markdown as _Markdown
+
+def _n(cell):
+    c = str(cell or "").strip().replace(" ", "").replace("\u202f", "").replace(",", ".")
+    if c in ("", "-"):
+        return None
+    try:
+        return float(c)
+    except ValueError:
+        return None
+
+_base = _racine() / "data" / "seriescache"
+_pib = {l["periode"]: _n(l["valeur"]) for l in _cache.lire("ci-pib-nominal", _base)}
+_rf = {l["periode"]: _n(l["valeur"]) for l in _cache.lire("ci-recettes-fiscales", _base)}
+
+_annees, _ratios = [], []
+_corps = ["| Année | Recettes fiscales (Md FCFA) | PIB nominal (Md FCFA) | Pression fiscale (% du PIB) |",
+          "|---|---:|---:|---:|"]
+for a in sorted(set(_pib) & set(_rf)):
+    rf, pp = _rf[a], _pib[a]
+    if rf is None or pp in (None, 0):
+        continue
+    r = 100.0 * rf / pp
+    _annees.append(int(a)); _ratios.append(r)
+    _corps.append(f"| {a} | {rf:,.1f} | {pp:,.1f} | {r:.1f} % |".replace(",", " "))
+_tablef = "\n".join(_corps) + "\n\n: Pression fiscale stricto sensu (recettes fiscales / PIB) {#tbl-pression-fiscale}\n"
+_figf = _q2.figure_serie(_annees, _ratios, xlabel="Année",
+                         ylabel="Pression fiscale (% du PIB)") if _annees else None
+_srcf = ("- Recettes fiscales : BCEAO EDEN, TOFE de la Côte d'Ivoire, ligne « Recettes fiscales » [@bceaoeden].\n"
+         "- PIB nominal : BCEAO EDEN, comptes nationaux base 2015 [@bceaoeden ; @anstat2025rebasage].")
+_Markdown(_q2.figure_tabs(
+    _figf, _tablef, slug="pression-fiscale",
+    caption="Pression fiscale stricto sensu (recettes fiscales en % du PIB, base PIB 2015)",
+    sources_md=_srcf,
+    note_lecture=("Ratio calculé uniquement pour les années présentes dans les deux instantanés "
+                  "(2018-2022). Recettes fiscales seules, hors dons et recettes non fiscales."),
+))
+```
+
+### Recettes totales et dons (majorant) {.unnumbered}
+
+Pour mémoire, le même rapport établi sur la ligne « Recettes totales et dons » donne un
+**majorant** du taux de pression fiscale (il inclut dons et recettes non fiscales).
+
+```{python}
+#| echo: false
+#| output: asis
+from socle import cache, quarto
+
+def _num(cell):
+    c = str(cell or "").strip().replace(" ", "").replace("\u202f", "").replace(",", ".")
+    if c in ("", "-"):
+        return None
+    try:
+        return float(c)
+    except ValueError:
+        return None
+
+base = racine() / "data" / "seriescache"
+pib = {l["periode"]: _num(l["valeur"]) for l in cache.lire("ci-pib-nominal", base)}
+tofe = {l["periode"]: _num(l["valeur"]) for l in cache.lire("ci-tofe-recettes", base)}
+
+annees, ratios = [], []
+corps = ["| Année | Recettes totales et dons (Md FCFA) | PIB nominal (Md FCFA) | En % du PIB |",
+         "|---|---:|---:|---:|"]
+for a in sorted(set(pib) & set(tofe)):
+    rp, pp = tofe[a], pib[a]
+    if rp is None or pp in (None, 0):
+        continue
+    r = 100.0 * rp / pp
+    annees.append(int(a)); ratios.append(r)
+    corps.append(f"| {a} | {rp:,.1f} | {pp:,.1f} | {r:.1f} % |".replace(",", " "))
+table = "\n".join(corps) + "\n\n: Recettes totales et dons de l'État en % du PIB {#tbl-recettes-pib}\n"
+
+fig = quarto.figure_serie(annees, ratios, xlabel="Année",
+                          ylabel="Recettes totales et dons (% du PIB)") if annees else None
+sources = ("- Recettes : BCEAO EDEN, TOFE de la Côte d'Ivoire, ligne « Recettes totales et dons » [@bceaoeden].\n"
+           "- PIB nominal : BCEAO EDEN, comptes nationaux base 2015 [@bceaoeden ; @anstat2025rebasage].")
+Markdown(quarto.figure_tabs(
+    fig, table, slug="recettes-pib",
+    caption="Recettes totales et dons de l'État en % du PIB (base PIB 2015)",
+    sources_md=sources,
+    note_lecture=("Ratio calculé uniquement pour les années présentes dans les deux instantanés "
+                  "(PIB 2018-2022). Inclut les dons : majorant du taux de pression fiscale."),
+))
+```
+
+::: {.callout-important title="Deux séries, une seule base de PIB"}
+Le PIB utilisé ici est en [base 2015](../fiscalite/_glossaire.html#g-annee-de-base). Un ratio ne vaut qu'**à l'intérieur
+d'une base** : un [changement de base](../fiscalite/_glossaire.html#g-rebasing) déplace le dénominateur et donc le niveau du
+ratio — le passage de la base 1996 à la base 2015 a relevé le PIB ivoirien d'environ +38 %. Voir
+l'[annexe comptes nationaux](_annexe_comptes_nation.html).
+:::
+
+## Ce qui manque {.unnumbered}
+
+Deux briques complèteront cette vue macro, et sont portées au backlog du dépôt :
+
+- **Rendement propre de l'ITS et de la TVA** (`serie_rendement` des rattachements `impot-revenu` et
+  `tva`) : la ligne « Impôts directs » est **nulle** (0,000) dans le TOFE BCEAO EDEN 2018-2022, et
+  aucune ligne TVA n'y est isolée ; ces deux rendements restent **à reconstituer** depuis une autre
+  source (annuaires DGI/DGD, lois de règlement). Une fois disponibles, ils compléteront les vues
+  `ratios_prelevements_md` et `structure_recettes_md` de `socle.plan`. Le rendement des **droits de
+  douane** (impôts sur le commerce extérieur) est, lui, déjà en cache (`ci-commerce-exterieur`).
+- **Désagrégation de l'agrégat « Recettes fiscales »** par impôt (IR, TVA, autres impôts
+  indirects), source à l'appui, pour une structure des recettes complète.

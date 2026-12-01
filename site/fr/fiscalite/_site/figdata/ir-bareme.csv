@@ -1,0 +1,13 @@
+# Figure-data — généré le 2026-12-01
+# séries : ir-bareme
+# sources (citation) : 
+# fiches : 
+# méthode/hypothèses : 
+# note : Taux marginal et taux moyen de l'ITS sur le revenu mensuel, Côte d'Ivoire
+Tranche (FCFA/mois),Seuil (FCFA/mois),Taux marginal (%)
+de 0 à 75 000 FCFA,0,0.0
+de 75 000 à 240 000 FCFA,75000,16.0
+de 240 000 à 800 000 FCFA,240000,21.0
+de 800 000 à 2 400 000 FCFA,800000,24.0
+de 2 400 000 à 8 000 000 FCFA,2400000,28.0
+au-delà de 8 000 000 FCFA,8000000,32.0

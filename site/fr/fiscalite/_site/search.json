@@ -1,0 +1,277 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Fiscalité",
+    "section": "",
+    "text": "Présentation\nCe volume présente les principaux prélèvements de la Côte d’Ivoire : l’impôt sur les traitements et salaires, puis les impôts indirects — la taxe sur la valeur ajoutée et les droits de douane. Chaque dispositif est présenté dans sa durée, de ses origines à son état actuel, avec les textes qui le régissent et les chiffres quand des barèmes existent.\nL’impôt sur le revenu ouvre le volume : le barème progressif de l’impôt sur les traitements et salaires (ITS), issu de la réforme de 2024 qui a fusionné trois anciens impôts cédulaires, et son héritage. Les impôts indirects suivent, avec la taxe sur la valeur ajoutée et les droits de douane encadrés par le tarif extérieur commun de la CEDEAO. Un glossaire réunit les notions employées.",
+    "crumbs": [
+      "Présentation"
+    ]
+  },
+  {
+    "objectID": "_impot_revenu.html",
+    "href": "_impot_revenu.html",
+    "title": "1  L’impôt sur le revenu",
+    "section": "",
+    "text": "1.1 Avant la réforme : trois impôts cédulaires superposés\nEn Côte d’Ivoire, les salaires, pensions et rentes viagères sont frappés depuis 2024 par un impôt unique et progressif : l’impôt sur les traitements, salaires, pensions et rentes viagères (ITS). Il est calculé par un barème mensuel par tranches, puis réduit d’une réduction d’impôt pour charges de famille. Les taux marginal et moyen sont calculés par tranche.\nJusqu’aux revenus de 2023, les salaires ivoiriens supportaient trois impôts cédulaires distincts, codifiés au Code général des impôts : l’impôt sur salaire (IS), la contribution nationale (CN) et l’impôt général sur le revenu (IGR). L’IGR était calculé sur un système de parts, le quotient familial, et la base salariale bénéficiait d’un abattement général de 20 % (Dutauziet 2024). Cette architecture cédulaire est l’héritière du modèle français, introduit dans l’empire colonial — la Côte d’Ivoire relevant alors de l’Afrique occidentale française.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>L'impôt sur le revenu</span>"
+    ]
+  },
+  {
+    "objectID": "_impot_revenu.html#avant-la-réforme-trois-impôts-cédulaires-superposés",
+    "href": "_impot_revenu.html#avant-la-réforme-trois-impôts-cédulaires-superposés",
+    "title": "1  L’impôt sur le revenu",
+    "section": "",
+    "text": "À reconstituer via les Journaux officiels\n\n\n\nLes barèmes détaillés des trois cédules (IS, CN, IGR) et les lois qui les ont modifiés entre 1960 et 2023, ainsi que les textes fiscaux de l’époque coloniale (AOF), n’ont pas été retrouvés en ligne. Ils restent à reconstituer dans les Journaux officiels de la République de Côte d’Ivoire et de l’AOF.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>L'impôt sur le revenu</span>"
+    ]
+  },
+  {
+    "objectID": "_impot_revenu.html#le-barème-progressif-depuis-2024",
+    "href": "_impot_revenu.html#le-barème-progressif-depuis-2024",
+    "title": "1  L’impôt sur le revenu",
+    "section": "1.2 Le barème progressif (depuis 2024)",
+    "text": "1.2 Le barème progressif (depuis 2024)\nL’ordonnance n° 2023-719 du 13 septembre 2023 a fusionné les trois impôts cédulaires en un impôt unique, l’ITS, entré en vigueur avec la loi de finances pour 2024 (Ordonnance n° 2023-719 du 13 septembre 2023 portant réforme des impôts sur les traitements et salaires ; Dutauziet 2024). Le barème est mensuel et comporte six tranches, de 0 % à 32 %. Le bloc ci-dessous présente, en onglets, le graphique des taux, les données du barème, les sources et la base législative.\n\n\n\nFigure 1.1 — Taux marginal et taux moyen de l’ITS sur le revenu mensuel, Côte d’Ivoire\n\n\n\n📈 Graphique📊 Données🔗 Sources\n\n\n\n\nSource : Barème : article 119 bis du Code général des impôts, issu de l’ordonnance n° 2023-719 du 13 septembre 2023 ; tranches mensuelles reproduites dans Impôts et taxes en Côte d’Ivoire (Direction générale des impôts).\n\n\n\n\n\n\n\nComment lire cette figure\n\n\n\nTaux marginal en escalier, taux moyen en courbe, sur le revenu mensuel imposable jusqu’à 10 M FCFA.\n\n\n\n\n⬇️ Télécharger les données (sourcées)\n\n\n\n\n\n                                \n        &lt;g transform=\"translate(450 152)\"&gt;\n            &lt;polyline points=\"-15,-20 -35,-20 -35,40 25,40 25,20\" /&gt;\n            &lt;rect x=\"-15\" y=\"-40\" width=\"60\" height=\"60\" /&gt;\n        &lt;/g&gt;\n\n        &lt;g transform=\"translate(50 352)\"&gt;\n            &lt;polygon points=\"-35,-5 0,-40 35,-5\" /&gt;\n            &lt;polygon points=\"-35,10 0,45 35,10\" /&gt;\n        &lt;/g&gt;\n\n        &lt;g transform=\"translate(75 250)\"&gt;\n            &lt;polyline points=\"-30,30 -60,0 -30,-30\" /&gt;\n            &lt;polyline points=\"0,30 -30,0 0,-30\" /&gt;\n        &lt;/g&gt;\n\n        &lt;g transform=\"translate(425 250) rotate(180)\"&gt;\n            &lt;polyline points=\"-30,30 -60,0 -30,-30\" /&gt;\n            &lt;polyline points=\"0,30 -30,0 0,-30\" /&gt;\n        &lt;/g&gt;\n    &lt;/g&gt;\n&lt;/g&gt;\n\n Loading ITables v2.9.2 from the internet… (need help?)\n\n\n\n\n\n\n\n\n\n🔒ⓘTranche (FCFA/mois)\n\n\nSeuil (FCFA/mois)\n\n\nTaux marginal (%)\n\n\n\n\n\n\nde 0 à 75 000 FCFA\n\n\n0\n\n\n0.0\n\n\n\n\nde 75 000 à 240 000 FCFA\n\n\n75000\n\n\n16.0\n\n\n\n\nde 240 000 à 800 000 FCFA\n\n\n240000\n\n\n21.0\n\n\n\n\nde 800 000 à 2 400 000 FCFA\n\n\n800000\n\n\n24.0\n\n\n\n\nde 2 400 000 à 8 000 000 FCFA\n\n\n2400000\n\n\n28.0\n\n\n\n\nau-delà de 8 000 000 FCFA\n\n\n8000000\n\n\n32.0\n\n\n\n\n\n\n\n\n\n\n\nBarème de l’impôt sur les traitements et salaires (art. 119 bis du CGI)\n\npérimètre : Barème progressif par tranches, sur le revenu mensuel imposable. · unité : FCFA\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nBase législative du barème\n\n\n\n\nOrdonnance n° 2023-719 du 13 septembre 2023 portant réforme des impôts sur les traitements et salaires (barème progressif, article 119 bis du CGI).\nLoi de finances n° 2023-1000 du 18 décembre 2023 (Budget 2024) et son annexe fiscale : entrée en vigueur de la réforme.\n\n\n\n\n1.2.1 Quelques montants\nLe tableau 1.1 applique le barème mensuel à des revenus imposables donnés (avant réduction pour charges de famille).\n\n\n\nTableau 1.1 — Impôt mensuel dû selon le revenu mensuel imposable (barème 2024)\n\n\nrevenus = [100_000, 300_000, 600_000, 1_200_000, 3_000_000, 9_000_000]\nlignes = [\"| Revenu mensuel imposable (FCFA) | Impôt dû (FCFA) | Taux moyen |\", \"|---|---|---|\"]\nfor r in revenus:\n    m = bar.montant_du(bareme_its, r)\n    tm = bar.taux_moyen(bareme_its, r)\n    lignes.append(f\"| {r:,.0f} | {m:,.0f} | {tm:.1%} |\".replace(\",\", \" \"))\nMarkdown(\"\\n\".join(lignes))\n\n\n\nRevenu mensuel imposable (FCFA)\nImpôt dû (FCFA)\nTaux moyen\n\n\n\n\n100 000\n4 000\n4.0%\n\n\n300 000\n39 000\n13.0%\n\n\n600 000\n102 000\n17.0%\n\n\n1 200 000\n240 000\n20.0%\n\n\n3 000 000\n696 000\n23.2%\n\n\n9 000 000\n2 416 000\n26.8%",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>L'impôt sur le revenu</span>"
+    ]
+  },
+  {
+    "objectID": "_impot_revenu.html#ce-que-la-réforme-a-changé",
+    "href": "_impot_revenu.html#ce-que-la-réforme-a-changé",
+    "title": "1  L’impôt sur le revenu",
+    "section": "1.3 Ce que la réforme a changé",
+    "text": "1.3 Ce que la réforme a changé\nLa réforme de 2024 ne s’est pas limitée à fusionner les trois cédules. Elle a aussi (Dutauziet 2024) :\n\nsupprimé l’abattement général de 20 % qui réduisait la base salariale ;\nsupprimé le quotient familial de l’IGR, remplacé par une réduction d’impôt pour charges de famille imputée sur l’impôt brut ;\nrelevé de 300 000 à 320 000 FCFA la fraction mensuelle exonérée pour les plus bas salaires, selon la doctrine administrative (Ministère des Finances et du Budget, DGI 2024).",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>L'impôt sur le revenu</span>"
+    ]
+  },
+  {
+    "objectID": "_impot_revenu.html#continuités-et-ruptures",
+    "href": "_impot_revenu.html#continuités-et-ruptures",
+    "title": "1  L’impôt sur le revenu",
+    "section": "1.4 Continuités et ruptures",
+    "text": "1.4 Continuités et ruptures\nOn remonte aussi loin que les textes le permettent. Les périodes sont des périodes d’application, rattachées à chaque texte :\nfrom socle import dispositif\nfrom socle.quarto import racine\ndisp = dispositif.charger(racine() / \"dispositifs\" / \"impot-revenu.yml\")\nMarkdown(dispositif.chronologie_md(disp))\n\n\n\nPériode\nRégime\nTexte(s)\n\n\n\n\n1903-1960 (époque coloniale, AOF)\nÀ reconstituer — Fiscalité directe coloniale de l’Afrique occidentale française, dont la Côte d’Ivoire est une colonie (fédération dirigée depuis Dakar) : impôt de capitation (forfait par tête), puis impôts cédulaires sur le revenu hérités du modèle français dans les années 1930-1940. Barèmes et textes précis à reconstituer dans les Journaux officiels de l’AOF et de la colonie de Côte d’Ivoire.\n\n\n\nDécret du 18 octobre 1904 réorganisant l’Afrique occidentale française (budgets fédéral et territoriaux)\n\n\n\n\n1960-2023\nÀ reconstituer — Après l’indépendance (1960), les salaires sont frappés par TROIS impôts cédulaires distincts, codifiés au Code général des impôts : l’impôt sur les traitements et salaires (IS, dit « impôt sur salaire »), la contribution nationale pour le développement économique, culturel et social de la Nation (CN) et l’impôt général sur le revenu (IGR). L’IGR est calculé sur un système de parts (quotient familial) et peut, cumulé aux autres cédules, porter le taux marginal effectif très haut. La base salariale bénéficie d’un abattement général de 20 %. Barèmes détaillés et lois modificatrices successives à reconstituer dans les Journaux officiels.\n\n\n\nCode général des impôts (impôts cédulaires sur les traitements et salaires — IS, CN, IGR)\n\n\n\n\nrevenus à partir de 2024\nRupture — Rupture majeure : la réforme des impôts sur les traitements et salaires fusionne les trois impôts cédulaires (IS, CN, IGR) en un impôt unique et progressif, l’impôt sur les traitements, salaires, pensions et rentes viagères (ITS). Barème mensuel à six tranches de 0 % à 32 % ; l’abattement général de 20 % et le quotient familial de l’IGR sont supprimés, ce dernier remplacé par une réduction d’impôt pour charges de famille (RICF). La fraction mensuelle exonérée est portée de 300 000 à 320 000 FCFA.\n\n\n\nOrdonnance n° 2023-719 du 13 septembre 2023 portant réforme des impôts sur les traitements et salaires, art. 119 bis (barème progressif) du CGI ; Annexe fiscale à la loi de finances n° 2023-1000 du 18 décembre 2023 portant Budget de l’État pour l’année 2024 (entrée en vigueur de la réforme), art. 5 (déclaration unique des impôts sur salaires et des cotisations sociales)\n\n\n\n\n\n\n\n\n\n\n\nPortée de ces repères\n\n\n\nCette page documente l’impôt sur les salaires. Les revenus non salariaux (bénéfices industriels et commerciaux, revenus fonciers, etc.) relèvent d’autres chapitres du Code général des impôts, non traités ici. Les barèmes antérieurs à 2024 restent à reconstituer à partir des Journaux officiels.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>L'impôt sur le revenu</span>"
+    ]
+  },
+  {
+    "objectID": "_impot_revenu.html#base-législative",
+    "href": "_impot_revenu.html#base-législative",
+    "title": "1  L’impôt sur le revenu",
+    "section": "Base législative",
+    "text": "Base législative\nLes textes qui régissent le dispositif, du plus ancien au plus récent :\nMarkdown(dispositif.base_legislative_md(disp))\n\nDécret du 18 octobre 1904 réorganisant l’Afrique occidentale française (budgets fédéral et territoriaux)\nCode général des impôts (impôts cédulaires sur les traitements et salaires — IS, CN, IGR)\nOrdonnance n° 2023-719 du 13 septembre 2023 portant réforme des impôts sur les traitements et salaires, art. 119 bis (barème progressif) du CGI\nAnnexe fiscale à la loi de finances n° 2023-1000 du 18 décembre 2023 portant Budget de l’État pour l’année 2024 (entrée en vigueur de la réforme), art. 5 (déclaration unique des impôts sur salaires et des cotisations sociales)\n\n\n\n\n\nUrsula Dutauziet (2024), Côte d’Ivoire : quelles sont les nouveautés apportées par l’ordonnance n°2023-719 et par la loi de finances pour 2024 ?, Blog Deloitte Société d’Avocats https://blog.avocats.deloitte.fr/cote-divoire-quelles-sont-les-nouveautes-apportees-par-lordonnance-n2023-719-et-par-la-loi-de-finances-pour-2024/.\n\n\nMinistère des Finances et du Budget, DGI (2024), Précisions relatives aux aménagements des impôts sur les traitements, salaires, pensions et rentes viagères à la charge des salariés (n° 00026 MFB/DGI/DLCD du 3 janvier 2024) https://www.dgi.gouv.ci/assets/documents/DOCTRINE%20FISCALE%202024/IMPOTS%20DIRECTS/IMPOT%20SUR%20LES%20TRAITEMENTS,%20SALAIRES,%20PENSIONS%20ET%20RENTES%20VIAGERES/N%C2%B0%2000026%20MFB%20DGI%20DLCD%20DU%2003%20JAN%202024%20Pr%C3%A9cisions%20relatives%20aux%20am%C3%A9nagements%20...%20des%20salari%C3%A9s.pdf.\n\n\nOrdonnance n° 2023-719 du 13 septembre 2023 portant réforme des impôts sur les traitements et salaires https://cotedivoirepaie.ci/wp-content/uploads/2023/10/ORDONNANCE-2023-719-DU-13-09-23-REFORME-DES-IMPOTS.pdf.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>L'impôt sur le revenu</span>"
+    ]
+  },
+  {
+    "objectID": "_impots_indirects.html",
+    "href": "_impots_indirects.html",
+    "title": "2  Les impôts indirects",
+    "section": "",
+    "text": "2.1 La taxe sur la valeur ajoutée\nLes deux grands impôts indirects de la Côte d’Ivoire sont la taxe sur la valeur ajoutée (TVA), qui frappe la consommation intérieure, et les droits de douane, qui frappent les importations et sont encadrés par le tarif extérieur commun de la CEDEAO. Les taux sont saisis d’après les textes (Code général des impôts, textes communautaires et circulaires des Douanes), sans modèle de calcul.\nLa TVA est un impôt général sur la consommation, assis sur la valeur ajoutée à chaque stade et supporté in fine par le consommateur. En Côte d’Ivoire, elle est codifiée au Code général des impôts : seules les entreprises relevant d’un régime réel (chiffre d’affaires supérieur à 200 M FCFA) la facturent (Ivoire-Juriste 2025). Elle comporte un taux normal et un taux réduit. Le bloc ci-dessous présente, en onglets, le graphique des deux taux, les données (table interactive, triable et filtrable, avec le champ d’application de chaque taux) et les sources.\nFigure 2.1 — Taux de la taxe sur la valeur ajoutée, Côte d’Ivoire\n\n\n\n📈 Graphique📊 Données🔗 Sources\n\n\n\n\nSource : Taux de TVA : Code général des impôts de Côte d’Ivoire, art. 359 (taux normal et taux réduit).\n\n\n\n\n\n\n\nComment lire cette figure\n\n\n\nDeux taux (art. 359 du CGI) : taux normal de 18 % (cas général) et taux réduit de 9 % (liste limitative de produits).\n\n\n\n\n⬇️ Télécharger les données (sourcées)\n\n\n\n\n\n                                \n        &lt;g transform=\"translate(450 152)\"&gt;\n            &lt;polyline points=\"-15,-20 -35,-20 -35,40 25,40 25,20\" /&gt;\n            &lt;rect x=\"-15\" y=\"-40\" width=\"60\" height=\"60\" /&gt;\n        &lt;/g&gt;\n\n        &lt;g transform=\"translate(50 352)\"&gt;\n            &lt;polygon points=\"-35,-5 0,-40 35,-5\" /&gt;\n            &lt;polygon points=\"-35,10 0,45 35,10\" /&gt;\n        &lt;/g&gt;\n\n        &lt;g transform=\"translate(75 250)\"&gt;\n            &lt;polyline points=\"-30,30 -60,0 -30,-30\" /&gt;\n            &lt;polyline points=\"0,30 -30,0 0,-30\" /&gt;\n        &lt;/g&gt;\n\n        &lt;g transform=\"translate(425 250) rotate(180)\"&gt;\n            &lt;polyline points=\"-30,30 -60,0 -30,-30\" /&gt;\n            &lt;polyline points=\"0,30 -30,0 0,-30\" /&gt;\n        &lt;/g&gt;\n    &lt;/g&gt;\n&lt;/g&gt;\n\n Loading ITables v2.9.2 from the internet… (need help?)\n\n\n\n\n\n\n\n\n\n🔒ⓘTaux\n\n\nNiveau (%)\n\n\nChamp\n\n\n\n\n\n\nTaux normal\n\n\n18.0\n\n\ncas général (art. 359 du CGI)\n\n\n\n\nTaux réduit\n\n\n9.0\n\n\nlait et lait infantile, pâtes alimentaires à base de semoule de blé dur à 100 %, produits pétroliers, viande et riz de luxe\n\n\n\n\n\n\n\n\n\n\n\nTaux de la taxe sur la valeur ajoutée (art. 359 du CGI)\n\npérimètre : Taux légaux de la TVA en vigueur.\nLe taux normal, longtemps fixé à 20 %, a été ramené à 18 % par la loi de finances pour 2003, en cohérence avec la fourchette communautaire de l’UEMOA (15 % à 20 %) (OCDE 2016). Le taux réduit de 9 % est prévu par l’article 359 du CGI pour une liste limitative de produits (Ivoire-Juriste 2025).\nDe nombreuses opérations sont exonérées (articles 355 à 357 du CGI) : produits alimentaires non transformés de première nécessité (riz, igname, manioc, poisson et viande non transformés), ventes de journaux, périodiques et livres, soins médicaux, activité d’enseignement, tranche sociale d’eau et d’électricité, vente et transport de gaz butane, ainsi que les exportations (Ivoire-Juriste 2025).",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Les impôts indirects</span>"
+    ]
+  },
+  {
+    "objectID": "_impots_indirects.html#la-taxe-sur-la-valeur-ajoutée",
+    "href": "_impots_indirects.html#la-taxe-sur-la-valeur-ajoutée",
+    "title": "2  Les impôts indirects",
+    "section": "",
+    "text": "Évolution récente (2026)\n\n\n\nL’annexe fiscale à la loi de finances pour 2026 a supprimé plusieurs exonérations (aliments pour bétail et leurs intrants, intrants des engrais, fibres de jute et de sisal). Pour atténuer l’impact, l’ordonnance n° 2026-03 du 7 janvier 2026 leur applique le taux réduit de 9 % au lieu de 18 %, à compter du 17 janvier 2026 (Direction générale des impôts 2026).\n\n\n\n2.1.1 Continuités et ruptures\nMarkdown(dispositif.chronologie_md(dispositif.charger(R / \"tva.yml\")))\n\n\n\nPériode\nRégime\nTexte(s)\n\n\n\n\norigines (avant 2003)\nÀ reconstituer — La Côte d’Ivoire a introduit une taxe sur la valeur ajoutée dans le sillage du modèle français et de l’harmonisation régionale. Le taux normal a d’abord été fixé à 20 %. Les textes d’origine et les barèmes antérieurs sont à reconstituer sur source primaire (Journaux officiels, versions anciennes du Code général des impôts).\n\n\n\nCode général des impôts (TVA au taux normal de 20 %) — textes d’origine à reconstituer\n\n\n\n\nà partir de 2003\nRupture — La loi de finances pour 2003 ramène le taux normal de la TVA de 20 % à 18 %, niveau comparable à celui des pays voisins de l’UEMOA (fourchette communautaire de 15 % à 20 %).\n\n\n\nLoi de finances pour la gestion 2003 (taux normal de TVA ramené de 20 % à 18 %)\n\n\n\n\nrégime en vigueur (codifié au CGI)\nLe Code général des impôts fixe un taux normal de 18 % (cas général) et un taux réduit de 9 % limitativement applicable à certains produits (lait et lait infantile, pâtes alimentaires à base de semoule de blé dur à 100 %, produits pétroliers, viande et riz de luxe). Le champ de la TVA (livraisons de biens et prestations de services d’un assujetti au régime réel, seuil de chiffre d’affaires de 200 M FCFA) et les exonérations (produits alimentaires non transformés de première nécessité, presse et livres, soins médicaux, enseignement, gaz butane, etc.) sont codifiés aux mêmes articles.\n\n\n\nCode général des impôts de la Côte d’Ivoire, art. 339 (champ), art. 347 (seuil 200 M), art. 355-357 (exonérations), art. 359 (taux 18 % et 9 %)\n\n\n\n\nà partir de 2026\nRupture — L’annexe fiscale à la loi de finances pour 2026 (article 6) supprime plusieurs exonérations de TVA (fibres de jute et de sisal, aliments pour bétail et leurs intrants et emballages, intrants des engrais), soumettant les produits concernés au taux de 18 %. Pour en atténuer l’impact, l’ordonnance n° 2026-03 du 7 janvier 2026 institue un taux réduit de 9 % en lieu et place du taux de 18 % pour ces produits ; la mesure entre en vigueur le 17 janvier 2026.\n\n\n\nAnnexe fiscale à la loi de finances n° 2025-987 du 19 décembre 2025 portant Budget de l’État pour l’année 2026, art. 6 (suppression d’exonérations de TVA) ; Ordonnance n° 2026-03 du 7 janvier 2026 instituant un taux réduit de TVA de 9 % (communiqué DGI du 16 janvier 2026)\n\n\n\n\n\n\n\n\n\n\n\nÀ confirmer\n\n\n\nLes quotités de TVA antérieures à 2003 et les textes d’origine (passage au taux de 20 %, puis historique des taux réduits) restent à reconstituer sur les versions anciennes du Code général des impôts et les Journaux officiels.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Les impôts indirects</span>"
+    ]
+  },
+  {
+    "objectID": "_impots_indirects.html#les-droits-de-douane",
+    "href": "_impots_indirects.html#les-droits-de-douane",
+    "title": "2  Les impôts indirects",
+    "section": "2.2 Les droits de douane",
+    "text": "2.2 Les droits de douane\nLes importations originaires de pays tiers (hors zone CEDEAO) supportent un droit de douane selon le tarif extérieur commun de la CEDEAO, appliqué en Côte d’Ivoire depuis le 1ᵉʳ janvier 2015 (Direction générale des douanes 2017). Il comporte cinq bandes de taux ad valorem, auxquelles s’ajoutent des prélèvements communautaires. Le bloc ci-dessous présente, en onglets, le graphique des bandes, les données (table interactive) et les sources.\n\n\n\nFigure 2.2 — Les cinq bandes du tarif extérieur commun de la CEDEAO, Côte d’Ivoire\n\n\n\n📈 Graphique📊 Données🔗 Sources\n\n\n\n\nSource : Tarif extérieur commun de la CEDEAO (cinq bandes), appliqué en Côte d’Ivoire depuis le 1er janvier 2015 — Douanes ivoiriennes.\n\n\n\n\n\n\n\nComment lire cette figure\n\n\n\nCinq bandes, de 0 % (biens sociaux essentiels) à 35 % (biens spécifiques pour le développement économique).\n\n\n\n\n⬇️ Télécharger les données (sourcées)\n\n\n\n\n\n                                \n        &lt;g transform=\"translate(450 152)\"&gt;\n            &lt;polyline points=\"-15,-20 -35,-20 -35,40 25,40 25,20\" /&gt;\n            &lt;rect x=\"-15\" y=\"-40\" width=\"60\" height=\"60\" /&gt;\n        &lt;/g&gt;\n\n        &lt;g transform=\"translate(50 352)\"&gt;\n            &lt;polygon points=\"-35,-5 0,-40 35,-5\" /&gt;\n            &lt;polygon points=\"-35,10 0,45 35,10\" /&gt;\n        &lt;/g&gt;\n\n        &lt;g transform=\"translate(75 250)\"&gt;\n            &lt;polyline points=\"-30,30 -60,0 -30,-30\" /&gt;\n            &lt;polyline points=\"0,30 -30,0 0,-30\" /&gt;\n        &lt;/g&gt;\n\n        &lt;g transform=\"translate(425 250) rotate(180)\"&gt;\n            &lt;polyline points=\"-30,30 -60,0 -30,-30\" /&gt;\n            &lt;polyline points=\"0,30 -30,0 0,-30\" /&gt;\n        &lt;/g&gt;\n    &lt;/g&gt;\n&lt;/g&gt;\n\n Loading ITables v2.9.2 from the internet… (need help?)\n\n\n\n\n\n\n\n\n\n🔒ⓘBande\n\n\nTaux (%)\n\n\nCatégorie de biens\n\n\n\n\n\n\n0%\n\n\n0.0\n\n\nCatégorie 0 — biens sociaux essentiels (médicaments, livres, intrants agricoles de base)\n\n\n\n\n5%\n\n\n5.0\n\n\nCatégorie 1 — matières premières de base, biens d’équipement, intrants spécifiques\n\n\n\n\n10%\n\n\n10.0\n\n\nCatégorie 2 — intrants et produits intermédiaires\n\n\n\n\n20%\n\n\n20.0\n\n\nCatégorie 3 — biens de consommation finale\n\n\n\n\n35%\n\n\n35.0\n\n\nCatégorie 4 — biens spécifiques pour le développement économique\n\n\n\n\n\n\n\n\n\n\n\nBandes tarifaires du tarif extérieur commun de la CEDEAO\n\npérimètre : Droits de douane à l’importation hors zone CEDEAO.\n\n\n\n\n\n\n\n\nS’ajoutent au droit de douane les prélèvements communautaires assis sur la valeur CAF, dont les taux sont fixés par le TEC et les textes des Douanes ivoiriennes (Direction générale des douanes 2017) :\nprelevements = [\n    (\"Redevance statistique (RS)\", \"1 %\"),\n    (\"Prélèvement communautaire de la CEDEAO (PCC)\", \"0,5 %\"),\n    (\"Prélèvement communautaire de solidarité de l'UEMOA (PCS)\", \"0,8 %\"),\n    (\"Prélèvement de l'Union africaine (PUA)\", \"0,2 %\"),\n]\nlignes = [\"| Prélèvement | Taux |\", \"|---|---|\"]\nfor lib, taux in prelevements:\n    lignes.append(f\"| {lib} | **{taux}** |\")\nMarkdown(\"\\n\".join(lignes))\n\n\n\nPrélèvement\nTaux\n\n\n\n\nRedevance statistique (RS)\n1 %\n\n\nPrélèvement communautaire de la CEDEAO (PCC)\n0,5 %\n\n\nPrélèvement communautaire de solidarité de l’UEMOA (PCS)\n0,8 %\n\n\nPrélèvement de l’Union africaine (PUA)\n0,2 %\n\n\n\nAvant 2015, la Côte d’Ivoire appliquait le tarif extérieur commun de l’UEMOA, à quatre bandes (0 %, 5 %, 10 %, 20 %). Le TEC CEDEAO y a ajouté une cinquième bande à 35 % (catégorie 4), instituée par l’Acte additionnel A/SA.1/06/09 du 22 juin 2009 (Décision A/DEC.17/01/06 du 12 janvier 2006 portant adoption du tarif extérieur commun de la CEDEAO (cinquième bande ajoutée par l’Acte additionnel A/SA.1/06/09 du 22 juin 2009)).\n\n2.2.1 Continuités et ruptures\nMarkdown(dispositif.chronologie_md(dispositif.charger(R / \"droits-douane.yml\")))\n\n\n\nPériode\nRégime\nTexte(s)\n\n\n\n\n1960-1999 (tarifs nationaux)\nÀ reconstituer — Avant l’union douanière régionale, la Côte d’Ivoire appliquait ses propres tarifs douaniers à l’importation. Les quotités et les textes successifs sont à reconstituer sur source primaire (Journaux officiels, Code des douanes).\n\n\n\nCode des douanes et tarifs douaniers nationaux — textes à reconstituer\n\n\n\n\n2000-2014\nRupture — Mise en place du tarif extérieur commun de l’UEMOA (union douanière) : quatre bandes de droit de douane (0 %, 5 %, 10 %, 20 %), auxquelles s’ajoutent la redevance statistique et le prélèvement communautaire de solidarité de l’UEMOA.\n\n\n\nTarif extérieur commun de l’UEMOA (quatre catégories de droit de douane)\n\n\n\n\ndepuis le 1er janvier 2015\nRupture — La Côte d’Ivoire migre vers le tarif extérieur commun de la CEDEAO. Il ajoute une cinquième bande (catégorie 4, « biens spécifiques pour le développement économique ») aux quatre bandes héritées de l’UEMOA, portant la structure à cinq taux de droit de douane ad valorem : 0 %, 5 %, 10 %, 20 % et 35 %. S’y ajoutent les prélèvements communautaires : redevance statistique (RS) 1 %, prélèvement communautaire de la CEDEAO (PCC) 0,5 %, prélèvement communautaire de solidarité de l’UEMOA (PCS) 0,8 % et prélèvement de l’Union africaine (PUA) 0,2 %.\n\n\n\nDécision A/DEC.17/01/06 du 12 janvier 2006 portant adoption du tarif extérieur commun de la CEDEAO (cinquième bande ajoutée par l’Acte additionnel A/SA.1/06/09 du 22 juin 2009) ; Circulaire n° 1687/MPMB/DGD du 29 décembre 2014 des Douanes ivoiriennes (entrée en vigueur du TEC CEDEAO au 1er janvier 2015) ; Circulaire n° 1883 du 12 décembre 2017 des Douanes ivoiriennes (taux RS 1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %)\n\n\n\n\n\n\n\n\n\n\n\nPortée de ces repères\n\n\n\nCette page documente les taux en vigueur de la TVA et des droits de douane. Les droits d’accises (tabac, alcools, produits pétroliers), les taxes spécifiques et les régimes dérogatoires (exonérations d’investissement, zones franches) relèvent d’autres chapitres, non traités ici. Les tarifs douaniers nationaux antérieurs à l’union douanière restent à reconstituer à partir des Journaux officiels.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Les impôts indirects</span>"
+    ]
+  },
+  {
+    "objectID": "_impots_indirects.html#base-législative",
+    "href": "_impots_indirects.html#base-législative",
+    "title": "2  Les impôts indirects",
+    "section": "Base législative",
+    "text": "Base législative\nLes textes qui régissent les deux dispositifs, du plus ancien au plus récent :\ntva = dispositif.charger(R / \"tva.yml\")\ndouane = dispositif.charger(R / \"droits-douane.yml\")\nMarkdown(dispositif.base_legislative_md(tva) + \"\\n\" + dispositif.base_legislative_md(douane))\n\nCode général des impôts (TVA au taux normal de 20 %) — textes d’origine à reconstituer\nLoi de finances pour la gestion 2003 (taux normal de TVA ramené de 20 % à 18 %)\nCode général des impôts de la Côte d’Ivoire, art. 339 (champ), art. 347 (seuil 200 M), art. 355-357 (exonérations), art. 359 (taux 18 % et 9 %)\nAnnexe fiscale à la loi de finances n° 2025-987 du 19 décembre 2025 portant Budget de l’État pour l’année 2026, art. 6 (suppression d’exonérations de TVA)\nOrdonnance n° 2026-03 du 7 janvier 2026 instituant un taux réduit de TVA de 9 % (communiqué DGI du 16 janvier 2026)\nCode des douanes et tarifs douaniers nationaux — textes à reconstituer\nTarif extérieur commun de l’UEMOA (quatre catégories de droit de douane)\nDécision A/DEC.17/01/06 du 12 janvier 2006 portant adoption du tarif extérieur commun de la CEDEAO (cinquième bande ajoutée par l’Acte additionnel A/SA.1/06/09 du 22 juin 2009)\nCirculaire n° 1687/MPMB/DGD du 29 décembre 2014 des Douanes ivoiriennes (entrée en vigueur du TEC CEDEAO au 1er janvier 2015)\nCirculaire n° 1883 du 12 décembre 2017 des Douanes ivoiriennes (taux RS 1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %)\n\n\n\n\n\nDécision A/DEC.17/01/06 du 12 janvier 2006 portant adoption du tarif extérieur commun de la CEDEAO (cinquième bande ajoutée par l’Acte additionnel A/SA.1/06/09 du 22 juin 2009) https://www.douanes.ci/info/tec.\n\n\nDirection générale des douanes (2017), Circulaire n° 1883 du 12 décembre 2017 : application du tarif extérieur commun de la CEDEAO (version 2017 du Système harmonisé ; taux RS 1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %) https://www.douanes.ci/node/40613.\n\n\nDirection générale des impôts (2026), Communiqué relatif à l’entrée en vigueur du taux réduit de TVA de 9 % (ordonnance n° 2026-03 du 7 janvier 2026) https://www.fne.dgi.gouv.ci/uploads/communiques/pdf_696e12da46ae5_COMMUNIQUE_TAUX_REDUIT.pdf.\n\n\nIvoire-Juriste (2025), TVA en Côte d’Ivoire : qui doit payer, quand et comment ? Le guide complet (taux, champ et exonérations du Code général des impôts), Ivoire-Juriste https://blog.ivoire-juriste.com/2025/11/tva-en-cote-divoire-qui-doit-payer-quand-et-comment.html.\n\n\nOCDE (2016), De l’économie en développement à l’économie de marché émergente : les défis de la politique fiscale en Côte d’Ivoire https://www.oecd.org/content/dam/oecd/fr/publications/reports/2016/07/from-a-developing-to-an-emerging-economy-cote-d-ivoire-s-tax-policy-challenges_g17a282d/5jlwj0564cxt-fr.pdf.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Les impôts indirects</span>"
+    ]
+  },
+  {
+    "objectID": "_glossaire.html",
+    "href": "_glossaire.html",
+    "title": "Glossaire",
+    "section": "",
+    "text": "Année de base\nAnnée de référence des comptes nationaux : les prix de cette année servent à mesurer le PIB en volume et la structure de l’économie y est figée. Elle est périodiquement actualisée. En Côte d’Ivoire, la base est passée de 1996 à 2015.\nVoir aussi : Changement de base, Système de comptabilité nationale.",
+    "crumbs": [
+      "Annexes",
+      "Glossaire"
+    ]
+  },
+  {
+    "objectID": "_glossaire.html#g-rebasing",
+    "href": "_glossaire.html#g-rebasing",
+    "title": "Glossaire",
+    "section": "Changement de base",
+    "text": "Changement de base\nRénovation des comptes nationaux qui actualise l’année de base (et parfois le système comptable). En Côte d’Ivoire, le passage à la base 2015 (SCN 2008), annoncé en mars 2020, a relevé le PIB d’environ +38,2 %. Un changement de base crée une rupture dans les séries.\nSynonymes : rebasage.\nVoir aussi : Année de base, Système de comptabilité nationale.",
+    "crumbs": [
+      "Annexes",
+      "Glossaire"
+    ]
+  },
+  {
+    "objectID": "_glossaire.html#g-impot-cedulaire",
+    "href": "_glossaire.html#g-impot-cedulaire",
+    "title": "Glossaire",
+    "section": "Impôt cédulaire",
+    "text": "Impôt cédulaire\nImpôt frappant séparément chaque catégorie (cédule) de revenu. Hérité du modèle français (lois de 1914-1917), ce système précède l’impôt synthétique sur le revenu global. Jusqu’en 2023, les salaires ivoiriens supportaient trois cédules distinctes, fusionnées depuis dans l’ITS.\nVoir aussi : Impôt sur les traitements, salaires, pensions et rentes viagères, Impôt général sur le revenu.",
+    "crumbs": [
+      "Annexes",
+      "Glossaire"
+    ]
+  },
+  {
+    "objectID": "_glossaire.html#g-igr",
+    "href": "_glossaire.html#g-igr",
+    "title": "Glossaire",
+    "section": "Impôt général sur le revenu (IGR)",
+    "text": "Impôt général sur le revenu (IGR)\nAncien impôt progressif coiffant les impôts cédulaires sur les salaires, calculé sur un système de parts (quotient familial). Supprimé sur les salaires par la réforme de 2024, qui l’a fondu dans l’ITS et a remplacé son quotient familial par une réduction d’impôt pour charges de famille.\nVoir aussi : Impôt cédulaire, Quotient familial, Réduction d’impôt pour charges de famille.",
+    "crumbs": [
+      "Annexes",
+      "Glossaire"
+    ]
+  },
+  {
+    "objectID": "_glossaire.html#g-its",
+    "href": "_glossaire.html#g-its",
+    "title": "Glossaire",
+    "section": "Impôt sur les traitements, salaires, pensions et rentes viagères (ITS)",
+    "text": "Impôt sur les traitements, salaires, pensions et rentes viagères (ITS)\nImpôt unique et progressif frappant les revenus salariaux en Côte d’Ivoire depuis 2024. Il résulte de la fusion de trois anciens impôts cédulaires (impôt sur salaire, contribution nationale et impôt général sur le revenu). Son barème mensuel comporte six tranches, de 0 % à 32 %.\nSynonymes : impôt sur salaire.\nVoir aussi : Impôt cédulaire, Réduction d’impôt pour charges de famille.",
+    "crumbs": [
+      "Annexes",
+      "Glossaire"
+    ]
+  },
+  {
+    "objectID": "_glossaire.html#g-pression-fiscale",
+    "href": "_glossaire.html#g-pression-fiscale",
+    "title": "Glossaire",
+    "section": "Pression fiscale",
+    "text": "Pression fiscale\nRapport entre les recettes fiscales (ou les prélèvements obligatoires) et le produit intérieur brut, exprimé en pourcentage. Il mesure le poids du prélèvement public dans l’économie ; un ratio incluant les dons en constitue un majorant.\nSynonymes : taux de pression fiscale.\nVoir aussi : Prélèvements obligatoires, Tableau des opérations financières de l’État.",
+    "crumbs": [
+      "Annexes",
+      "Glossaire"
+    ]
+  },
+  {
+    "objectID": "_glossaire.html#g-prelevements-communautaires",
+    "href": "_glossaire.html#g-prelevements-communautaires",
+    "title": "Glossaire",
+    "section": "Prélèvements communautaires",
+    "text": "Prélèvements communautaires\nPrélèvements additionnels aux droits de douane finançant les institutions régionales. En Côte d’Ivoire : redevance statistique (1 %), prélèvement communautaire de la CEDEAO (0,5 %), prélèvement communautaire de solidarité de l’UEMOA (0,8 %) et prélèvement de l’Union africaine (0,2 %).\nVoir aussi : Tarif extérieur commun.",
+    "crumbs": [
+      "Annexes",
+      "Glossaire"
+    ]
+  },
+  {
+    "objectID": "_glossaire.html#g-prelevements-obligatoires",
+    "href": "_glossaire.html#g-prelevements-obligatoires",
+    "title": "Glossaire",
+    "section": "Prélèvements obligatoires",
+    "text": "Prélèvements obligatoires\nEnsemble des impôts, taxes et cotisations sociales effectivement versés aux administrations publiques, sans contrepartie directe. Dans le plan comptes nationaux, ils réunissent les catégories « recette fiscale » et « cotisation ».\nVoir aussi : Pression fiscale, Tableau des opérations financières de l’État.",
+    "crumbs": [
+      "Annexes",
+      "Glossaire"
+    ]
+  },
+  {
+    "objectID": "_glossaire.html#g-quotient-familial",
+    "href": "_glossaire.html#g-quotient-familial",
+    "title": "Glossaire",
+    "section": "Quotient familial",
+    "text": "Quotient familial\nMécanisme de parts modulant l’impôt selon la composition du foyer (conjoint, enfants à charge). Il régissait l’ancien IGR ivoirien ; la réforme de 2024 l’a remplacé, pour les salaires, par une réduction d’impôt forfaitaire selon la situation de famille.\nSynonymes : parts.\nVoir aussi : Impôt général sur le revenu, Réduction d’impôt pour charges de famille.",
+    "crumbs": [
+      "Annexes",
+      "Glossaire"
+    ]
+  },
+  {
+    "objectID": "_glossaire.html#g-ricf",
+    "href": "_glossaire.html#g-ricf",
+    "title": "Glossaire",
+    "section": "Réduction d’impôt pour charges de famille (RICF)",
+    "text": "Réduction d’impôt pour charges de famille (RICF)\nRéduction imputée sur l’impôt brut selon la situation de famille du salarié, instaurée par la réforme de 2024. Elle remplace le quotient familial de l’ancien IGR : l’allègement familial n’agit plus sur la base imposable mais directement sur le montant de l’impôt.\nVoir aussi : Impôt sur les traitements, salaires, pensions et rentes viagères, Quotient familial.",
+    "crumbs": [
+      "Annexes",
+      "Glossaire"
+    ]
+  },
+  {
+    "objectID": "_glossaire.html#g-scn",
+    "href": "_glossaire.html#g-scn",
+    "title": "Glossaire",
+    "section": "Système de comptabilité nationale (SCN)",
+    "text": "Système de comptabilité nationale (SCN)\nCadre international normalisant la mesure du PIB et des agrégats. La Côte d’Ivoire est passée du SCN 1993 (base 1996) au SCN 2008 (base 2015).\nVoir aussi : Année de base.",
+    "crumbs": [
+      "Annexes",
+      "Glossaire"
+    ]
+  },
+  {
+    "objectID": "_glossaire.html#g-tofe",
+    "href": "_glossaire.html#g-tofe",
+    "title": "Glossaire",
+    "section": "Tableau des opérations financières de l’État (TOFE)",
+    "text": "Tableau des opérations financières de l’État (TOFE)\nPrésentation synthétique des recettes, des dépenses et du financement de l’État selon les normes des finances publiques. En Côte d’Ivoire, il est diffusé par la BCEAO (base EDEN) et sert de cadre comptable pour situer chaque impôt dans les recettes publiques.\nVoir aussi : Prélèvements obligatoires, Pression fiscale.",
+    "crumbs": [
+      "Annexes",
+      "Glossaire"
+    ]
+  },
+  {
+    "objectID": "_glossaire.html#g-tarif-exterieur-commun",
+    "href": "_glossaire.html#g-tarif-exterieur-commun",
+    "title": "Glossaire",
+    "section": "Tarif extérieur commun (TEC)",
+    "text": "Tarif extérieur commun (TEC)\nDroit de douane uniforme appliqué par les États d’une union douanière aux importations hors zone. Le TEC de la CEDEAO, appliqué en Côte d’Ivoire depuis 2015, comporte cinq bandes : 0 %, 5 %, 10 %, 20 % et 35 %.\nVoir aussi : Prélèvements communautaires.",
+    "crumbs": [
+      "Annexes",
+      "Glossaire"
+    ]
+  },
+  {
+    "objectID": "_glossaire.html#g-taux-reduit",
+    "href": "_glossaire.html#g-taux-reduit",
+    "title": "Glossaire",
+    "section": "Taux réduit (TVA)",
+    "text": "Taux réduit (TVA)\nTaux de TVA inférieur au taux normal, appliqué à certains biens limitativement énumérés par l’article 359 du Code général des impôts ; en Côte d’Ivoire, 9 % pour le lait, les pâtes de blé dur à 100 %, les produits pétroliers, la viande et le riz de luxe.\nVoir aussi : Taxe sur la valeur ajoutée.",
+    "crumbs": [
+      "Annexes",
+      "Glossaire"
+    ]
+  },
+  {
+    "objectID": "_glossaire.html#g-tva",
+    "href": "_glossaire.html#g-tva",
+    "title": "Glossaire",
+    "section": "Taxe sur la valeur ajoutée (TVA)",
+    "text": "Taxe sur la valeur ajoutée (TVA)\nImpôt général sur la consommation, assis sur la valeur ajoutée à chaque stade et supporté in fine par le consommateur. En Côte d’Ivoire : taux normal de 18 % et taux réduit de 9 %, codifiés au Code général des impôts ; seules les entreprises au régime réel (chiffre d’affaires supérieur à 200 M FCFA) la facturent.\nVoir aussi : Taux réduit (TVA).",
+    "crumbs": [
+      "Annexes",
+      "Glossaire"
+    ]
+  }
+]

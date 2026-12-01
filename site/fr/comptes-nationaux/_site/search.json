@@ -1,0 +1,95 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Les comptes nationaux",
+    "section": "",
+    "text": "Présentation\nCe volume replace les dispositifs documentés dans ces repères au sein du cadre macro-économique : à quelle catégorie de recette ils appartiennent, sur quelle ligne du Tableau des opérations financières de l’État ils s’imputent, et ce qu’ils pèsent rapportés au produit intérieur brut. Les chiffres ne sont lus que dans des instantanés versionnés, et aucun ratio n’est calculé pour une année où une série manque.\nLa page Par les comptes nationaux expose cette perspective macro. Une annexe la complète : les comptes nationaux de la Côte d’Ivoire et leurs bases successives.",
+    "crumbs": [
+      "Présentation"
+    ]
+  },
+  {
+    "objectID": "_plan.html",
+    "href": "_plan.html",
+    "title": "1  Par les comptes nationaux",
+    "section": "",
+    "text": "1.1 Les dispositifs replacés par catégorie\nLes dispositifs documentés dans ces repères sont ici reliés au cadre de la comptabilité nationale : à quelle catégorie de recette ils appartiennent, et sur quelle ligne du Tableau des opérations financières de l’État (TOFE) ils s’imputent. Les chiffres ne sont lus que dans les instantanés versionnés du cache (le rendu ne dépend pas d’une source vive), et aucun ratio n’est calculé pour une année où l’une des deux séries manque.\nLes deux catégories recette fiscale et cotisation forment les prélèvements obligatoires. Pour l’instant, seuls des dispositifs de recette fiscale (impôt sur les traitements et salaires, TVA, droits de douane) sont rattachés ; les cotisations sociales et les prestations seront ajoutées à mesure que leurs dispositifs et leurs séries de rendement entreront au catalogue.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Par les comptes nationaux</span>"
+    ]
+  },
+  {
+    "objectID": "_plan.html#les-dispositifs-replacés-par-catégorie",
+    "href": "_plan.html#les-dispositifs-replacés-par-catégorie",
+    "title": "1  Par les comptes nationaux",
+    "section": "",
+    "text": "Tableau 1.1 — Rattachement des dispositifs au cadre macro\n\n\n\n\n\nDispositif\nCatégorie\nLigne du TOFE\n\n\n\n\nImpôt sur les traitements et salaires\nrecette_fiscale\nImpots directs\n\n\nTaxe sur la valeur ajoutée\nrecette_fiscale\nRecettes fiscales\n\n\nDroits de douane (tarif extérieur commun)\nrecette_fiscale\nImpots sur le commerce exterieur",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Par les comptes nationaux</span>"
+    ]
+  },
+  {
+    "objectID": "_plan.html#rendement-par-catégorie-dimpôt",
+    "href": "_plan.html#rendement-par-catégorie-dimpôt",
+    "title": "1  Par les comptes nationaux",
+    "section": "1.2 Rendement par catégorie d’impôt",
+    "text": "1.2 Rendement par catégorie d’impôt\nLe TOFE détaillé de la BCEAO (base EDEN) isole quelques lignes de rendement. On en tire des instantanés versionnés du cache, reliés aux dispositifs par serie_rendement dans le plan comptes nationaux. À ce stade, deux lignes seulement sont isolables sur la période 2018-2022 : l’agrégat « Recettes fiscales » et les « Impôts sur le commerce extérieur » (rendement des droits de douane). Les rendements propres de l’impôt sur les traitements et salaires et de la TVA ne sont pas isolables dans cette source (voir « Ce qui manque »).\n\n📈 Graphique📊 Données🔗 Sources\n\n\n\n\n\nFigure 1.1 — Rendement des droits de douane (impôts sur le commerce extérieur), Md FCFA\n\n\n\n\n\n\nNote de lecture. « Recettes fiscales » est l’agrégat de toutes les recettes fiscales ; les « Impôts sur le commerce extérieur » en sont une composante (rendement des droits de douane). Ne pas additionner les deux.\n\n\n\n\n\nTableau 1.2 — Rendement par catégorie d’impôt, en Md FCFA\n\n\n\n\n\n\n\n\n\n\nAnnée\nRecettes fiscales (agrégat)\nDroits de douane (tarif extérieur commun)\n\n\n\n\n2018\n3 651.1\n1 602.1\n\n\n2019\n3 972.3\n1 751.8\n\n\n2020\n4 149.2\n1 955.8\n\n\n2021\n5 096.0\n2 239.7\n\n\n2022\n5 616.7\n2 097.1\n\n\n\n\n\n\n\n\n\nBCEAO EDEN, TOFE détaillé de la Côte d’Ivoire, lignes « Recettes fiscales » et « Impôts sur le commerce extérieur », 2018-2022 (BCEAO).",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Par les comptes nationaux</span>"
+    ]
+  },
+  {
+    "objectID": "_plan.html#recettes-totales-de-létat-rapportées-au-pib",
+    "href": "_plan.html#recettes-totales-de-létat-rapportées-au-pib",
+    "title": "1  Par les comptes nationaux",
+    "section": "1.3 Recettes totales de l’État rapportées au PIB",
+    "text": "1.3 Recettes totales de l’État rapportées au PIB\nLa pression fiscale rapporte les recettes de l’État au PIB. On présente deux lectures, pour les seules années où les deux séries existent : (i) la pression fiscale stricto sensu, recettes fiscales (ci-recettes-fiscales) sur PIB nominal (ci-pib-nominal) ; (ii) la ligne « Recettes totales et dons » (ci-tofe-recettes) sur le même PIB, qui inclut les dons et les recettes non fiscales et constitue donc un majorant de la pression fiscale.\n\n📈 Graphique📊 Données🔗 Sources\n\n\n\n\n\nFigure 1.2 — Pression fiscale stricto sensu (recettes fiscales en % du PIB, base PIB 2015)\n\n\n\n\n\n\nNote de lecture. Ratio calculé uniquement pour les années présentes dans les deux instantanés (2018-2022). Recettes fiscales seules, hors dons et recettes non fiscales.\n\n\n\n\n\nTableau 1.3 — Pression fiscale stricto sensu (recettes fiscales / PIB)\n\n\n\n\n\n\n\n\n\n\n\nAnnée\nRecettes fiscales (Md FCFA)\nPIB nominal (Md FCFA)\nPression fiscale (% du PIB)\n\n\n\n\n2018\n3 651.1\n32 506.1\n11.2 %\n\n\n2019\n3 972.3\n35 379.0\n11.2 %\n\n\n2020\n4 149.2\n36 277.9\n11.4 %\n\n\n2021\n5 096.0\n40 366.9\n12.6 %\n\n\n2022\n5 616.7\n44 238.8\n12.7 %\n\n\n\n\n\n\n\n\n\nRecettes fiscales : BCEAO EDEN, TOFE de la Côte d’Ivoire, ligne « Recettes fiscales » (BCEAO).\nPIB nominal : BCEAO EDEN, comptes nationaux base 2015 (BCEAO ; ANStat 2025).\n\n\n\n\n\nRecettes totales et dons (majorant)\nPour mémoire, le même rapport établi sur la ligne « Recettes totales et dons » donne un majorant du taux de pression fiscale (il inclut dons et recettes non fiscales).\n\n📈 Graphique📊 Données🔗 Sources\n\n\n\n\n\nFigure 1.3 — Recettes totales et dons de l’État en % du PIB (base PIB 2015)\n\n\n\n\n\n\nNote de lecture. Ratio calculé uniquement pour les années présentes dans les deux instantanés (PIB 2018-2022). Inclut les dons : majorant du taux de pression fiscale.\n\n\n\n\n\nTableau 1.4 — Recettes totales et dons de l’État en % du PIB\n\n\n\n\n\n\n\n\n\n\n\nAnnée\nRecettes totales et dons (Md FCFA)\nPIB nominal (Md FCFA)\nEn % du PIB\n\n\n\n\n2018\n4 764.1\n32 506.1\n14.7 %\n\n\n2019\n5 158.4\n35 379.0\n14.6 %\n\n\n2020\n5 082.3\n36 277.9\n14.0 %\n\n\n2021\n6 140.2\n40 366.9\n15.2 %\n\n\n2022\n6 684.4\n44 238.8\n15.1 %\n\n\n\n\n\n\n\n\n\nRecettes : BCEAO EDEN, TOFE de la Côte d’Ivoire, ligne « Recettes totales et dons » (BCEAO).\nPIB nominal : BCEAO EDEN, comptes nationaux base 2015 (BCEAO ; ANStat 2025).\n\n\n\n\n\n\n\n\n\n\nDeux séries, une seule base de PIB\n\n\n\nLe PIB utilisé ici est en base 2015. Un ratio ne vaut qu’à l’intérieur d’une base : un changement de base déplace le dénominateur et donc le niveau du ratio — le passage de la base 1996 à la base 2015 a relevé le PIB ivoirien d’environ +38 %. Voir l’annexe comptes nationaux.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Par les comptes nationaux</span>"
+    ]
+  },
+  {
+    "objectID": "_plan.html#ce-qui-manque",
+    "href": "_plan.html#ce-qui-manque",
+    "title": "1  Par les comptes nationaux",
+    "section": "Ce qui manque",
+    "text": "Ce qui manque\nDeux briques complèteront cette vue macro, et sont portées au backlog du dépôt :\n\nRendement propre de l’ITS et de la TVA (serie_rendement des rattachements impot-revenu et tva) : la ligne « Impôts directs » est nulle (0,000) dans le TOFE BCEAO EDEN 2018-2022, et aucune ligne TVA n’y est isolée ; ces deux rendements restent à reconstituer depuis une autre source (annuaires DGI/DGD, lois de règlement). Une fois disponibles, ils compléteront les vues ratios_prelevements_md et structure_recettes_md de socle.plan. Le rendement des droits de douane (impôts sur le commerce extérieur) est, lui, déjà en cache (ci-commerce-exterieur).\nDésagrégation de l’agrégat « Recettes fiscales » par impôt (IR, TVA, autres impôts indirects), source à l’appui, pour une structure des recettes complète.\n\n\n\n\n\nANStat (2025), Changement de l’année de base des comptes nationaux avec le SCN 2008 (base 2015) https://www.anstat.ci/publication-details/d00dfecf740f3493b1ace3647f5b08c4513be1062802bc92148114306a6d29db85188d23b5b57ba939d259d86a200fd07d23782414d4d8f6c5264a78c0caac98.\n\n\nBCEAO, Base de données économiques et financières (EDEN) — Comptes nationaux https://edenpub.bceao.int/.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Par les comptes nationaux</span>"
+    ]
+  },
+  {
+    "objectID": "_annexe_comptes_nation.html",
+    "href": "_annexe_comptes_nation.html",
+    "title": "Annexe A — Annexe — Les comptes nationaux",
+    "section": "",
+    "text": "A.1 Le PIB nominal (base 2015)\nLe produit intérieur brut (PIB) de la Côte d’Ivoire est mesuré par l’Institut national de la statistique (INS, devenu ANStat) et diffusé, pour les pays de l’UEMOA, par la BCEAO (BCEAO). Comme toute grandeur de comptabilité nationale, il dépend d’une année de base et d’un système de comptabilité nationale : un changement de base crée une rupture dans les séries, et deux PIB exprimés dans des bases différentes ne sont pas comparables.\nLe PIB nominal ci-dessous est celui diffusé par la base EDEN de la BCEAO (BCEAO), exprimé en base 2015. La série est lue dans un instantané versionné (le rendu ne dépend pas de la source vive).\nFigure A.1 — PIB nominal de la Côte d’Ivoire (base 2015), en milliards de FCFA\n\n\n\n📈 Graphique📊 Données🔗 Sources\n\n\n\n\nSource : BCEAO EDEN, comptes nationaux (base 2015). Changements de base : voir la chronologie ci-dessous.\n\n\n\n\n\n\n\nComment lire cette figure\n\n\n\nSérie EDEN capturée puis mise en cache ; exprimée en base 2015.\n\n\n\n\n⬇️ Télécharger les données (sourcées)\n\n\n\n\n\n                                \n        &lt;g transform=\"translate(450 152)\"&gt;\n            &lt;polyline points=\"-15,-20 -35,-20 -35,40 25,40 25,20\" /&gt;\n            &lt;rect x=\"-15\" y=\"-40\" width=\"60\" height=\"60\" /&gt;\n        &lt;/g&gt;\n\n        &lt;g transform=\"translate(50 352)\"&gt;\n            &lt;polygon points=\"-35,-5 0,-40 35,-5\" /&gt;\n            &lt;polygon points=\"-35,10 0,45 35,10\" /&gt;\n        &lt;/g&gt;\n\n        &lt;g transform=\"translate(75 250)\"&gt;\n            &lt;polyline points=\"-30,30 -60,0 -30,-30\" /&gt;\n            &lt;polyline points=\"0,30 -30,0 0,-30\" /&gt;\n        &lt;/g&gt;\n\n        &lt;g transform=\"translate(425 250) rotate(180)\"&gt;\n            &lt;polyline points=\"-30,30 -60,0 -30,-30\" /&gt;\n            &lt;polyline points=\"0,30 -30,0 0,-30\" /&gt;\n        &lt;/g&gt;\n    &lt;/g&gt;\n&lt;/g&gt;\n\n Loading ITables v2.9.2 from the internet… (need help?)\n\n\n\n\n\n\n\n\n\n🔒ⓘAnnée\n\n\nPIB nominal (Md FCFA)\n\n\n\n\n\n\n2018\n\n\n32506\n\n\n\n\n2019\n\n\n35379\n\n\n\n\n2020\n\n\n36278\n\n\n\n\n2021\n\n\n40367\n\n\n\n\n2022\n\n\n44239\n\n\n\n\n\n\n\n\n\n\n\nPIB nominal de la Côte d’Ivoire (base 2015)\n\npérimètre : PIB nominal, base 2015 (SCN 2008), série lue dans un instantané versionné. · unité : milliards de FCFA",
+    "crumbs": [
+      "Annexes",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Annexe — Les comptes nationaux</span>"
+    ]
+  },
+  {
+    "objectID": "_annexe_comptes_nation.html#les-bases-successives",
+    "href": "_annexe_comptes_nation.html#les-bases-successives",
+    "title": "Annexe A — Annexe — Les comptes nationaux",
+    "section": "A.2 Les bases successives",
+    "text": "A.2 Les bases successives\n\n\n\nPériode\nRégime\nTexte(s)\n\n\n\n\navant 1996 (SCN 1968 puis SCN 1993)\nÀ reconstituer — Premières générations de comptes nationaux ivoiriens (bases antérieures à 1996). Années de base, textes et institution productrice à reconstituer sur pièce.\n\n\n\n—\n\n\n\n\nbase 1996 (SCN 1993)\nComptes nationaux en base 1996, système SCN 1993, produits par l’Institut national de la statistique (INS, devenu ANStat). Séries couvrant la période 1996-2014, non comparables à la base 2015 ; en vigueur jusqu’au rebasage de 2020.\n\n\n\nANStat — Rétropolation des comptes nationaux (base 1996, SCN 1993 ≠ base 2015, SCN 2008)\n\n\n\n\nbase 2015 (SCN 2008)\nRupture — Rebasage des comptes nationaux : passage au SCN 2008 et à l’année de base 2015. Projet adopté en conseil des ministres en janvier 2017, résultats annoncés le 11 mars 2020 : le niveau du PIB est relevé d’environ +38,2 %, avec rétropolation des séries 1996-2014.\n\n\n\nANStat — Changement de l’année de base des comptes nationaux avec le SCN 2008 ; Agence Ecofin — Le PIB a bondi de 38 % suite à une révision de la méthodologie (11 mars 2020)\n\n\n\n\n\nLes comptes récents sont passés de la base 1996 (SCN 1993), qui couvrait la période 1996-2014, à la base 2015 (SCN 2008). Le rebasage — projet adopté en conseil des ministres en janvier 2017 et dont les résultats ont été annoncés le 11 mars 2020 — a relevé le niveau du PIB d’environ +38,2 %, les séries antérieures étant rétropolées pour prolonger la nouvelle base vers le passé (Agence Ecofin 2020). Un niveau de PIB ne vaut toutefois que dans sa base.\n\n\n\n\n\n\nSéries segmentées par base\n\n\n\nUne série de PIB qui traverse un changement de base n’est pas homogène : raccorder deux bases sans le dire fabrique une fausse continuité. Les séries de base 1996 (SCN 1993) couvrant 1996-2014 ne sont pas comparables à la série de base 2015 (SCN 2008). Les extractions de la base EDEN doivent donc être lues à l’intérieur d’une base ; la base pertinente accompagne la série au catalogue.",
+    "crumbs": [
+      "Annexes",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Annexe — Les comptes nationaux</span>"
+    ]
+  },
+  {
+    "objectID": "_annexe_comptes_nation.html#base-documentaire",
+    "href": "_annexe_comptes_nation.html#base-documentaire",
+    "title": "Annexe A — Annexe — Les comptes nationaux",
+    "section": "Base documentaire",
+    "text": "Base documentaire\n\nANStat — Rétropolation des comptes nationaux (base 1996, SCN 1993 ≠ base 2015, SCN 2008)\nANStat — Changement de l’année de base des comptes nationaux avec le SCN 2008\nAgence Ecofin — Le PIB a bondi de 38 % suite à une révision de la méthodologie (11 mars 2020)\n\n\n\n\n\nAgence Ecofin (2020), Côte d’Ivoire : le PIB a bondi de 38 % suite à une révision de la méthodologie de calcul https://www.agenceecofin.com/economie/1203-74730-cote-d-ivoire-le-pib-a-bondi-de-38-suite-a-une-revision-de-la-methodologie-de-calcul.\n\n\nBCEAO, Base de données économiques et financières (EDEN) — Comptes nationaux https://edenpub.bceao.int/.",
+    "crumbs": [
+      "Annexes",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Annexe — Les comptes nationaux</span>"
+    ]
+  }
+]
