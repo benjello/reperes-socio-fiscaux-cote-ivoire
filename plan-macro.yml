@@ -1,0 +1,28 @@
+# Plan « comptabilité nationale » de la Côte d'Ivoire — seconde perspective (macro), générique.
+# Validé et exploité par socle.plan (modèle Plan/Rattachement + vues macro sur snapshots cache).
+# Chaque rattachement relie un dispositif (même id que dispositifs/<id>.yml) au cadre macro.
+# serie_rendement : laissée vide tant qu'aucune série de rendement par impôt n'est en cache.
+
+titre: Plan comptes nationaux — Côte d'Ivoire
+pays: CI
+serie_pib: ci-pib-nominal
+serie_tofe: ci-tofe-recettes
+
+rattachements:
+  - ref: impot-revenu
+    categorie: recette_fiscale
+    libelle: Impôt sur les traitements et salaires
+    ligne_tofe: Impots directs
+    serie_rendement:
+
+  - ref: tva
+    categorie: recette_fiscale
+    libelle: Taxe sur la valeur ajoutée
+    ligne_tofe: Recettes fiscales
+    serie_rendement:
+
+  - ref: droits-douane
+    categorie: recette_fiscale
+    libelle: Droits de douane (tarif extérieur commun)
+    ligne_tofe: Impots sur le commerce exterieur
+    serie_rendement:
