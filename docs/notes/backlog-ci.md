@@ -28,6 +28,31 @@
   saisi d'après les textes, pas lu via `socle.openfisca_params`. Quand un modèle existera : l'ajouter
   en dépendance locale de l'extra `site` et lire le barème via le socle (`inventaire`, `bareme`).
 
+## Vues riches du socle (enrichissement 2026-12-01)
+
+Ajout des **vues riches** (`socle.figtools_riche.figure_tabs`, onglets Graphique / Données itables
+interactives / Sources / Base législative), sans retrait de contenu factuel :
+
+- `site/impot-revenu.qmd` : barème ITS 2024 (`fig-ir-bareme`) + callout « Base législative du barème ».
+- `site/impots-indirects.qmd` : taux de TVA (`fig-tva-taux`) et cinq bandes du TEC CEDEAO (`fig-tec-bandes`).
+- `site/annexe-comptes-nation.qmd` : PIB nominal base 2015 en table interactive (`fig-pib-nominal`).
+- Infrastructure : socle bumpé vers `main` (contenait `figtools_riche`), `itables>=2.9.2` ajouté à
+  l'extra `site` du `pyproject.toml`, `site/references.json` enveloppé en `{"items": [...]}` (format
+  attendu par `figtools_riche._ref_index`, accepté par Quarto et `socle.references`).
+
+### Frises non forcées, faute de dates sourcées (→ à reconstituer)
+
+Le socle fournit `socle.frise` (figures en escalier de valeurs datées), mais **aucune frise n'a pu
+être tracée** sans invention de date :
+
+- **Taux normal de TVA** : la baisse de **20 % → 18 %** par la loi de finances 2003 est sourcée
+  (@ciocde2016ci), mais seule la date de 2003 est datée ; la **date d'entrée du taux de 20 %** n'est
+  pas sourcée. Une frise exige ≥ 2 dates d'effet sourcées → reportée. À reconstituer : texte et date
+  d'instauration du taux de 20 % (directive TVA de l'UEMOA / CGI ancien, JO).
+- **Barème de l'IR** : un seul état daté disponible (ITS 2024). Les barèmes antérieurs (IS, CN, IGR
+  avant 2024) ne sont pas retrouvés (cf. lacunes ci-dessus) → pas de frise IGR→ITS possible pour
+  l'instant. À reconstituer via les JO pour permettre une frise du taux marginal supérieur.
+
 ## À faire ensuite
 
 - Registre des sources (`sources/registre.yml`) et catalogue de séries (`catalog.yml`) — non montés

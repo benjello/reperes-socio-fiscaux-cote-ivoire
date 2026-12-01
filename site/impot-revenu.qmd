@@ -10,7 +10,12 @@ tranche.
 #| echo: false
 # Pas de modèle de calcul : le barème est saisi d'après les textes (ordonnance n° 2023-719,
 # article 119 bis du CGI). Mensuel, en FCFA.
+import sys; sys.path.insert(0, ".")
+import pandas as pd
 from socle import bareme as bar
+from socle import figtools_riche as fr
+
+fr.set_cache_dir(".figcache")  # cache local des vues riches (figdata, liens de base législative)
 
 bareme_its = [
     (0, 0.0),
@@ -48,32 +53,49 @@ ci-dessous présente, en onglets, le **graphique** des taux, les **données** du
 **sources** et la **base législative**.
 
 ```{python}
+#| label: fig-ir-bareme
+#| echo: false
 #| output: asis
-from socle import quarto
 from IPython.display import Markdown
 
 fig = bar.figure({"barème ITS (2024)": bareme_its}, assiette_max=10_000_000, unite="FCFA")
-table_md = bar.tranches_markdown(bareme_its, unite="FCFA")
-sources_md = (
-    "- Barème : article 119 bis du Code général des impôts, issu de l'ordonnance "
-    "n° 2023-719 du 13 septembre 2023.\n"
-    "- Tranches mensuelles reproduites dans le document *Impôts et taxes en Côte d'Ivoire* "
-    "de la Direction générale des impôts."
-)
-base_md = (
-    "- **Ordonnance n° 2023-719 du 13 septembre 2023** portant réforme des impôts sur les "
-    "traitements et salaires (barème progressif, article 119 bis du CGI).\n"
-    "- **Loi de finances n° 2023-1000 du 18 décembre 2023** (Budget 2024) et son annexe fiscale : "
-    "entrée en vigueur de la réforme."
-)
-Markdown(quarto.figure_tabs(
-    fig, table_md, slug="ir-bareme",
+
+# Tranches du barème pour l'onglet « Données » (table interactive, triable/filtrable).
+lignes_df = []
+for i, (seuil, taux) in enumerate(bareme_its):
+    fin = bareme_its[i + 1][0] if i + 1 < len(bareme_its) else None
+    borne = (f"au-delà de {seuil:,.0f}".replace(",", " ") if fin is None
+             else f"de {seuil:,.0f} à {fin:,.0f}".replace(",", " "))
+    lignes_df.append({
+        "Tranche (FCFA/mois)": f"{borne} FCFA",
+        "Seuil (FCFA/mois)": seuil,
+        "Taux marginal (%)": round(taux * 100, 1),
+    })
+df_bareme = pd.DataFrame(lignes_df)
+
+fr.register_provenance(
+    "ir-bareme",
+    titre="Barème de l'impôt sur les traitements et salaires (art. 119 bis du CGI)",
+    source_ligne=("Barème : article 119 bis du Code général des impôts, issu de l'ordonnance "
+                  "n° 2023-719 du 13 septembre 2023 ; tranches mensuelles reproduites dans "
+                  "*Impôts et taxes en Côte d'Ivoire* (Direction générale des impôts)."),
+    unite="FCFA",
+    perimetre="Barème progressif par tranches, sur le revenu mensuel imposable.")
+
+fr.figure_tabs(
+    fig, df_bareme, "ir-bareme", slug="ir-bareme", nominal=False,
     caption="Taux marginal et taux moyen de l'ITS sur le revenu mensuel, Côte d'Ivoire",
-    sources_md=sources_md, base_md=base_md,
-    note_lecture="Taux marginal en escalier, taux moyen en courbe, sur le revenu mensuel imposable "
-                 "jusqu'à 10 M FCFA.",
-))
+    note_lecture=("Taux marginal en escalier, taux moyen en courbe, sur le revenu mensuel "
+                  "imposable jusqu'à 10 M FCFA."),
+    generated="{{< meta date >}}")
 ```
+
+::: {.callout-note appearance="simple" title="Base législative du barème"}
+- **Ordonnance n° 2023-719 du 13 septembre 2023** portant réforme des impôts sur les
+  traitements et salaires (barème progressif, article 119 bis du CGI).
+- **Loi de finances n° 2023-1000 du 18 décembre 2023** (Budget 2024) et son annexe fiscale :
+  entrée en vigueur de la réforme.
+:::
 
 ### Quelques montants
 

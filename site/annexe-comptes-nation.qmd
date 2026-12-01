@@ -13,12 +13,17 @@ Le PIB nominal ci-dessous est celui diffusé par la base EDEN de la BCEAO [@bcea
 vive).
 
 ```{python}
+#| label: fig-pib-nominal
 #| echo: false
 #| output: asis
 import sys; sys.path.insert(0, ".")
+import pandas as pd
 from socle import cache, quarto
+from socle import figtools_riche as fr
 from socle.quarto import racine
 from IPython.display import Markdown
+
+fr.set_cache_dir(".figcache")  # cache local des vues riches (figdata, liens de base législative)
 
 lignes = cache.lire("ci-pib-nominal", racine() / "data" / "seriescache")
 annees = [int(x["periode"]) for x in lignes]
@@ -27,16 +32,20 @@ valeurs = [float(x["valeur"].replace(",", ".")) for x in lignes]
 fig = quarto.figure_serie(annees, valeurs, xlabel="Année",
                           ylabel="PIB nominal (milliards FCFA)")
 
-table = "| Année | PIB nominal (Md FCFA) |\n|---|---|\n" + "\n".join(
-    f"| {a} | {v:,.0f} |".replace(",", " ") for a, v in zip(annees, valeurs))
-sources = ("- BCEAO EDEN, comptes nationaux (base 2015).\n"
-           "- Changements de base : voir la chronologie ci-dessous.")
-Markdown(quarto.figure_tabs(
-    fig, table, slug="pib-nominal",
+df_pib = pd.DataFrame({"Année": annees, "PIB nominal (Md FCFA)": [round(v) for v in valeurs]})
+
+fr.register_provenance(
+    "pib-nominal",
+    titre="PIB nominal de la Côte d'Ivoire (base 2015)",
+    source_ligne=("BCEAO EDEN, comptes nationaux (base 2015). Changements de base : "
+                  "voir la chronologie ci-dessous."),
+    unite="milliards de FCFA",
+    perimetre="PIB nominal, base 2015 (SCN 2008), série lue dans un instantané versionné.")
+fr.figure_tabs(
+    fig, df_pib, "pib-nominal", slug="pib-nominal", nominal=False,
     caption="PIB nominal de la Côte d'Ivoire (base 2015), en milliards de FCFA",
-    sources_md=sources,
     note_lecture="Série EDEN capturée puis mise en cache ; exprimée en base 2015.",
-))
+    generated="{{< meta date >}}")
 ```
 
 ## Les bases successives

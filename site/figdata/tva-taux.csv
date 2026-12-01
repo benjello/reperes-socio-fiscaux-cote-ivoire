@@ -1,0 +1,9 @@
+# Figure-data — généré le 2026-12-01
+# séries : tva-taux
+# sources (citation) : 
+# fiches : 
+# méthode/hypothèses : 
+# note : Taux de la taxe sur la valeur ajoutée, Côte d'Ivoire
+Taux,Niveau (%),Champ
+Taux normal,18.0,cas général (art. 359 du CGI)
+Taux réduit,9.0,"lait et lait infantile, pâtes alimentaires à base de semoule de blé dur à 100 %, produits pétroliers, viande et riz de luxe"
