@@ -59,6 +59,18 @@ Le socle fournit `socle.frise` (figures en escalier de valeurs datées), mais **
   dans cette première preuve.
 - Pages suivantes : TVA et droits de douane (TEC CEDEAO), séries macro (PIB, TOFE) via EDEN.
 
+## Rendement par impôt : ITS et TVA à reconstituer (2026-12-01)
+Le plan comptes nationaux (`plan-macro.yml`) relie désormais les dispositifs au TOFE détaillé BCEAO
+EDEN (`corpus/bceao/tofe-sn-ci-ml-2018-2022.csv`, bloc CÔTE D'IVOIRE). Snapshots créés :
+`data/seriescache/ci-recettes-fiscales.csv` (agrégat « Recettes fiscales ») et
+`ci-commerce-exterieur.csv` (« Impôts sur le commerce extérieur » = rendement des droits de douane,
+rattaché à `droits-douane`). **Non isolables** dans cette source, donc `serie_rendement` vide :
+- **ITS / impôt sur les traitements et salaires** : la ligne « Impôts directs » du TOFE est **nulle**
+  (0,000) sur 2018-2022. Rendement à reconstituer (annuaires DGI, lois de règlement).
+- **TVA** : aucune ligne TVA n'est isolée dans ce TOFE (seul l'agrégat « Recettes fiscales »).
+  Rendement à reconstituer (DGI).
+Ces deux séries débloqueront `ratios_prelevements_md` et `structure_recettes_md` de `socle.plan`.
+
 ## Modèle openfisca-cote-d-ivoire en retard sur la loi (2026-11-30)
 La page IR utilise le barème ITS 2024 (ordonnance 2023-719, 6 tranches mensuelles 0/16/21/24/28/32 %).
 Le modèle `openfisca-cote-d-ivoire` porte encore l'ancien **IGR** (paramètre `impot_revenu.bareme`,

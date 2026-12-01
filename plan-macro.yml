@@ -13,16 +13,20 @@ rattachements:
     categorie: recette_fiscale
     libelle: Impôt sur les traitements et salaires
     ligne_tofe: Impots directs
+    # a_reconstituer : la ligne « Impots directs » est nulle (0,000) dans le TOFE BCEAO EDEN
+    # 2018-2022 ; le rendement de l'ITS n'y est pas isolé. Pas de snapshot.
     serie_rendement:
 
   - ref: tva
     categorie: recette_fiscale
     libelle: Taxe sur la valeur ajoutée
     ligne_tofe: Recettes fiscales
+    # a_reconstituer : le TOFE BCEAO EDEN 2018-2022 n'isole pas de ligne TVA ; seul l'agrégat
+    # « Recettes fiscales » est disponible (série ci-recettes-fiscales, non spécifique à la TVA).
     serie_rendement:
 
   - ref: droits-douane
     categorie: recette_fiscale
     libelle: Droits de douane (tarif extérieur commun)
     ligne_tofe: Impots sur le commerce exterieur
-    serie_rendement:
+    serie_rendement: ci-commerce-exterieur
