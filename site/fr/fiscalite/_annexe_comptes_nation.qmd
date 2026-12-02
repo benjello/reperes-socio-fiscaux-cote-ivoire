@@ -80,7 +80,7 @@ des recettes fiscales (impôt sur les traitements et salaires, TVA, droits de do
 documentées dans ces repères — le rendement de chaque dispositif est présenté dans son chapitre.
 On présente ici deux lectures, pour les seules années où **les deux séries existent** : (i) la
 **pression fiscale stricto sensu**, recettes fiscales (`ci-recettes-fiscales`) sur **PIB nominal**
-(`ci-pib-nominal`) ; (ii) la ligne **« Recettes totales et dons »** (`ci-tofe-recettes`) sur le
+; (ii) la ligne **« Recettes totales et dons »**  sur le
 même PIB, qui inclut les dons et les recettes non fiscales et constitue donc un **majorant** de la
 pression fiscale. Les chiffres ne sont lus que dans les **instantanés versionnés** du cache (le
 rendu ne dépend pas d'une source vive), et aucun ratio n'est calculé pour une année où l'une des
