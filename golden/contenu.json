@@ -13,9 +13,9 @@
    ]
   },
   "fr/comptes-nationaux/_annexe_comptes_nation.html": {
-   "empreinte": "9df9b90b147567b2e45885317a3f016e45238336",
+   "empreinte": "9c201967ea7a6ed39835b67ee801300df18d071c",
    "figures": 1,
-   "n_cellules": 27,
+   "n_cellules": 25,
    "titres": [
     "Table des matières",
     "Annexe A — Annexe — Les comptes nationaux",
@@ -73,9 +73,9 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "4b36ca0e91aa7775eda741b5b0b294585a7c76c7",
+   "empreinte": "691e8ae8052458b4934ab2b6d375288fab684f5f",
    "figures": 1,
-   "n_cellules": 58,
+   "n_cellules": 55,
    "titres": [
     "Table des matières",
     "1 L’impôt sur le revenu",
@@ -88,9 +88,9 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "cfa26403be6ef8fb30b821bff466479cd4aab8f2",
+   "empreinte": "7981799b7ea03e332937f949f90f96bc5960fdce",
    "figures": 2,
-   "n_cellules": 72,
+   "n_cellules": 66,
    "titres": [
     "Table des matières",
     "2 Les impôts indirects",
