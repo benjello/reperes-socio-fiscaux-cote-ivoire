@@ -20,40 +20,6 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-/* CSS for syntax highlighting */
-pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { line-height: 1.25; }
-pre > code.sourceCode > span:empty { height: 1.2em; }
-.sourceCode { overflow: visible; }
-code.sourceCode > span { color: inherit; text-decoration: inherit; }
-div.sourceCode { margin: 1em 0; }
-pre.sourceCode { margin: 0; }
-@media screen {
-div.sourceCode { overflow: auto; }
-}
-@media print {
-pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
-}
-pre.numberSource code
-  { counter-reset: source-line 0; }
-pre.numberSource code > span
-  { position: relative; left: -4em; counter-increment: source-line; }
-pre.numberSource code > span > a:first-child::before
-  { content: counter(source-line);
-    position: relative; left: -1em; text-align: right; vertical-align: baseline;
-    border: none; display: inline-block;
-    -webkit-touch-callout: none; -webkit-user-select: none;
-    -khtml-user-select: none; -moz-user-select: none;
-    -ms-user-select: none; user-select: none;
-    padding: 0 4px; width: 4em;
-  }
-pre.numberSource { margin-left: 3em;  padding-left: 4px; }
-div.sourceCode
-  {   }
-@media screen {
-pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
-}
 /* CSS for citations */
 div.csl-bib-body { }
 div.csl-entry {
@@ -296,7 +262,7 @@ Comment lire cette figure
 <div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
 <p><a href="figdata/ir-bareme.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_97f18386_c6d6_4fda_8097_6cea3116eb78" hidden="hidden">
+<table id="itables_5e0fe9c6_309c_4233_afa4_589053d8373d" hidden="hidden">
 <tbody>
 <tr>
 <td style="vertical-align:middle; text-align:left">
@@ -328,7 +294,7 @@ Comment lire cette figure
 </tr>
 </tbody>
 </table>
-<div id="itables_97f18386_c6d6_4fda_8097_6cea3116eb78_fallback">
+<div id="itables_5e0fe9c6_309c_4233_afa4_589053d8373d_fallback">
 <table style="border-collapse:collapse">
 <thead>
 <tr style="text-align: right;">
@@ -413,12 +379,12 @@ au-delà de 8 000 000 FCFA
 </tbody>
 </table>
 </div>
-<script>document.getElementById("itables_97f18386_c6d6_4fda_8097_6cea3116eb78")?.removeAttribute("hidden");document.getElementById("itables_97f18386_c6d6_4fda_8097_6cea3116eb78_fallback")?.setAttribute("hidden", "hidden");</script>
+<script>document.getElementById("itables_5e0fe9c6_309c_4233_afa4_589053d8373d")?.removeAttribute("hidden");document.getElementById("itables_5e0fe9c6_309c_4233_afa4_589053d8373d_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_97f18386_c6d6_4fda_8097_6cea3116eb78:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_5e0fe9c6_309c_4233_afa4_589053d8373d:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -480,13 +446,6 @@ Base législative du barème
 Tableau&nbsp;1.1&nbsp;— Impôt mensuel dû selon le revenu mensuel imposable (barème 2024)
 </figcaption>
 <div aria-describedby="tbl-ir-exemples-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>revenus <span class="op">=</span> [<span class="dv">100_000</span>, <span class="dv">300_000</span>, <span class="dv">600_000</span>, <span class="dv">1_200_000</span>, <span class="dv">3_000_000</span>, <span class="dv">9_000_000</span>]</span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>lignes <span class="op">=</span> [<span class="st">"| Revenu mensuel imposable (FCFA) | Impôt dû (FCFA) | Taux moyen |"</span>, <span class="st">"|---|---|---|"</span>]</span>
-<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> r <span class="kw">in</span> revenus:</span>
-<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>    m <span class="op">=</span> bar.montant_du(bareme_its, r)</span>
-<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>    tm <span class="op">=</span> bar.taux_moyen(bareme_its, r)</span>
-<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>    lignes.append(<span class="ss">f"| </span><span class="sc">{</span>r<span class="sc">:,.0f}</span><span class="ss"> | </span><span class="sc">{</span>m<span class="sc">:,.0f}</span><span class="ss"> | </span><span class="sc">{</span>tm<span class="sc">:.1%}</span><span class="ss"> |"</span>.replace(<span class="st">","</span>, <span class="st">" "</span>))</span>
-<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>Markdown(<span class="st">"</span><span class="ch">\n</span><span class="st">"</span>.join(lignes))</span></code><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <table class="cell caption-top table table-sm table-striped small">
 <thead>
 <tr class="header">
@@ -562,10 +521,6 @@ Rendement à reconstituer
 <section id="continuités-et-ruptures" class="level2" data-number="1.5">
 <h2 data-number="1.5" class="anchored" data-anchor-id="continuités-et-ruptures"><span class="header-section-number">1.5</span> Continuités et ruptures</h2>
 <p>On remonte aussi loin que les textes le permettent. Les périodes sont des <strong>périodes d’application</strong>, rattachées à chaque texte :</p>
-<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> socle <span class="im">import</span> dispositif</span>
-<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> socle.quarto <span class="im">import</span> racine</span>
-<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>disp <span class="op">=</span> dispositif.charger(racine() <span class="op">/</span> <span class="st">"dispositifs"</span> <span class="op">/</span> <span class="st">"impot-revenu.yml"</span>)</span>
-<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>Markdown(dispositif.chronologie_md(disp))</span></code><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -624,7 +579,6 @@ Portée de ces repères
 <section id="base-législative" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="base-législative">Base législative</h2>
 <p>Les textes qui régissent le dispositif, du plus ancien au plus récent :</p>
-<div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>Markdown(dispositif.base_legislative_md(disp))</span></code><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <ul>
 <li>Décret du 18 octobre 1904 réorganisant l’Afrique occidentale française (budgets fédéral et territoriaux)</li>
 <li>Code général des impôts (impôts cédulaires sur les traitements et salaires — IS, CN, IGR)</li>
