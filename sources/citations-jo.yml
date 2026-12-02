@@ -1,0 +1,15 @@
+# Citations de Journaux officiels dans le dépôt (inventaire exhaustif, 2026-02-05).
+# Balayage : site/fr/**/*.qmd, site/fr/*/references.json, dispositifs/*.yml
+# (motifs : « J.O. », « JO », « Journal officiel », numéros et dates).
+# statut : verifie | scan_sans_texte | non_trouve | a_telecharger.
+
+citations: []
+
+# Aucun fascicule du Journal officiel de la République de Côte d'Ivoire n'est cité
+# avec un numéro ou une date. Les références juridiques du dépôt s'appuient sur des
+# copies tierces ou administratives :
+# - ordonnance n°2023-719 du 13/09/2023 (réforme ITS) : PDF via cotedivoirepaie.ci ;
+# - loi de finances 2024 : PDF via dgbf.ci ;
+# - notes et doctrine DGI : dgi.gouv.ci ; douanes : douanes.ci.
+# Les mentions « Journaux officiels » des .qmd sont génériques (« à reconstituer »).
+# Rien à télécharger ni à vérifier tant qu'aucun fascicule précis n'est cité.
