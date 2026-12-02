@@ -126,6 +126,20 @@ La réforme de 2024 ne s'est pas limitée à fusionner les trois cédules. Elle 
 - **relevé de 300 000 à 320 000 FCFA** la fraction mensuelle exonérée pour les plus bas salaires,
   selon la doctrine administrative [@dgi2024doctrineits].
 
+## Le rendement
+
+Dans le cadre macro-économique, l'ITS est une **recette fiscale** rattachée à la ligne
+**« Impôts directs »** du [TOFE](#g-tofe). Avec les cotisations, les recettes fiscales forment
+les [prélèvements obligatoires](#g-prelevements-obligatoires) ; leur poids dans le PIB est
+présenté dans l'[annexe comptes nationaux](_annexe_comptes_nation.html).
+
+::: {.callout-note title="Rendement à reconstituer"}
+La ligne « Impôts directs » est **nulle** (0,000) dans le TOFE détaillé de la BCEAO (base EDEN)
+pour 2018-2022 : le rendement propre de l'ITS n'y est pas isolable [@bceaoeden]. Il reste **à
+reconstituer** depuis une autre source (annuaires DGI, lois de règlement), portée au backlog du
+dépôt.
+:::
+
 ## Continuités et ruptures
 
 On remonte aussi loin que les textes le permettent. Les périodes sont des **périodes

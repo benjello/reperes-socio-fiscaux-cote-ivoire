@@ -1,5 +1,5 @@
 {
- "n_pages": 10,
+ "n_pages": 8,
  "pages": {
   "fr/comment-constitue.html": {
    "empreinte": "1ef834a1b470216c1b29215bfb14792d9d71aac9",
@@ -12,40 +12,19 @@
     "Les barèmes chiffrés"
    ]
   },
-  "fr/comptes-nationaux/_annexe_comptes_nation.html": {
-   "empreinte": "9c201967ea7a6ed39835b67ee801300df18d071c",
-   "figures": 1,
-   "n_cellules": 25,
+  "fr/fiscalite/_annexe_comptes_nation.html": {
+   "empreinte": "37e28df2c87dda3387cd0aa7d59fceddb99a38d0",
+   "figures": 3,
+   "n_cellules": 73,
    "titres": [
     "Table des matières",
     "Annexe A — Annexe — Les comptes nationaux",
     "A.1 Le PIB nominal (base 2015)",
     "A.2 Les bases successives",
-    "Base documentaire"
-   ]
-  },
-  "fr/comptes-nationaux/_plan.html": {
-   "empreinte": "274d67f248a9389472be1e5efece74f12c47e940",
-   "figures": 3,
-   "n_cellules": 78,
-   "titres": [
-    "Table des matières",
-    "1 Par les comptes nationaux",
-    "1.1 Les dispositifs replacés par catégorie",
-    "1.2 Rendement par catégorie d’impôt",
-    "1.3 Recettes totales de l’État rapportées au PIB",
+    "A.3 Les recettes de l’État rapportées au PIB",
     "Recettes totales et dons (majorant)",
-    "Ce qui manque"
-   ]
-  },
-  "fr/comptes-nationaux/index.html": {
-   "empreinte": "11fa190b2c249d569b5969ef59edb4afafcbd7e3",
-   "figures": 0,
-   "n_cellules": 0,
-   "titres": [
-    "Table des matières",
-    "Les comptes nationaux",
-    "Présentation"
+    "Ce qui manque",
+    "Base documentaire"
    ]
   },
   "fr/fiscalite/_glossaire.html": {
@@ -73,7 +52,7 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "691e8ae8052458b4934ab2b6d375288fab684f5f",
+   "empreinte": "d259b0fceb4c465385c4bce052a96e5888e2f34c",
    "figures": 1,
    "n_cellules": 55,
    "titres": [
@@ -83,21 +62,24 @@
     "1.2 Le barème progressif (depuis 2024)",
     "1.2.1 Quelques montants",
     "1.3 Ce que la réforme a changé",
-    "1.4 Continuités et ruptures",
+    "1.4 Le rendement",
+    "1.5 Continuités et ruptures",
     "Base législative"
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "7981799b7ea03e332937f949f90f96bc5960fdce",
-   "figures": 2,
-   "n_cellules": 66,
+   "empreinte": "149313e8383ca6f3d9d163bb38842484d1774835",
+   "figures": 3,
+   "n_cellules": 84,
    "titres": [
     "Table des matières",
     "2 Les impôts indirects",
     "2.1 La taxe sur la valeur ajoutée",
     "2.1.1 Continuités et ruptures",
+    "2.1.2 Le rendement",
     "2.2 Les droits de douane",
     "2.2.1 Continuités et ruptures",
+    "2.2.2 Le rendement",
     "Base législative"
    ]
   },
@@ -112,14 +94,13 @@
    ]
   },
   "fr/index.html": {
-   "empreinte": "627b210b5fee2643d89087998a3c8c0d8cd9e403",
+   "empreinte": "de22d0a44dae70193ed6091616b7ebe2bd211951",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
     "Repères socio-fiscaux — Côte d’Ivoire",
     "Les parties",
-    "I. Les prélèvements",
-    "II. Les comptes nationaux"
+    "I. Les prélèvements"
    ]
   },
   "index.html": {

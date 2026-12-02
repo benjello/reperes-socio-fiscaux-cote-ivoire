@@ -40,24 +40,13 @@ parties:
     titre: Fiscalité
     resume: 'L''impôt sur les traitements et salaires — barème progressif issu de la réforme de 2024
       qui a fusionné trois anciens impôts cédulaires — et les impôts indirects — taxe sur la valeur
-      ajoutée et droits de douane sous le tarif extérieur commun de la CEDEAO.'
+      ajoutée et droits de douane sous le tarif extérieur commun de la CEDEAO. Chaque chapitre indique
+      le rendement du dispositif quand une série est en cache ; une annexe replace les recettes dans
+      les comptes nationaux (pression fiscale, PIB et ses bases successives).'
     chapitres:
     - index.qmd
     - _impot_revenu.qmd
     - _impots_indirects.qmd
     annexes:
-    - _glossaire.qmd
-- titre: II. Les comptes nationaux
-  resume: 'Le cadre macro-économique : les dispositifs replacés dans les comptes nationaux et le TOFE,
-    les recettes rapportées au produit intérieur brut, et les bases successives du PIB.'
-  volumes:
-  - slug: comptes-nationaux
-    titre: Les comptes nationaux
-    resume: 'Les dispositifs replacés dans le cadre macro-économique — catégorie de recette, ligne du
-      TOFE, part dans le PIB — et, en annexe, les comptes nationaux et le produit intérieur brut de la
-      Côte d''Ivoire avec leurs bases successives.'
-    chapitres:
-    - index.qmd
-    - _plan.qmd
-    annexes:
     - _annexe_comptes_nation.qmd
+    - _glossaire.qmd

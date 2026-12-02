@@ -106,6 +106,18 @@ historique des taux réduits) restent à reconstituer sur les versions anciennes
 impôts et les Journaux officiels.
 :::
 
+### Le rendement
+
+Dans le cadre macro-économique, la TVA est une **recette fiscale** du [TOFE](#g-tofe), comprise
+dans l'agrégat **« Recettes fiscales »**.
+
+::: {.callout-note title="Rendement à reconstituer"}
+Le TOFE détaillé de la BCEAO (base EDEN) 2018-2022 n'isole **aucune ligne TVA** : seul l'agrégat
+« Recettes fiscales » est disponible (série `ci-recettes-fiscales`, non spécifique à la TVA)
+[@bceaoeden]. Le rendement propre de la TVA reste **à reconstituer** depuis une autre source
+(annuaires DGI, lois de règlement), portée au backlog du dépôt.
+:::
+
 ## Les droits de douane
 
 Les importations originaires de pays tiers (hors zone CEDEAO) supportent un droit de douane selon le
@@ -175,6 +187,75 @@ par l'Acte additionnel A/SA.1/06/09 du 22 juin 2009 [@cicedeao2006tec].
 ```{python}
 #| output: asis
 Markdown(dispositif.chronologie_md(dispositif.charger(R / "droits-douane.yml")))
+```
+
+### Le rendement
+
+Dans le cadre macro-économique, les droits de douane sont une **recette fiscale** rattachée à la
+ligne **« Impôts sur le commerce extérieur »** du [TOFE](#g-tofe). Le TOFE détaillé de la BCEAO
+(base EDEN) isole cette ligne sur 2018-2022 ; on en tire un **instantané versionné** du cache
+(`ci-commerce-exterieur`), mis en regard de l'agrégat **« Recettes fiscales »**
+(`ci-recettes-fiscales`). Le poids de ces recettes dans le PIB est présenté dans
+l'[annexe comptes nationaux](_annexe_comptes_nation.html).
+
+```{python}
+#| echo: false
+#| output: asis
+from socle import cache as _cache, quarto as _q
+from socle.quarto import racine as _racine
+
+_base_dir = _racine() / "data" / "seriescache"
+
+def _num_r(cell):
+    c = str(cell or "").strip().replace(" ", "").replace("\u202f", "").replace(",", ".")
+    if c in ("", "-"):
+        return None
+    try:
+        return float(c)
+    except ValueError:
+        return None
+
+def _serie_r(sid):
+    try:
+        return {l["periode"]: _num_r(l["valeur"]) for l in _cache.lire(sid, _base_dir)}
+    except FileNotFoundError:
+        return {}
+
+_recfisc = _serie_r("ci-recettes-fiscales")
+_douane = _serie_r("ci-commerce-exterieur")
+
+# Table : rendement par catégorie (Md FCFA), agrégat « Recettes fiscales » + ligne isolée
+_cols = [("Recettes fiscales (agrégat)", _recfisc),
+         ("Droits de douane (tarif extérieur commun)", _douane)]
+_annees_r = sorted({a for _, s in _cols for a in s})
+_entete = "| Année | " + " | ".join(n for n, _ in _cols) + " |"
+_sep = "|---|" + "---:|" * len(_cols)
+_corps_r = [_entete, _sep]
+for a in _annees_r:
+    _cells = []
+    for _, s in _cols:
+        v = s.get(a)
+        _cells.append(f"{v:,.1f}".replace(",", " ") if v is not None else "—")
+    _corps_r.append(f"| {a} | " + " | ".join(_cells) + " |")
+_table_r = "\n".join(_corps_r) + "\n\n: Rendement par catégorie d'impôt, en Md FCFA {#tbl-rendement-cat}\n"
+
+# Figure : rendement des droits de douane (seule ligne par impôt isolée)
+_fig_r = None
+_xs = sorted(a for a in _douane if str(a).isdigit())
+if _xs:
+    _fig_r = _q.figure_serie([int(a) for a in _xs], [_douane[a] for a in _xs],
+                             xlabel="Année",
+                             ylabel="Droits de douane (tarif extérieur commun) (Md FCFA)")
+_sources_r = ("- BCEAO EDEN, TOFE détaillé de la Côte d'Ivoire, lignes « Recettes fiscales » et\n"
+              "  « Impôts sur le commerce extérieur », 2018-2022 [@bceaoeden].")
+Markdown(_q.figure_tabs(
+    _fig_r, _table_r, slug="rendement-cat",
+    caption="Rendement des droits de douane (impôts sur le commerce extérieur), Md FCFA",
+    sources_md=_sources_r,
+    note_lecture=("« Recettes fiscales » est l'agrégat de toutes les recettes fiscales ; les « Impôts "
+                  "sur le commerce extérieur » en sont une composante (rendement des droits de "
+                  "douane). Ne pas additionner les deux."),
+))
 ```
 
 ::: {.callout-important title="Portée de ces repères"}
