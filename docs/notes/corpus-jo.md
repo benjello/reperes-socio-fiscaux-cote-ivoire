@@ -17,3 +17,5 @@ Inventaire : `sources/citations-jo.yml` (balayage des `.qmd`, `references.json`,
 - Si l'on veut asseoir l'ordonnance 2023-719 et la LF 2024 sur le JO officiel, identifier les
   fascicules correspondants (registre de `sources-afrique-ouest` : web.sgg.gouv.ci libre mais
   mince ; la documenthèque sgg.gouv.ci refuse la lecture automatique — statut `bloque` là-bas).
+- **Sondage SGG du 2026-12-03** (`corpus-jo-sgg.md`) : pas de corpus constituable depuis le SGG
+  (1 seul fascicule scanné en ligne, JO complet réservé aux abonnés de `sgg.gouv.ci/jo.php`).

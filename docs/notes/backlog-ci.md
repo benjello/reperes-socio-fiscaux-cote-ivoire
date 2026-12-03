@@ -78,3 +78,11 @@ date 1950-01-01, 8 tranches 0/9/13/16,7/20/26/31/37,5 %, seuils annuels 300 000�
 **ne reflète pas la réforme 2024**. À faire (modéliste) : dater/sourcer le nouveau barème ITS dans
 le modèle (année de revenu 2024, ordonnance 2023-719, J.O. CI). Modèle non ajouté en dépendance ici
 (obsolète + openfisca-core<35). La page reste la source à jour, d'après la loi.
+
+## Corpus JO : le SGG ne le permet pas (2026-12-03)
+Sondage détaillé : `docs/notes/corpus-jo-sgg.md`. `web.sgg.gouv.ci/journal-officiel` n'offre qu'un
+fascicule (n° 18 du 2 mai 2002, scan, téléversé 5 fois) ; le JO complet est derrière
+l'identification abonnés de `sgg.gouv.ci/jo.php`. Pas de `corpus.yml` ni de connecteur. À arbitrer
+(humain) : demander un accès abonné au SGG, ou constituer au cas par cas les fascicules cités à
+partir de copies ministérielles (finances.gouv.ci, famille.gouv.ci…), ce qui demanderait au moteur
+`socle.corpus` un mode « liste d'URL explicites ».
