@@ -1,6 +1,8 @@
 # Dispositif « impôt sur le revenu des salaires » de la Côte d'Ivoire — étapes datées et textes.
 # Validé par socle.dispositif ; alimente la chronologie ET la base législative de la page IR.
 # Dates = périodes d'application (revenus). statut : verifie | annonce | a_reconstituer.
+# Vérification du 2026-12-03 sur le corpus de textes gratuits (sources/textes-officiels.yml,
+# sources/citations-jo.yml) : pages = pages du PDF publié par l'institution émettrice.
 
 id: impot-revenu
 titre: Impôt sur les traitements, salaires, pensions et rentes viagères (ITS)
@@ -21,29 +23,63 @@ etapes:
       Après l'indépendance (1960), les salaires sont frappés par TROIS impôts cédulaires distincts,
       codifiés au Code général des impôts : l'impôt sur les traitements et salaires (IS, dit « impôt
       sur salaire »), la contribution nationale pour le développement économique, culturel et social
-      de la Nation (CN) et l'impôt général sur le revenu (IGR). L'IGR est calculé sur un système de
-      parts (quotient familial) et peut, cumulé aux autres cédules, porter le taux marginal effectif
-      très haut. La base salariale bénéficie d'un abattement général de 20 %. Barèmes détaillés et
-      lois modificatrices successives à reconstituer dans les Journaux officiels.
+      de la Nation (CN, instituée par la loi n° 62-61 du 16 février 1962) et l'impôt général sur le
+      revenu (IGR). L'IGR est calculé sur un système de parts (quotient familial) et peut, cumulé aux
+      autres cédules, porter le taux marginal effectif très haut. La base salariale bénéficie d'un
+      abattement général de 20 %. L'existence des trois cédules et de l'abattement de 20 % est
+      attestée par la doctrine et les annexes fiscales récentes ; les barèmes détaillés et les lois
+      modificatrices successives restent à reconstituer (CGI antérieurs à 2024, non diffusés
+      gratuitement).
     statut: a_reconstituer
     textes:
-      - loi: Code général des impôts (impôts cédulaires sur les traitements et salaires — IS, CN, IGR)
+      - loi: Code général des impôts (impôts cédulaires sur les traitements et salaires — IS, CN, IGR) — barèmes antérieurs à 2024 à reconstituer
+      - titre: Loi n° 62-61 du 16 février 1962 portant institution de la contribution nationale pour le développement économique, culturel et social de la Nation (citée par l'annexe fiscale pour 2023)
+        article: annexe fiscale 2023, art. 13 (p. 36 du PDF)
+        url: https://www.dgbf.ci/wp-content/uploads/2022/12/ANNEXE-1-ANNEXE-FISCALE-2023.pdf
+      - titre: Note de service DGI n° 00026/MFB/DGI/DLCD du 3 janvier 2024 (fusion des trois impôts cédulaires IS, CN et IGR sur salaires)
+        article: p. 1 du PDF
+        url: https://dgi.gouv.ci/assets/documents/DOCTRINE%20FISCALE%202024/IMPOTS%20DIRECTS/IMPOT%20SUR%20LES%20TRAITEMENTS,%20SALAIRES,%20PENSIONS%20ET%20RENTES%20VIAGERES/N%C2%B0%2000026%20MFB%20DGI%20DLCD%20DU%2003%20JAN%202024%20Pr%C3%A9cisions%20relatives%20aux%20am%C3%A9nagements%20...%20des%20salari%C3%A9s.pdf
 
   - periode: revenus à partir de 2024
     nature: >
       Rupture majeure : la réforme des impôts sur les traitements et salaires fusionne les trois
       impôts cédulaires (IS, CN, IGR) en un impôt unique et progressif, l'impôt sur les traitements,
-      salaires, pensions et rentes viagères (ITS). Barème mensuel à six tranches de 0 % à 32 % ;
-      l'abattement général de 20 % et le quotient familial de l'IGR sont supprimés, ce dernier
-      remplacé par une réduction d'impôt pour charges de famille (RICF). La fraction mensuelle
-      exonérée est portée de 300 000 à 320 000 FCFA.
+      salaires, pensions et rentes viagères (ITS). Barème mensuel à six tranches : 0 % jusqu'à
+      75 000 FCFA, 16 % de 75 001 à 240 000, 21 % de 240 001 à 800 000, 24 % de 800 001 à
+      2 400 000, 28 % de 2 400 001 à 8 000 000 et 32 % au-delà. L'abattement général de 20 % et le
+      quotient familial de l'IGR sont supprimés, ce dernier remplacé par une réduction d'impôt pour
+      charges de famille (RICF) de 0 à 44 000 FCFA par mois selon le nombre de parts (1 à 5). La
+      fraction exonérée des pensions de retraite et des rentes viagères est portée de 300 000 à
+      320 000 FCFA ; les retraités de plus de 70 ans bénéficient d'une réduction de 75 % de l'impôt.
     date_effet: "2024-01-01"
     rupture: true
     statut: verifie
     textes:
       - titre: Ordonnance n° 2023-719 du 13 septembre 2023 portant réforme des impôts sur les traitements et salaires
-        article: art. 119 bis (barème progressif) du CGI
+        article: art. 119 bis (barème progressif) du CGI — texte de l'ordonnance non retrouvé sur un site national ; contenu attesté par la note DGI n° 00026 ci-dessous
         url: https://cotedivoirepaie.ci/wp-content/uploads/2023/10/ORDONNANCE-2023-719-DU-13-09-23-REFORME-DES-IMPOTS.pdf
+      - titre: Note de service DGI n° 00026/MFB/DGI/DLCD du 3 janvier 2024 — précisions relatives aux aménagements apportés par la réforme des impôts sur les traitements et salaires
+        article: p. 1 (objet de la réforme, 300 000 → 320 000 FCFA), p. 2 (barème à six tranches et RICF), p. 3 (pensions, retraités de plus de 70 ans)
+        url: https://dgi.gouv.ci/assets/documents/DOCTRINE%20FISCALE%202024/IMPOTS%20DIRECTS/IMPOT%20SUR%20LES%20TRAITEMENTS,%20SALAIRES,%20PENSIONS%20ET%20RENTES%20VIAGERES/N%C2%B0%2000026%20MFB%20DGI%20DLCD%20DU%2003%20JAN%202024%20Pr%C3%A9cisions%20relatives%20aux%20am%C3%A9nagements%20...%20des%20salari%C3%A9s.pdf
       - titre: Annexe fiscale à la loi de finances n° 2023-1000 du 18 décembre 2023 portant Budget de l'État pour l'année 2024 (entrée en vigueur de la réforme)
-        article: art. 5 (déclaration unique des impôts sur salaires et des cotisations sociales)
-        url: https://www.dgbf.ci/wp-content/uploads/2024/03/Loi-de-Finances-Portant-Budget-de-lEtat-pour-lannee-2024.pdf
+        article: art. 5 (déclaration unique des impôts sur salaires et des cotisations sociales ; p. 31 du PDF)
+        url: https://www.dgbf.ci/wp-content/uploads/2024/03/ANNEXE-1-ANNEXE-FISCALE.pdf
+      - titre: Annexe fiscale à la loi de finances n° 2024-1109 du 18 décembre 2024 portant Budget de l'État pour l'année 2025 (suppression de l'abattement de 20 % par la réforme de 2023)
+        article: art. 16, exposé des motifs (p. 78 du PDF)
+        url: https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
+      - titre: Direction générale des Impôts, Impôts et taxes en Côte d'Ivoire, édition 2025 (barème ITS et RICF, art. 119 bis et 120 du CGI)
+        article: p. 16-18 du PDF
+        url: https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
+
+  - periode: revenus à partir de 2025
+    nature: >
+      L'annexe fiscale pour 2025 aménage la réforme : les dockers et dockers transit, que la fusion
+      des cédules pénalisait (ils n'étaient pas recherchés en paiement de l'IGR ni de la CN), sont
+      imposés à un taux spécifique de 1,5 % de leurs rémunérations (nouvel art. 120 bis du CGI) ;
+      les taux de la contribution à la charge des employeurs sont revus pour tenir compte de la
+      suppression de l'abattement de 20 % dans leur base.
+    statut: verifie
+    textes:
+      - titre: Annexe fiscale à la loi de finances n° 2024-1109 du 18 décembre 2024 portant Budget de l'État pour l'année 2025
+        article: art. 16 (art. 120 bis, 143 et 146 du CGI ; p. 78-79 du PDF)
+        url: https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf

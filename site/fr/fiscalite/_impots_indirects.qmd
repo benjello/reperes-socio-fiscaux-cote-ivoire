@@ -180,7 +180,7 @@ Markdown("\n".join(lignes))
 
 Avant 2015, la Côte d'Ivoire appliquait le tarif extérieur commun de l'**UEMOA**, à quatre bandes
 (0 %, 5 %, 10 %, 20 %). Le TEC CEDEAO y a ajouté une cinquième bande à 35 % (catégorie 4), instituée
-par l'Acte additionnel A/SA.1/06/09 du 22 juin 2009 [@cicedeao2006tec].
+par l'Acte additionnel A/SA.1/06/09 du 22 juin 2009 [@cicedeao2006tec]. Le prélèvement communautaire de solidarité de l'UEMOA était de 1 % à l'entrée en vigueur du TEC CEDEAO en 2015 ; il a été ramené à 0,8 %, complété par le prélèvement de 0,2 % de l'Union africaine [@cidouanes2017tec].
 
 ### Continuités et ruptures
 

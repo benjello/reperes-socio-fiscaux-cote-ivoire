@@ -1,15 +1,153 @@
-# Citations de Journaux officiels dans le dépôt (inventaire exhaustif, 2026-02-05).
-# Balayage : site/fr/**/*.qmd, site/fr/*/references.json, dispositifs/*.yml
-# (motifs : « J.O. », « JO », « Journal officiel », numéros et dates).
-# statut : verifie | scan_sans_texte | non_trouve | a_telecharger.
+# Citations de textes officiels dans le dépôt, confrontées au corpus local (2026-12-03).
+# Le JO ivoirien n'étant pas en libre accès, le corpus (~/projets/jo-cote-ivoire, manifeste
+# sources/textes-officiels.yml) rassemble des TEXTES officiels gratuits : le champ `jo` indique le
+# support réellement consulté (copie officielle publiée par l'institution émettrice), pas un
+# fascicule du Journal officiel.
+# statut : verifie (texte retrouvé dans le PDF local, page constatée) | scan_sans_texte |
+#          non_trouve (ALERTE) | a_telecharger (pas de fichier local).
+# Pages = pages du PDF. Tout chiffre lu par OCR (scans, notes à couche texte dégradée) a été
+# vérifié à l'œil sur l'image de la page (`note`).
 
-citations: []
+citations:
+- jo: Copie officielle DGI (dgi.gouv.ci, doctrine fiscale 2024) — hors JO
+  texte_cite: Note de service n° 00026/MFB/DGI/DLCD du 3 janvier 2024 — réforme ITS (ordonnance n° 2023-719
+    du 13 septembre 2023) — fusion IS/CN/IGR, barème mensuel 0/16/21/24/28/32 %, RICF, fraction exonérée
+    des pensions et rentes viagères portée de 300 000 à 320 000 FCFA
+  url: https://dgi.gouv.ci/assets/documents/DOCTRINE%20FISCALE%202024/IMPOTS%20DIRECTS/IMPOT%20SUR%20LES%20TRAITEMENTS,%20SALAIRES,%20PENSIONS%20ET%20RENTES%20VIAGERES/N%C2%B0%2000026%20MFB%20DGI%20DLCD%20DU%2003%20JAN%202024%20Pr%C3%A9cisions%20relatives%20aux%20am%C3%A9nagements%20...%20des%20salari%C3%A9s.pdf
+  fichiers:
+  - dispositifs/impot-revenu.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2024/N%C2%B0%2000026%20MFB%20DGI%20DLCD%20DU%2003%20JAN%202024%20Pr%C3%A9cisions%20relatives%20aux%20am%C3%A9nagements%20...%20des%20salari%C3%A9s.pdf
+  statut: verifie
+  page_constatee: 1-3
+  verifie_le: '2026-12-03'
+  note: >
+    Couche texte du producteur très dégradée (scan OCR) : barème (p. 2 : tranches 0-75 000 0 %,
+    75 001-240 000 16 %, 240 001-800 000 21 %, 800 001-2 400 000 24 %, 2 400 001-8 000 000 28 %,
+    au-delà 32 % ; RICF 0 à 44 000 F/mois pour 1 à 5 parts), 300 000 → 320 000 (p. 1, p. 3 : il
+    s'agit de la fraction exonérée des PENSIONS et rentes viagères, pas d'un seuil général des
+    salaires) et réduction de 75 % pour les retraités de plus de 70 ans (p. 3) vérifiés
+    visuellement sur l'image des pages. L'ordonnance n° 2023-719 elle-même n'est pas en accès
+    libre sur un site national.
+- jo: Copie officielle DGBF (dgbf.ci) — hors JO
+  texte_cite: Annexe fiscale à la loi de finances n° 2023-1000 du 18 décembre 2023 (budget 2024), art. 5 —
+    déclaration unique des impôts sur salaires et des cotisations sociales
+  url: https://www.dgbf.ci/wp-content/uploads/2024/03/ANNEXE-1-ANNEXE-FISCALE.pdf
+  fichiers:
+  - dispositifs/impot-revenu.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2023/ANNEXE-1-ANNEXE-FISCALE.pdf
+  statut: verifie
+  page_constatee: 31
+  verifie_le: '2026-12-03'
+  note: Couche texte native. Même annexe, art. 18 (p. 58) supprime le quatrième tiret de l'al. 2 de l'art. 359 du CGI (liste du taux réduit de TVA).
+- jo: Copie officielle DGBF (dgbf.ci) — hors JO
+  texte_cite: Annexe fiscale à la loi de finances n° 2024-1109 du 18 décembre 2024 (budget 2025), art. 16 —
+    suppression de l'abattement de 20 % par l'ordonnance n° 2023-719 ; dockers 1,5 % (art. 120 bis CGI) ;
+    contribution employeurs (art. 143, 146) — et art. 1-4° (art. 359 al. 2 CGI, « la viande de luxe »)
+  url: https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
+  fichiers:
+  - dispositifs/impot-revenu.yml
+  - dispositifs/tva.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2024/Annexe1-Annexe-Fiscale.pdf
+  statut: verifie
+  page_constatee: 78-79 (art. 16) ; 48 (art. 1-4°)
+  verifie_le: '2026-12-03'
+  note: Couche texte native.
+- jo: Copie officielle DGBF (dgbf.ci) — hors JO
+  texte_cite: Annexe fiscale pour 2023, art. 13 — cite la loi n° 62-61 du 16 février 1962 portant institution
+    de la contribution nationale pour le développement économique, culturel et social de la Nation
+  url: https://www.dgbf.ci/wp-content/uploads/2022/12/ANNEXE-1-ANNEXE-FISCALE-2023.pdf
+  fichiers:
+  - dispositifs/impot-revenu.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2022/ANNEXE-1-ANNEXE-FISCALE-2023.pdf
+  statut: verifie
+  page_constatee: 36
+  verifie_le: '2026-12-03'
+  note: Couche texte native. La loi de 1962 elle-même n'est pas dans le corpus (JO 1962, abonnés).
+- jo: Copie officielle DGBF (dgbf.ci) — hors JO
+  texte_cite: Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 (budget 2012), art. 2 — taux normal
+    de TVA de 18 % ; taux réduit de 9 % étendu aux matériels de production de l'énergie solaire
+  url: https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf
+  fichiers:
+  - dispositifs/tva.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2011/ANNEXE-FISCALE-2012.pdf
+  statut: verifie
+  page_constatee: 34-35
+  verifie_le: '2026-12-03'
+  note: >
+    Polices non décodables (couche texte inutilisable) : OCR tesseract (statut indexe_ocr) ; « 18 % »
+    et « 9 % » vérifiés visuellement sur l'image de la p. 34.
+- jo: Copie officielle DGBF (dgbf.ci) — hors JO
+  texte_cite: Annexe fiscale à la loi de finances n° 2025-987 du 19 décembre 2025 (budget 2026), art. 6 —
+    suppression d'exonérations de TVA (jute et sisal, aliments pour bétail, intrants, engrais), taux de 18 %
+  url: https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-1-Annexe-Fiscale-2026.pdf
+  fichiers:
+  - dispositifs/tva.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2025/Annexe-1-Annexe-Fiscale-2026.pdf
+  statut: verifie
+  page_constatee: 51 (texte) ; 7 (note de présentation)
+  verifie_le: '2026-12-03'
+  note: Couche texte native.
+- jo: Copie officielle DGI (fne.dgi.gouv.ci) — hors JO
+  texte_cite: Communiqué DGI (janvier 2026) — ordonnance n° 2026-03 du 7 janvier 2026, taux réduit de TVA de 9 %
+    en lieu et place de 18 %, en vigueur le samedi 17 janvier 2026
+  url: https://www.fne.dgi.gouv.ci/uploads/communiques/pdf_696e12da46ae5_COMMUNIQUE_TAUX_REDUIT.pdf
+  fichiers:
+  - dispositifs/tva.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2026/pdf_696e12da46ae5_COMMUNIQUE_TAUX_REDUIT.pdf
+  statut: verifie
+  page_constatee: 1
+  verifie_le: '2026-12-03'
+  note: >
+    Couche texte native. Téléchargé avec vérification TLS désactivée (chaîne de certificats
+    incomplète sur fne.dgi.gouv.ci). L'ordonnance n° 2026-03 elle-même n'est pas dans le corpus.
+- jo: Copie officielle DGI (dgi.gouv.ci) — hors JO
+  texte_cite: DGI, Impôts et taxes en Côte d'Ivoire, édition 2025 — barème ITS (art. 119 bis), RICF (art. 120),
+    TVA 18 % et 9 % (art. 359)
+  url: https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
+  fichiers:
+  - dispositifs/impot-revenu.yml
+  - dispositifs/tva.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2025/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
+  statut: verifie
+  page_constatee: 16-18 (ITS) ; 48-49 (TVA)
+  verifie_le: '2026-12-03'
+  note: Couche texte native ; document de vulgarisation de la DGI (édition 2025), pas un texte normatif.
+- jo: Copie officielle Douanes (douanes.ci) — hors JO
+  texte_cite: Circulaire n° 1687/MPMB/DGD du 29 décembre 2014 — entrée en vigueur du TEC CEDEAO au 1er janvier
+    2015 ; DD 0/5/10/20/35 % ; RST 1 % ; PCC 0,5 % ; PCS 1 % (transitoire, produits hors UEMOA)
+  url: https://www.douanes.ci/sites/default/files/tec/circulaires/2488.pdf
+  fichiers:
+  - dispositifs/droits-douane.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2014/2488.pdf
+  statut: verifie
+  page_constatee: 1-2
+  verifie_le: '2026-12-03'
+  note: Scan (OCR tesseract, indexe_ocr) ; tous les taux vérifiés visuellement sur l'image des p. 1-2.
+- jo: Copie officielle Douanes (douanes.ci) — hors JO
+  texte_cite: Circulaire n° 1883 du 12 décembre 2017 — TEC CEDEAO base SH 2017 au 1er janvier 2018 ; RS 1 %,
+    PCC 0,5 %, PCS 0,8 %, PUA 0,2 %
+  url: https://www.douanes.ci/sites/default/files/base_documentaire/3786.pdf
+  fichiers:
+  - dispositifs/droits-douane.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2017/3786.pdf
+  statut: verifie
+  page_constatee: 1-2
+  verifie_le: '2026-12-03'
+  note: Scan (OCR tesseract) ; taux de la p. 2 vérifiés visuellement sur l'image.
+- jo: Copie officielle Douanes (douanes.ci) — hors JO
+  texte_cite: Circulaire n° 2258/MBPE/DGD du 31 juillet 2023 — TEC CEDEAO base SH 2022 au 8 août 2023 ; DD
+    0/5/10/20/35 % ; RS 1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %
+  url: https://www.douanes.ci/sites/default/files/base_documentaire/c_2258.pdf
+  fichiers:
+  - dispositifs/droits-douane.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2023/c_2258.pdf
+  statut: verifie
+  page_constatee: 1-2
+  verifie_le: '2026-12-03'
+  note: Scan (OCR tesseract) ; taux vérifiés visuellement sur l'image des p. 1-2.
 
-# Aucun fascicule du Journal officiel de la République de Côte d'Ivoire n'est cité
-# avec un numéro ou une date. Les références juridiques du dépôt s'appuient sur des
-# copies tierces ou administratives :
-# - ordonnance n°2023-719 du 13/09/2023 (réforme ITS) : PDF via cotedivoirepaie.ci ;
-# - loi de finances 2024 : PDF via dgbf.ci ;
-# - notes et doctrine DGI : dgi.gouv.ci ; douanes : douanes.ci.
-# Les mentions « Journaux officiels » des .qmd sont génériques (« à reconstituer »).
-# Rien à télécharger ni à vérifier tant qu'aucun fascicule précis n'est cité.
+# Non vérifiables dans le corpus gratuit (restent cités, statut porté par le dispositif) :
+# - ordonnance n° 2023-719 (texte intégral : copie tierce cotedivoirepaie.ci seulement) ;
+# - loi de finances pour 2003 (TVA 20 % → 18 %) : non publiée en libre accès (finances.gouv.ci
+#   n'a rien pour 2003 ; la loi de finances 2002 publiée ne comporte pas son annexe fiscale) ;
+# - TEC UEMOA (2000) : aucune circulaire ivoirienne de mise en œuvre retrouvée.

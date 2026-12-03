@@ -1,6 +1,8 @@
 # Dispositif « droits de douane » de la Côte d'Ivoire (tarif extérieur commun). Validé par socle.dispositif.
 # Dates = périodes d'application. statut : verifie | annonce | a_reconstituer.
 # Source citée : les textes communautaires (CEDEAO/UEMOA) et les circulaires des Douanes ivoiriennes.
+# Vérification du 2026-12-03 : circulaires lues sur les PDF publiés par douanes.ci (scans passés à
+# l'OCR, chaque taux vérifié à l'œil sur l'image de la page ; cf. sources/citations-jo.yml).
 
 id: droits-douane
 titre: Droits de douane (tarif extérieur commun)
@@ -23,24 +25,41 @@ etapes:
     rupture: true
     statut: annonce
     textes:
-      - titre: Tarif extérieur commun de l'UEMOA (quatre catégories de droit de douane)
+      - titre: Tarif extérieur commun de l'UEMOA (quatre catégories de droit de douane) — circulaire ivoirienne de mise en œuvre non retrouvée
         url: https://www.uemoa.int/
 
-  - periode: depuis le 1er janvier 2015
+  - periode: 2015-2017 (TEC CEDEAO, SH 2012)
     nature: >
-      La Côte d'Ivoire migre vers le tarif extérieur commun de la CEDEAO. Il ajoute une cinquième
-      bande (catégorie 4, « biens spécifiques pour le développement économique ») aux quatre bandes
-      héritées de l'UEMOA, portant la structure à cinq taux de droit de douane ad valorem :
-      0 %, 5 %, 10 %, 20 % et 35 %. S'y ajoutent les prélèvements communautaires : redevance
-      statistique (RS) 1 %, prélèvement communautaire de la CEDEAO (PCC) 0,5 %, prélèvement
-      communautaire de solidarité de l'UEMOA (PCS) 0,8 % et prélèvement de l'Union africaine (PUA)
-      0,2 %.
+      La Côte d'Ivoire migre au 1er janvier 2015 vers le tarif extérieur commun de la CEDEAO. Il
+      ajoute une cinquième bande (catégorie 4, « biens spécifiques pour le développement
+      économique ») aux quatre bandes héritées de l'UEMOA, portant la structure à cinq taux de droit
+      de douane ad valorem : 0 %, 5 %, 10 %, 20 % et 35 %. S'y ajoutent la redevance statistique
+      (1 %) et le prélèvement communautaire de la CEDEAO (0,5 %) ; pendant une période transitoire
+      de cinq ans, les produits importés des États hors UEMOA restent soumis au prélèvement
+      communautaire de solidarité de l'UEMOA au taux de 1 %.
     date_effet: "2015-01-01"
     rupture: true
     statut: verifie
     textes:
       - titre: Décision A/DEC.17/01/06 du 12 janvier 2006 portant adoption du tarif extérieur commun de la CEDEAO (cinquième bande ajoutée par l'Acte additionnel A/SA.1/06/09 du 22 juin 2009)
       - titre: Circulaire n° 1687/MPMB/DGD du 29 décembre 2014 des Douanes ivoiriennes (entrée en vigueur du TEC CEDEAO au 1er janvier 2015)
-        url: https://www.douanes.ci/info/tec
-      - titre: Circulaire n° 1883 du 12 décembre 2017 des Douanes ivoiriennes (taux RS 1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %)
-        url: https://www.douanes.ci/node/40613
+        article: p. 1-2 (cinq catégories, taux 0/5/10/20/35 %, RST 1 %, PCC 0,5 %, PCS 1 % transitoire)
+        url: https://www.douanes.ci/sites/default/files/tec/circulaires/2488.pdf
+
+  - periode: depuis le 1er janvier 2018 (TEC CEDEAO, SH 2017 puis SH 2022)
+    nature: >
+      Le TEC CEDEAO est transposé dans les versions successives du Système harmonisé (SH 2017 au
+      1er janvier 2018, SH 2022 au 8 août 2023) sans changement de catégorie : les cinq taux de
+      droit de douane (0 %, 5 %, 10 %, 20 % et 35 %) sont maintenus. Les prélèvements
+      communautaires s'établissent à : redevance statistique (RS) 1 %, prélèvement communautaire de
+      la CEDEAO (PCC) 0,5 %, prélèvement communautaire de solidarité de l'UEMOA (PCS) 0,8 % et
+      prélèvement de l'Union africaine (PUA) 0,2 %.
+    date_effet: "2018-01-01"
+    statut: verifie
+    textes:
+      - titre: Circulaire n° 1883 du 12 décembre 2017 des Douanes ivoiriennes (TEC CEDEAO base SH 2017 ; taux RS 1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %)
+        article: p. 1-2
+        url: https://www.douanes.ci/sites/default/files/base_documentaire/3786.pdf
+      - titre: Circulaire n° 2258/MBPE/DGD du 31 juillet 2023 des Douanes ivoiriennes (TEC CEDEAO base SH 2022 au 8 août 2023 ; mêmes taux)
+        article: p. 1 (cinq catégories, 0/5/10/20/35 %) et p. 2 (RS, PCC, PCS, PUA)
+        url: https://www.douanes.ci/sites/default/files/base_documentaire/c_2258.pdf

@@ -1,0 +1,19 @@
+# Manifeste du corpus Côte d'Ivoire pour `socle-corpus` (socle.corpus).
+# Le JO ivoirien n'est pas en libre accès (cf. docs/notes/corpus-jo-sgg.md) : ce corpus rassemble
+# des TEXTES officiels gratuits (lois, ordonnances, décrets, annexes fiscales, circulaires des
+# Douanes, notes DGI, documents CNPS) listés à la main dans sources/textes-officiels.yml ; le
+# connecteur lit ce fichier (aucune requête réseau de listing). Une « clé » du corpus
+# (cote_ivoire-AAAA-NN) = le NN-ième texte de l'année AAAA dans ce fichier.
+# Couverture : 2010-2026 demandée, étendue à 1999 pour le Code de prévoyance sociale
+# (loi n° 99-477), seul texte antérieur retenu.
+pays: cote_ivoire
+source:
+  nom: Textes officiels gratuits (DGBF, budget.gouv.ci, Trésor, DGI, Douanes, CNPS, SGG)
+  url: https://www.dgbf.ci/loi-de-finances-initiale/
+connecteur: "reperes_cote_ivoire.jo_corpus:candidats"
+couverture:
+  annee_debut: 1999
+  annee_fin: 2026
+cadence_max_par_an: 60
+delai_s: 3
+destination: ~/projets/jo-cote-ivoire

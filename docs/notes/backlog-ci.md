@@ -86,3 +86,24 @@ l'identification abonnés de `sgg.gouv.ci/jo.php`. Pas de `corpus.yml` ni de con
 (humain) : demander un accès abonné au SGG, ou constituer au cas par cas les fascicules cités à
 partir de copies ministérielles (finances.gouv.ci, famille.gouv.ci…), ce qui demanderait au moteur
 `socle.corpus` un mode « liste d'URL explicites ».
+
+## Corpus de textes gratuits et vérification des dispositifs (2026-12-03)
+Détail : `docs/notes/corpus-textes-gratuits.md`. Corpus `~/projets/jo-cote-ivoire` (35 textes
+officiels gratuits : DGBF, budget.gouv.ci, Trésor, DGI, Douanes, CNPS, SGG), connecteur
+`reperes_cote_ivoire.jo_corpus`, manifeste `corpus.yml`. Dispositifs ITS, TVA, douane revus
+(citations dans `sources/citations-jo.yml`). Reports :
+- **Chapitres à corriger (qmd non touchés)** : `_impot_revenu.qmd` l. 126 — le relèvement
+  300 000 → 320 000 F porte sur la fraction exonérée des pensions et rentes viagères (note DGI
+  n° 00026, p. 1 et 3), pas sur « les plus bas salaires » ; `_impots_indirects.qmd` l. 154-172 —
+  en 2015 le PCS est à 1 % (circ. 1687), les taux PCS 0,8 % + PUA 0,2 % sont attestés par les
+  circulaires 1883 (2017) et 2258 (2023) ; remplacer @deloitte2024ci par la note DGI 00026.
+  Golden à régénérer après rendu.
+- **TVA 20 % → 18 % (LF 2003)** rétrogradé `annonce` : texte national introuvable en libre accès
+  (JO/CNDJ abonnés ; finances.gouv.ci vide pour 2003).
+- **Barèmes IS/CN/IGR 1960-2023** : toujours à reconstituer (CGI anciens non diffusés).
+- Annexes fiscales 2013-2016 et 2021 introuvables en libre accès sur un site national.
+- Ordonnance n° 2023-719 et ordonnance n° 2026-03 : texte intégral absent des sites nationaux.
+- OCR complet à faire si un dispositif « sécurité sociale » est ouvert : loi 99-477,
+  ordonnance 2019-636, CGRAE 2012 (statut `indexe_sommaire`).
+- Socle (à remonter) : option `--no-verify-tls` pour la CLI ; `verifier` aveugle aux
+  numéros de circulaire ; détection des couches texte non décodables à l'indexation.

@@ -33,7 +33,7 @@ Jusqu'aux revenus de 2023, les salaires ivoiriens supportaient **trois
 [impôts cédulaires](#g-impot-cedulaire) distincts**, codifiés au Code général des impôts : l'impôt
 sur salaire (IS), la contribution nationale (CN) et l'[impôt général sur le revenu](#g-igr) (IGR).
 L'IGR était calculé sur un système de parts, le [quotient familial](#g-quotient-familial), et la
-base salariale bénéficiait d'un abattement général de 20 % [@deloitte2024ci]. Cette architecture
+base salariale bénéficiait d'un abattement général de 20 % [@dgi2024doctrineits]. Cette architecture
 cédulaire est l'héritière du modèle français, introduit dans l'empire colonial — la Côte d'Ivoire
 relevant alors de l'Afrique occidentale française.
 
@@ -48,7 +48,7 @@ Côte d'Ivoire** et de l'AOF.
 
 L'ordonnance n° 2023-719 du 13 septembre 2023 a **fusionné les trois impôts cédulaires** en un
 impôt unique, l'ITS, entré en vigueur avec la loi de finances pour 2024 [@ci2023ord719;
-@deloitte2024ci]. Le barème est **mensuel** et comporte **six tranches**, de 0 % à 32 %. Le bloc
+@dgi2024doctrineits]. Le barème est **mensuel** et comporte **six tranches**, de 0 % à 32 %. Le bloc
 ci-dessous présente, en onglets, le **graphique** des taux, les **données** du barème, les
 **sources** et la **base législative**.
 
@@ -118,13 +118,13 @@ Markdown("\n".join(lignes))
 ## Ce que la réforme a changé
 
 La réforme de 2024 ne s'est pas limitée à fusionner les trois cédules. Elle a aussi
-[@deloitte2024ci] :
+[@dgi2024doctrineits] :
 
 - **supprimé l'abattement général de 20 %** qui réduisait la base salariale ;
 - **supprimé le [quotient familial](#g-quotient-familial)** de l'IGR, remplacé par une
   [réduction d'impôt pour charges de famille](#g-ricf) imputée sur l'impôt brut ;
-- **relevé de 300 000 à 320 000 FCFA** la fraction mensuelle exonérée pour les plus bas salaires,
-  selon la doctrine administrative [@dgi2024doctrineits].
+- porté à **320 000 FCFA** la fraction exonérée des **pensions et rentes viagères**, selon la note
+  de la Direction générale des impôts n° 00026 du 3 janvier 2024 [@dgi2024doctrineits].
 
 ## Le rendement
 

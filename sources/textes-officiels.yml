@@ -1,0 +1,330 @@
+# Textes officiels ivoiriens en accès gratuit — manifeste du corpus « textes gratuits ».
+#
+# Le Journal officiel de la République de Côte d'Ivoire n'est pas en libre accès (SGG : un seul
+# fascicule public, le reste aux abonnés ; cf. docs/notes/corpus-jo-sgg.md). Consigne de l'humain :
+# « faire au mieux avec le gratuit ». On rassemble donc des TEXTES (lois, ordonnances, décrets,
+# annexes fiscales, circulaires, notes de doctrine) publiés gratuitement par des institutions
+# ivoiriennes (sites .gouv.ci et institutions nationales), pas des fascicules du JO.
+#
+# Lu par le connecteur `reperes_cote_ivoire.jo_corpus:candidats` (moteur socle.corpus) :
+# une année = les textes dont `annee` (ou, à défaut, l'année de `date`) vaut cette année ;
+# numéro = rang dans l'année, dans l'ordre de ce fichier. NE PAS RÉORDONNER les entrées d'une
+# année déjà sondée (le cache corpus_cache.db est indexé par (année, numéro)) : ajouter en fin.
+#
+# Champs : id, titre, nature, date (signature du texte, ou édition du document), annee (année de
+# rangement, = année de signature), url_pdf, url_page, source (organisme émetteur / diffuseur).
+# Repérage du 2026-12-03 (requêtes espacées de 3 s, User-Agent du socle). 35 textes.
+# Bilan et trous : docs/notes/corpus-textes-gratuits.md.
+
+textes:
+  # --- Sécurité sociale -------------------------------------------------------------------
+  - id: loi-1999-477
+    titre: Loi n° 99-477 du 2 août 1999 portant modification du Code de prévoyance sociale
+    nature: loi
+    date: "1999-08-02"
+    annee: 1999
+    url_pdf: https://www.cnps.ci/wp-content/uploads/2020/08/Loi-n%C2%B0-99-477-du-02-ao%C3%BBt-1999-portant-modification-du-Code-de-Pr%C3%A9voyance-Sociale-Amendment-to-the-Social-Security-Code.pdf
+    url_page: https://www.cnps.ci/services-en-ligne/textes-legaux-et-reglementaires/
+    source: CNPS
+
+  # --- 2011 -------------------------------------------------------------------------------
+  - id: af-2012
+    titre: Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 portant Budget de l'État pour la gestion 2012
+    nature: annexe fiscale
+    date: "2011-12-28"
+    annee: 2011
+    url_pdf: https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf
+    url_page: https://www.dgbf.ci/loi-de-finances-initiale/
+    source: DGBF (ministère chargé du Budget)
+  - id: lf-2012
+    titre: Ordonnance n° 2011-480 du 28 décembre 2011 portant Budget de l'État pour la gestion 2012
+    nature: ordonnance (loi de finances)
+    date: "2011-12-28"
+    annee: 2011
+    url_pdf: https://www.dgbf.ci/wp-content/uploads/2022/03/Loi-de-Finances-2012.pdf
+    url_page: https://www.dgbf.ci/loi-de-finances-initiale/
+    source: DGBF
+
+  # --- 2012 -------------------------------------------------------------------------------
+  - id: lf-2013
+    titre: Loi de finances portant Budget de l'État pour l'année 2013 (n° et date à lire dans le texte)
+    nature: loi de finances
+    date: "2012"
+    annee: 2012
+    url_pdf: https://www.dgbf.ci/wp-content/uploads/2022/03/LOI-DE-FINANCE-INITIALE-2013.pdf
+    url_page: https://www.dgbf.ci/loi-de-finances-initiale/
+    source: DGBF
+  - id: decret-2012-303
+    titre: Décret (ordonnance) n° 2012-303 du 4 avril 2012 portant organisation des régimes de pensions gérés par la CGRAE
+    nature: ordonnance
+    date: "2012-04-04"
+    annee: 2012
+    url_pdf: https://web.sgg.gouv.ci/uploads/publications/1373647429Decret%20N_2012-303.pdf
+    url_page: https://web.sgg.gouv.ci/publications/sous-categorie/4
+    source: SGG
+  - id: decret-2012-365
+    titre: Décret n° 2012-365 du 18 avril 2012 fixant les modalités d'application de l'ordonnance n° 2012-303 (pensions CGRAE)
+    nature: décret
+    date: "2012-04-18"
+    annee: 2012
+    url_pdf: https://web.sgg.gouv.ci/uploads/publications/1373647016Decret%20N_2012-365.pdf
+    url_page: https://web.sgg.gouv.ci/publications/sous-categorie/4
+    source: SGG
+
+  # --- 2013 -------------------------------------------------------------------------------
+  - id: lf-2014
+    titre: Loi de finances portant Budget de l'État pour l'année 2014 (n° et date à lire dans le texte)
+    nature: loi de finances
+    date: "2013"
+    annee: 2013
+    url_pdf: https://www.dgbf.ci/wp-content/uploads/2022/03/LDFI_2014.pdf
+    url_page: https://www.dgbf.ci/loi-de-finances-initiale/
+    source: DGBF
+  - id: decret-2013-791
+    titre: Décret n° 2013-791 du 20 novembre 2013 portant revalorisation du salaire minimum interprofessionnel garanti (SMIG)
+    nature: décret
+    date: "2013-11-20"
+    annee: 2013
+    url_pdf: https://web.sgg.gouv.ci/uploads/publications/1399281886Decret_N_2013_791_du_20_novembre_2013%20.pdf
+    url_page: https://web.sgg.gouv.ci/publications/sous-categorie/2
+    source: SGG
+
+  # --- 2014 -------------------------------------------------------------------------------
+  - id: lf-2015
+    titre: Loi de finances portant Budget de l'État pour l'année 2015 (n° et date à lire dans le texte)
+    nature: loi de finances
+    date: "2014"
+    annee: 2014
+    url_pdf: https://www.dgbf.ci/wp-content/uploads/2022/03/LDFI-2015.pdf
+    url_page: https://www.dgbf.ci/loi-de-finances-initiale/
+    source: DGBF
+  - id: circ-douane-1687
+    titre: Circulaire n° 1687/MPMB/DGD du 29 décembre 2014 — entrée en vigueur du tarif extérieur commun (TEC) de la CEDEAO
+    nature: circulaire
+    date: "2014-12-29"
+    annee: 2014
+    url_pdf: https://www.douanes.ci/sites/default/files/tec/circulaires/2488.pdf
+    url_page: https://www.douanes.ci/info/tec
+    source: Direction générale des Douanes
+
+  # --- 2016 -------------------------------------------------------------------------------
+  - id: af-2017
+    titre: Annexe fiscale à la loi de finances portant Budget de l'État pour l'année 2017
+    nature: annexe fiscale
+    date: "2016-12"
+    annee: 2016
+    url_pdf: https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
+    url_page: https://www.dgbf.ci/loi-de-finances-initiale/
+    source: DGBF
+
+  # --- 2017 -------------------------------------------------------------------------------
+  - id: af-2018
+    titre: Annexe fiscale à la loi de finances portant Budget de l'État pour l'année 2018
+    nature: annexe fiscale
+    date: "2017-12"
+    annee: 2017
+    url_pdf: https://www.dgbf.ci/wp-content/uploads/2022/03/11-ANNEXE-FISCALE-2018.pdf
+    url_page: https://www.dgbf.ci/loi-de-finances-initiale/
+    source: DGBF
+  - id: circ-douane-1883
+    titre: Circulaire n° 1883 du 12 décembre 2017 — application du TEC CEDEAO basé sur le SH 2017 (taux RS, PCC, PCS, PUA)
+    nature: circulaire
+    date: "2017-12-12"
+    annee: 2017
+    url_pdf: https://www.douanes.ci/sites/default/files/base_documentaire/3786.pdf
+    url_page: https://www.douanes.ci/node/40613
+    source: Direction générale des Douanes
+
+  # --- 2018 -------------------------------------------------------------------------------
+  - id: af-2019
+    titre: Annexe fiscale à la loi de finances portant Budget de l'État pour l'année 2019
+    nature: annexe fiscale
+    date: "2018-12"
+    annee: 2018
+    url_pdf: https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
+    url_page: https://tresor.gouv.ci/
+    source: Direction générale du Trésor et de la Comptabilité publique
+
+  # --- 2019 -------------------------------------------------------------------------------
+  - id: af-2020
+    titre: Annexe fiscale à la loi n° 2019-1080 du 18 décembre 2019 portant Budget de l'État pour l'année 2020
+    nature: annexe fiscale
+    date: "2019-12-18"
+    annee: 2019
+    url_pdf: https://budget.gouv.ci/doc/loi/ANNEXE%20FISCALE%202020.pdf
+    url_page: https://budget.gouv.ci/loi-finance.html
+    source: Ministère chargé du Budget (budget.gouv.ci)
+  - id: ord-2019-636
+    titre: Ordonnance n° 2019-636 du 17 juillet 2019 (régime social des travailleurs indépendants)
+    nature: ordonnance
+    date: "2019-07-17"
+    annee: 2019
+    url_pdf: https://www.cnps.ci/wp-content/uploads/2020/08/ORDON-N-%C2%A6-2019-636-DU-17-07-2019-TRAVAILLEUR-INDEP.pdf
+    url_page: https://www.cnps.ci/services-en-ligne/textes-legaux-et-reglementaires/
+    source: CNPS
+
+  # --- 2020 -------------------------------------------------------------------------------
+  - id: lf-2021
+    titre: Loi n° 2020-972 du 23 décembre 2020 portant Budget de l'État pour l'année 2021 (budget seul, sans l'annexe fiscale ; polices non décodables)
+    nature: loi de finances
+    date: "2020-12-23"
+    annee: 2020
+    url_pdf: https://www.dgbf.ci/wp-content/uploads/2022/03/Loi-de-Finance-2021.pdf
+    url_page: https://www.dgbf.ci/loi-de-finances-initiale/
+    source: DGBF
+  - id: decret-2020-308
+    titre: Décret n° 2020-308 du 4 mars 2020 fixant les modalités de fonctionnement des régimes de prévoyance sociale des travailleurs indépendants (extrait du JO du 18 mai 2020)
+    nature: décret
+    date: "2020-03-04"
+    annee: 2020
+    url_pdf: https://www.cnps.ci/wp-content/uploads/2020/08/Decret-n-%C2%A62020-308-du-4-mars-2020-fixant-les-modalit%C3%A9s-de-fonctionnement-des-r%C3%A9gimes-de-pr%C3%A9voyance-sociale-des-travailleurs-2.pdf
+    url_page: https://www.cnps.ci/services-en-ligne/textes-legaux-et-reglementaires/
+    source: CNPS
+  - id: cnps-recouvrement
+    titre: CNPS — fiche « Recouvrement » (taux de cotisation, plafonds)
+    nature: document administratif
+    date: "2020 (mise en ligne)"
+    annee: 2020
+    url_pdf: https://www.cnps.ci/wp-content/uploads/2020/08/Recouvrement.pdf
+    url_page: https://www.cnps.ci/employeur/
+    source: CNPS
+
+  # --- 2021 -------------------------------------------------------------------------------
+  - id: af-2022
+    titre: Annexe fiscale à la loi de finances n° 2021-899 du 21 décembre 2021 portant Budget de l'État pour l'année 2022
+    nature: annexe fiscale
+    date: "2021-12-21"
+    annee: 2021
+    url_pdf: https://budget.gouv.ci/doc/loi/An2022.pdf
+    url_page: https://budget.gouv.ci/loi-finance.html
+    source: Ministère chargé du Budget (budget.gouv.ci)
+  - id: cnps-guide-employeur
+    titre: CNPS — Guide de l'employeur (taux et assiettes de cotisation)
+    nature: document administratif
+    date: "2021 (mise en ligne)"
+    annee: 2021
+    url_pdf: https://www.cnps.ci/wp-content/uploads/2021/04/GUIDE-EMPLOYEUR.pdf
+    url_page: https://www.cnps.ci/employeur/
+    source: CNPS
+  # --- 2022 -------------------------------------------------------------------------------
+  - id: af-2023
+    titre: Annexe fiscale à la loi de finances portant Budget de l'État pour l'année 2023
+    nature: annexe fiscale
+    date: "2022-12"
+    annee: 2022
+    url_pdf: https://www.dgbf.ci/wp-content/uploads/2022/12/ANNEXE-1-ANNEXE-FISCALE-2023.pdf
+    url_page: https://www.dgbf.ci/loi-de-finances-initiale/
+    source: DGBF
+  - id: dgi-doctrine-2022
+    titre: DGI — Doctrine fiscale 2022 (notes de service intégrant l'annexe fiscale 2022)
+    nature: doctrine administrative
+    date: "2022"
+    annee: 2022
+    url_pdf: https://dgi.gouv.ci/assets/documents/pdf/DOCTRINE_FISCALE_2022.pdf
+    url_page: https://dgi.gouv.ci/
+    source: DGI
+  # --- 2023 -------------------------------------------------------------------------------
+  - id: af-2024
+    titre: Annexe fiscale à la loi de finances n° 2023-1000 du 18 décembre 2023 portant Budget de l'État pour l'année 2024
+    nature: annexe fiscale
+    date: "2023-12-18"
+    annee: 2023
+    url_pdf: https://www.dgbf.ci/wp-content/uploads/2024/03/ANNEXE-1-ANNEXE-FISCALE.pdf
+    url_page: https://www.dgbf.ci/loi-de-finances-initiale/
+    source: DGBF
+  - id: lf-2024
+    titre: Loi de finances n° 2023-1000 du 18 décembre 2023 portant Budget de l'État pour l'année 2024
+    nature: loi de finances
+    date: "2023-12-18"
+    annee: 2023
+    url_pdf: https://www.dgbf.ci/wp-content/uploads/2024/03/Loi-de-Finances-Portant-Budget-de-lEtat-pour-lannee-2024.pdf
+    url_page: https://www.dgbf.ci/loi-de-finances-initiale/
+    source: DGBF
+  - id: cnps-plafond-2023
+    titre: CNPS — Communiqué « Nouveau plafond des cotisations sociales de la CNPS » (janvier 2023)
+    nature: communiqué
+    date: "2023-01"
+    annee: 2023
+    url_pdf: https://www.cnps.ci/wp-content/uploads/2023/01/NOUVEAU-PLAFOND-DES-COTISATIONS-SOCIALES-DE-LA-CNPS.pdf
+    url_page: https://www.cnps.ci/
+    source: CNPS
+  - id: circ-douane-2258
+    titre: Circulaire n° 2258 du 31 juillet 2023 — application du TEC CEDEAO basé sur le SH 2022
+    nature: circulaire
+    date: "2023-07-31"
+    annee: 2023
+    url_pdf: https://www.douanes.ci/sites/default/files/base_documentaire/c_2258.pdf
+    url_page: https://www.douanes.ci/node/42571
+    source: Direction générale des Douanes
+
+  # --- 2024 -------------------------------------------------------------------------------
+  - id: af-2025
+    titre: Annexe fiscale à la loi de finances n° 2024-1109 du 18 décembre 2024 portant Budget de l'État pour l'année 2025
+    nature: annexe fiscale
+    date: "2024-12-18"
+    annee: 2024
+    url_pdf: https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
+    url_page: https://www.dgbf.ci/loi-de-finances-initiale/
+    source: DGBF
+  - id: dgi-ns-00026-2024
+    titre: Note de service n° 00026/MFB/DGI/DLCD du 3 janvier 2024 — précisions relatives aux aménagements des impôts sur les traitements et salaires (ordonnance n° 2023-719)
+    nature: note de service (doctrine)
+    date: "2024-01-03"
+    annee: 2024
+    url_pdf: https://dgi.gouv.ci/assets/documents/DOCTRINE%20FISCALE%202024/IMPOTS%20DIRECTS/IMPOT%20SUR%20LES%20TRAITEMENTS,%20SALAIRES,%20PENSIONS%20ET%20RENTES%20VIAGERES/N%C2%B0%2000026%20MFB%20DGI%20DLCD%20DU%2003%20JAN%202024%20Pr%C3%A9cisions%20relatives%20aux%20am%C3%A9nagements%20...%20des%20salari%C3%A9s.pdf
+    url_page: https://dgi.gouv.ci/
+    source: DGI
+  - id: dgi-ns-053-2024
+    titre: Note de service n° 053/MFB/DGI/DLCD du 8 juillet 2024 — notion et règles d'évaluation des avantages en nature
+    nature: note de service (doctrine)
+    date: "2024-07-08"
+    annee: 2024
+    url_pdf: https://dgi.gouv.ci/assets/documents/DOCTRINE%20FISCALE%202024/IMPOTS%20DIRECTS/IMPOT%20SUR%20LES%20TRAITEMENTS,%20SALAIRES,%20PENSIONS%20ET%20RENTES%20VIAGERES/N%C2%B0%20053%20MFB%20DGI%20DLCD%20DU%2008%20JUIL%202024%20Notion%20et%20r%C3%A8gles%20d'%C3%A9vluation%20des%20avantages%20en%20nature.pdf
+    url_page: https://dgi.gouv.ci/
+    source: DGI
+
+  # --- 2025 -------------------------------------------------------------------------------
+  - id: af-2026
+    titre: Annexe fiscale à la loi de finances n° 2025-987 du 19 décembre 2025 portant Budget de l'État pour l'année 2026
+    nature: annexe fiscale
+    date: "2025-12-19"
+    annee: 2025
+    url_pdf: https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-1-Annexe-Fiscale-2026.pdf
+    url_page: https://www.dgbf.ci/loi-de-finances-initiale/
+    source: DGBF
+
+  # --- 2026 -------------------------------------------------------------------------------
+  - id: dgi-communique-tva-2026
+    titre: Communiqué DGI du 16 janvier 2026 — taux réduit de TVA de 9 % (ordonnance n° 2026-03 du 7 janvier 2026)
+    nature: communiqué
+    date: "2026-01-16"
+    annee: 2026
+    url_pdf: https://www.fne.dgi.gouv.ci/uploads/communiques/pdf_696e12da46ae5_COMMUNIQUE_TAUX_REDUIT.pdf
+    url_page: https://www.fne.dgi.gouv.ci/
+    source: DGI
+
+  # --- ajouts après le premier sondage (rang = fin d'année, cf. en-tête) ---------------------
+  - id: dgi-systeme-fiscal
+    titre: DGI — Le système fiscal ivoirien (présentation générale)
+    nature: document administratif
+    date: "2024 (non daté ; PDF créé le 2024-09-17, à jour de la réforme ITS 2024)"
+    annee: 2024
+    url_pdf: https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
+    url_page: https://dgi.gouv.ci/
+    source: DGI
+  - id: dgi-impots-et-taxes
+    titre: DGI — Impôts et taxes en Côte d'Ivoire (dépliant récapitulatif des impôts, taux et articles du CGI)
+    nature: document administratif
+    date: "2025 (édition 2025, à jour de l'annexe fiscale 2025)"
+    annee: 2025
+    url_pdf: https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
+    url_page: https://dgi.gouv.ci/
+    source: DGI
+  - id: lf-2002
+    titre: Loi de finances n° 2002-156 du 15 mars 2002 portant Budget de l'État pour la gestion 2002 (fichier « loifinance_2002.pdf »)
+    nature: loi de finances
+    date: "2002-03-15"
+    annee: 2002
+    url_pdf: https://finances.gouv.ci/lois-des-finances/category/176-2002?download=15
+    url_page: https://finances.gouv.ci/lois-des-finances/category/176-2002
+    source: Ministère de l'Économie et des Finances (finances.gouv.ci)
