@@ -339,3 +339,302 @@ citations:
 #   contenu attesté par le communiqué CNPS de janvier 2023 ;
 # - décrets de taux et de plafond CNPS (retraite avant 2012, plafond de 2 700 000 FCFA) et décret
 #   fixant le SMIG à 36 607 FCFA : JO aux abonnés.
+
+# --- Dépouillement prestations familiales / droits d'enregistrement / impôt foncier (2026-12-03) ---
+- jo: JORCI du 2 septembre 1999 (copie publiée par la CNPS)
+  texte_cite: 'Loi n° 99-477 du 2 août 1999 — titre des prestations familiales : art. 38 (trois mois d''activité),
+    43 (allocation au foyer, trois premiers enfants), 44 (prénatales, neuf mois), 47 (maternité en trois fractions
+    1/2, 1/4, 1/4), 49 (allocations familiales de 1 à 14 ans, 18 ans apprentissage, 21 ans études), 50 (taux par
+    décret selon le SMIG), 53 (indemnité journalière égale au salaire)'
+  url: https://www.cnps.ci/wp-content/uploads/2020/08/Loi-n%C2%B0-99-477-du-02-ao%C3%BBt-1999-portant-modification-du-Code-de-Pr%C3%A9voyance-Sociale-Amendment-to-the-Social-Security-Code.pdf
+  fichiers:
+  - dispositifs/prestations-familiales.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/1999/Loi-n%C2%B0-99-477-du-02-ao%C3%BBt-1999-portant-modification-du-Code-de-Pr%C3%A9voyance-Sociale-Amendment-to-the-Social-Security-Code.pdf
+  statut: verifie
+  page_constatee: 5 (JO p. 709), 6 (JO p. 710), 7 (JO p. 711)
+  verifie_le: '2026-12-03'
+  note: 'Scan ; texte lu par OCR (ocr/cote_ivoire-1999-01.txt), p. 6 vérifiée visuellement à 150 dpi (âges écrits
+    en toutes lettres : un, quatorze, dix-huit, vingt et un ans ; fractions de l''art. 47). L''OCR lit « 410 » pour
+    le folio 710.'
+- jo: Copie officielle CNPS (cnps.ci) — hors JO
+  texte_cite: 'CNPS, Guide de l''assuré social — historique (arrêté n° 8868 du 13-11-1955, loi n° 64-190, loi n°
+    68-595) ; prestations familiales : conditions (3 mois, mariage), prénatales 3 000 / 6 000 / 4 500 F, maternité
+    18 000 F (9 000 / 4 500 / 4 500), foyer 18 000 F, AF 5 000 F par enfant et par mois ; congé de maternité de
+    14 semaines, IJ = salaire, frais d''accouchement'
+  url: https://www.cnps.ci/wp-content/uploads/2021/04/GUIDE-ASSURE-SOCIAL.pdf
+  fichiers:
+  - dispositifs/prestations-familiales.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2021/GUIDE-ASSURE-SOCIAL.pdf
+  statut: verifie
+  page_constatee: 6, 10-14
+  verifie_le: '2026-12-03'
+  note: Couche texte native (Word 2019, 30-03-2021).
+- jo: Copie officielle CNPS (cnps.ci) — hors JO
+  texte_cite: CNPS, dépliant « Prestations familiales », édition 2018 — mêmes montants (AF 5 000 F par enfant et
+    par mois, payables par trimestre)
+  url: https://www.cnps.ci/wp-content/uploads/2020/08/Prestations-Familiales.pdf
+  fichiers:
+  - dispositifs/prestations-familiales.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2018/Prestations-Familiales.pdf
+  statut: verifie
+  page_constatee: 1-2
+  verifie_le: '2026-12-03'
+  note: Couche texte native ; mise en page en colonnes (texte entremêlé à l'extraction), montants lus sans ambiguïté.
+- jo: Copie officielle CNPS (cnps.ci) — hors JO
+  texte_cite: CNPS, fiche « Allocations familiales » — enfants de plus d'un an et de moins de 21 ans ; montant forfaitaire
+    de 5 000 F par mois et par enfant payé par trimestre ; rappel limité à deux ans
+  url: https://www.cnps.ci/wp-content/uploads/2022/11/ALLOCATIONS-FAMILIALES-V2.pdf
+  fichiers:
+  - dispositifs/prestations-familiales.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2022/ALLOCATIONS-FAMILIALES-V2.pdf
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-03'
+  note: Couche texte native.
+- jo: Copie officielle CNPS (cnps.ci) — hors JO
+  texte_cite: CNPS, Bulletin d'informations statistiques sur les prestations familiales, juin 2022 — « Depuis la
+    revalorisation de 2016 qui a fait passer le montant des allocations familiales de 2.500 FCFA à 5.000 FCFA »
+    ; 89 995 enfants de 34 262 salariés bénéficiaires en 2021
+  url: https://www.cnps.ci/wp-content/uploads/2023/04/BULLETIN-DINFORMATIONS-STATISTIQUES-SUR-LES-PRESTATIONS-FAMILIALES-JUIN-2022.pdf
+  fichiers:
+  - dispositifs/prestations-familiales.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2022/BULLETIN-DINFORMATIONS-STATISTIQUES-SUR-LES-PRESTATIONS-FAMILIALES-JUIN-2022.pdf
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-03'
+  note: Couche texte native.
+- jo: Copie officielle CNPS (cnps.ci) — hors JO
+  texte_cite: 'CNPS, fiche « Les allocations de maternité » (2024) — prénatales, maternité, foyer, allocations familiales
+    : montants identiques au guide 2021'
+  url: https://www.cnps.ci/wp-content/uploads/2024/07/LES-ALLOCATIONS-DE-MATERNITRE.pdf
+  fichiers:
+  - dispositifs/prestations-familiales.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2024/LES-ALLOCATIONS-DE-MATERNITRE.pdf
+  statut: verifie
+  page_constatee: 1-4
+  verifie_le: '2026-12-03'
+  note: Couche texte native.
+- jo: Copie officielle gouv.ci — hors JO
+  texte_cite: 'Communiqué du Conseil des ministres du 26 juillet 2017 — décret portant revalorisation des allocations
+    familiales CNPS : 2 500 FCFA par enfant et par mois au 1er janvier 2015, 5 000 FCFA au 1er juillet 2016'
+  url: https://www.gouv.ci/uploads/publications/1501147088CCM%20du%2026%2007%2017-V4%20DEF%20(1).pdf
+  fichiers:
+  - dispositifs/prestations-familiales.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2017/1501147088CCM%20du%2026%2007%2017-V4%20DEF%20(1).pdf
+  statut: verifie
+  page_constatee: 2-3
+  verifie_le: '2026-12-03'
+  note: Couche texte native. Le décret lui-même (n° 2017-486 selon NATLEX) n'est pas en libre accès.
+- jo: Copie officielle DGBF (dgbf.ci) — hors JO
+  texte_cite: 'Annexe fiscale 2012 (ordonnance n° 2011-480), art. 21 — exposé : droit de mutation proportionnel
+    de 10 % à l''acquisition d''un immeuble, droit de bail de 2,5 % (art. 713) ; texte : crédit-bail, droit de bail
+    1,5 %, mutation 5 % (crédit-bailleur) et 1 % (levée d''option), art. 760-3°'
+  url: https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf
+  fichiers:
+  - dispositifs/droits-enregistrement.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2011/ANNEXE-FISCALE-2012.pdf
+  statut: verifie
+  page_constatee: 75 et 77 (pages imprimées 42 et 43)
+  verifie_le: '2026-12-03'
+  note: 'Corps de l''annexe sans couche texte exploitable : OCR (ocr/cote_ivoire-2011-01.txt), taux vérifiés visuellement
+    sur l''image des p. 75 et 77 (150 dpi). La note de présentation (p. 11, couche texte) dit la même chose.'
+- jo: Copie officielle DGBF (dgbf.ci) — hors JO
+  texte_cite: 'Annexe fiscale 2012 — note de présentation « Réduction du taux de l''impôt foncier » (11 % → 8 %
+    ; 4 % → 2 % ; 15 % → 12 %) ; art. 17 adopté : réduction de 25 % pour paiement avant le 31 décembre (personnes
+    physiques), annulation de 25 % des arriérés, paiement par douzième (art. 179 CGI)'
+  url: https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf
+  fichiers:
+  - dispositifs/taxe-fonciere.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2011/ANNEXE-FISCALE-2012.pdf
+  statut: verifie
+  page_constatee: 14-15 (note) ; 66-67 (art. 17, pages imprimées 34-35)
+  verifie_le: '2026-12-03'
+  note: 'Note : couche texte. Art. 17 : OCR, vérifié visuellement (p. 66-67). La baisse de taux proposée par la
+    note n''apparaît pas dans le texte adopté.'
+- jo: Copie officielle DGBF (dgbf.ci) — hors JO
+  texte_cite: 'Annexe fiscale pour 2017 (loi n° 2016-1116), art. 3 — barème des droits de mutation par décès (art.
+    735 : 1 / 2,5 / 4 / 5 % en ligne directe ; 6 / 8,5 % frères et sœurs ; 10 % ; 12 %), abattement 20 000 000 →
+    100 000 000 F (150 000 000 F enfant handicapé), taux antérieurs pouvant atteindre 45 %'
+  url: https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
+  fichiers:
+  - dispositifs/droits-enregistrement.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2016/4-ANNEXE-FISCALE-2017.pdf
+  statut: verifie
+  page_constatee: 26-29 (pages imprimées 5-8)
+  verifie_le: '2026-12-03'
+  note: 'Polices non décodables ; OCR. ERREURS D''OCR rattrapées par vérification visuelle (150 dpi) : l''OCR lit
+    « 12 », « 47 », « 57 », « 107% » là où l''image porte 1 %, 4 %, 5 %, 10 %.'
+- jo: Copie officielle DGBF (dgbf.ci) — hors JO
+  texte_cite: 'Annexe fiscale pour 2017, art. 6 — exposé : l''annexe fiscale 2016 (loi n° 2015-840, art. 12) a soumis
+    les cessions de droits sociaux à un droit de 1 % au lieu du droit fixe ; exonérations (BRVM, cessions d''étrangers
+    à des Ivoiriens)'
+  url: https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
+  fichiers:
+  - dispositifs/droits-enregistrement.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2016/4-ANNEXE-FISCALE-2017.pdf
+  statut: verifie
+  page_constatee: 34-37 (pages imprimées 13-16)
+  verifie_le: '2026-12-03'
+  note: OCR ; p. 34 vérifiée visuellement (taux de 1 %).
+- jo: Copie officielle Trésor (tresor.gouv.ci) — hors JO
+  texte_cite: Annexe fiscale 2019 (loi n° 2018-984), art. 4 — « Le taux du droit d'enregistrement applicable aux
+    cessions d'immeubles a été successivement réduit de 10 % à 7 %, puis à 6 % et enfin à 4 % » ; échanges d'immeubles
+    6 % → 3 % et 5 % → 2 % (art. 720)
+  url: https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
+  fichiers:
+  - dispositifs/droits-enregistrement.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2018/Annexe_fiscale_2019-1.pdf
+  statut: verifie
+  page_constatee: 30 (page imprimée 6)
+  verifie_le: '2026-12-03'
+  note: Couche texte native.
+- jo: Copie officielle gouv.ci — hors JO
+  texte_cite: Communiqué du Conseil des ministres du 22 avril 2015 — projet de loi de ratification de l'ordonnance
+    n° 2015-206 du 24 mars 2015 modifiant l'article 760 du CGI, tel que modifié par l'ordonnance n° 2014-163 du
+    2 avril 2014 portant réduction du droit de mutation en matière immobilière
+  url: https://www.gouv.ci/uploads/publications/1429777206CCM_220415_Vf.pdf
+  fichiers:
+  - dispositifs/droits-enregistrement.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2015/1429777206CCM_220415_Vf.pdf
+  statut: verifie
+  page_constatee: '3'
+  verifie_le: '2026-12-03'
+  note: Couche texte native. Le communiqué ne donne pas le taux.
+- jo: Copie officielle DGI (dgi.gouv.ci) — hors JO
+  texte_cite: DGI, Barème de coûts en matière d'enregistrement — vente d'immeubles 4 % (3 % si vendeur non soumis
+    aux BIC), baux 2,5 % / 10 %, fonds de commerce 10 %, meubles 18 000 F, partage 1 %, sociétés 0,3 % (10 millions
+    à 5 milliards) / 0,1 %, droits sociaux 1 %
+  url: https://www.dgi.gouv.ci/assets/documents/muation%20immobiliere/Bareme_couts_matiere_enregistrement_actes.pdf
+  fichiers:
+  - dispositifs/droits-enregistrement.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2020/Bareme_couts_matiere_enregistrement_actes.pdf
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-03'
+  note: Couche texte native (Word, 15-05-2020).
+- jo: Copie officielle DGI (dgi.gouv.ci) — hors JO
+  texte_cite: 'DGI, Doctrine fiscale 2022 — GIE : actes de constitution au tarif dégressif de l''art. 754 (0,3 %
+    de 10 millions à 5 milliards, 0,1 % au-delà), apports d''immeubles 4 % (art. 760), de meubles 18 000 F (art.
+    765)'
+  url: https://dgi.gouv.ci/assets/documents/pdf/DOCTRINE_FISCALE_2022.pdf
+  fichiers:
+  - dispositifs/droits-enregistrement.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2022/DOCTRINE_FISCALE_2022.pdf
+  statut: verifie
+  page_constatee: '349'
+  verifie_le: '2026-12-03'
+  note: Couche texte native.
+- jo: Copie officielle DGBF (dgbf.ci) — hors JO
+  texte_cite: 'Annexe fiscale 2024 (loi n° 2023-1000), art. 2 — droit fixe 18 000 → 25 000 F ; droit de 4 % sur
+    les cessions de terrains hors notaire (art. 760) ; note de présentation : taxe de publicité foncière 1,2 % →
+    0,6 % pour la radiation d''hypothèque (art. 12)'
+  url: https://www.dgbf.ci/wp-content/uploads/2024/03/ANNEXE-1-ANNEXE-FISCALE.pdf
+  fichiers:
+  - dispositifs/droits-enregistrement.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2023/ANNEXE-1-ANNEXE-FISCALE.pdf
+  statut: verifie
+  page_constatee: 25-27 (art. 2) ; 10 (note)
+  verifie_le: '2026-12-03'
+  note: Couche texte native.
+- jo: Copie officielle DGBF (dgbf.ci) — hors JO
+  texte_cite: 'Annexe fiscale 2024, art. 7 — fiscalité immobilière : valeur marchande (Commission de fixation des
+    valeurs marchandes, art. 161 bis) comme base minimale de l''impôt sur le patrimoine foncier ; valeurs locatives
+    de référence pour l''impôt sur le revenu foncier'
+  url: https://www.dgbf.ci/wp-content/uploads/2024/03/ANNEXE-1-ANNEXE-FISCALE.pdf
+  fichiers:
+  - dispositifs/taxe-fonciere.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2023/ANNEXE-1-ANNEXE-FISCALE.pdf
+  statut: verifie
+  page_constatee: 34-37 (pages imprimées 12-15)
+  verifie_le: '2026-12-03'
+  note: Couche texte native.
+- jo: Copie officielle DGBF (dgbf.ci) — hors JO
+  texte_cite: Annexe fiscale 2025 (loi n° 2024-1109), article « aménagement des dispositions du CGI en matière d'impôt
+    foncier » (numéroté 29 dans le PDF) — suspension en 2024 de la réforme de 2024 ; non bâti 1,5 % → 1 % ; bâti
+    non productif 0,5 % de la valeur marchande ; plancher = impôt de l'année précédente ; exonération de deux ans
+    des terrains nus acquis à partir de 2025 ; art. 158 réécrit (9 %)
+  url: https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
+  fichiers:
+  - dispositifs/taxe-fonciere.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2024/Annexe1-Annexe-Fiscale.pdf
+  statut: verifie
+  page_constatee: 118-123 (pages imprimées 74-79) ; répartition du produit p. 113
+  verifie_le: '2026-12-03'
+  note: 'Couche texte native. Le CGI et l''annexe 2026 citent cet article comme l''« article 28 » de l''annexe 2025
+    : écart de numérotation avec le PDF de la DGBF.'
+- jo: Copie officielle DGBF (dgbf.ci) — hors JO
+  texte_cite: Annexe fiscale 2026 (loi n° 2025-987), art. 34 — 11 % (entreprises) / 9 % de la valeur locative ;
+    13 % pour les immeubles bâtis des entreprises sur base de valeur marchande ; non bâti 1 % plafonné (+10 % à
+    +25 % de l'impôt 2024) ; Port de San Pedro 0,75 → 0,40 % ; emphytéote 0,2 % ; TVHA 0,2 % de la valeur marchande
+    ; art. 18 (rétablissement du 11 %) ; art. 16 (TVHA des possesseurs)
+  url: https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-1-Annexe-Fiscale-2026.pdf
+  fichiers:
+  - dispositifs/taxe-fonciere.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2025/Annexe-1-Annexe-Fiscale-2026.pdf
+  statut: verifie
+  page_constatee: 13-14 (note) ; 75 (art. 16) ; 78-79 (art. 18) ; 119-123 (art. 34)
+  verifie_le: '2026-12-03'
+  note: Couche texte native.
+- jo: Copie officielle budget.gouv.ci — hors JO
+  texte_cite: Annexe fiscale 2020 (loi n° 2019-1080), art. 8 — immeubles des personnes morales et entreprises imposés
+    à 15 % ; SCI de copropriété alignées sur les personnes physiques (art. 156, 158) ; taxe sur les excédents de
+    cautions 20 → 300 %
+  url: https://budget.gouv.ci/doc/loi/ANNEXE%20FISCALE%202020.pdf
+  fichiers:
+  - dispositifs/taxe-fonciere.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2019/ANNEXE%20FISCALE%202020.pdf
+  statut: verifie
+  page_constatee: 36-37 (pages imprimées 16-17)
+  verifie_le: '2026-12-03'
+  note: Couche texte native.
+- jo: Copie officielle budget.gouv.ci — hors JO
+  texte_cite: Annexe fiscale 2022 (loi n° 2021-899), art. 16 — constructions inachevées des entreprises 15 % → 10
+    % ; Commission de fixation des valeurs marchandes des terrains urbains (art. 161 bis) ; art. 165-2° (le nouvel
+    acquéreur ne bénéficie plus de l'exonération)
+  url: https://budget.gouv.ci/doc/loi/An2022.pdf
+  fichiers:
+  - dispositifs/taxe-fonciere.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2021/An2022.pdf
+  statut: verifie
+  page_constatee: 51-53 (pages imprimées 32-34)
+  verifie_le: '2026-12-03'
+  note: Couche texte native.
+- jo: Copie officielle DGI (dgi.gouv.ci) — hors JO
+  texte_cite: 'DGI, Le système fiscal ivoirien (2024) — impôts fonciers : IRF 3 % / 4 % ; IPF bâti 9 % / 11 %, 3
+    % (4 %), 15 %, 10 % (inachevées) ; non bâti 1,5 % de la valeur vénale, 0,75 % San Pedro, tarifs agricoles 7
+    500 / 5 000 / 2 500 F/ha ; TVHA 2 % ; droits d''enregistrement : vente d''immeubles 4 %, baux 2,5 % / 10 %,
+    échanges « 4 % / 10 % » (périmé), successions 1 à 12 %'
+  url: https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
+  fichiers:
+  - dispositifs/taxe-fonciere.yml
+  - dispositifs/droits-enregistrement.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2024/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
+  statut: verifie
+  page_constatee: 36-43 (foncier) ; 55-62 (enregistrement)
+  verifie_le: '2026-12-03'
+  note: Couche texte native. Les taux d'échange (p. 60) contredisent l'annexe fiscale 2019 et le CGI (3 % / 2 %).
+- jo: Copie officielle DGI (dgi.gouv.ci) — hors JO
+  texte_cite: DGI, Impôts et taxes en Côte d'Ivoire, édition 2025 — impôts fonciers (IRF 3 % / 4 % ; IPF 9 % / 11
+    %, 0,5 % de la valeur marchande ; non bâti 1 %, 0,75 % San Pedro ; TVHA 2 %) ; droits d'enregistrement (sociétés
+    0,3 % de 0 à 5 milliards, 0,1 % ; meubles 25 000 F ; fonds de commerce 10 % ; immeubles 4 %, 1,5 %, 2 %, 1 %,
+    plus-value 15 % ; échanges 3 % / 2 % ; baux 2,5 %, 1,5 %, 10 % ; successions 1 à 12 % ; partage 1 %)
+  url: https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
+  fichiers:
+  - dispositifs/taxe-fonciere.yml
+  - dispositifs/droits-enregistrement.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2025/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
+  statut: verifie
+  page_constatee: 23-29 (foncier) ; 66, 70-78 (enregistrement)
+  verifie_le: '2026-12-03'
+  note: 'Couche texte native (Word, 04-06-2025). Le sommaire (p. 4) annonce le Titre III en p. 73 alors qu''il commence
+    vers la p. 61 (chapitre premier p. 62) : pages citées = pages du PDF.'
+
+# Sources consultées en HTML, sans PDF dans le corpus (citées par URL dans les dispositifs) :
+# - Code général des impôts, version HTML DGI 2026 (dgi.cgici.com/V2026/page-40, 41, 42, 43, 177.html),
+#   art. 156, 157, 158, 164, 165, 166, 713, 715, 720, 721, 735, 737, 754, 760, 762, 764 bis, 765,
+#   avec leurs notes d'historique (textes modificatifs) — consulté le 2026-12-03 ;
+# - ordonnances n° 2013-280 (24-4-2013), 2014-163 (2-4-2014), 2015-206 (24-3-2015) sur l'art. 760 :
+#   texte non publié par un site national ; seule une transcription de l'ordonnance 2014-163
+#   (« remplacer le taux de 7 % par 6 % ») par l'étude notariale Angoua (etudeangoua.com) ;
+# - décret n° 2017-486 du 26 juillet 2017 (allocations familiales) : référence NATLEX, texte non retrouvé ;
+# - allocation familiale de 1 500 F avant 2015 : propos du DG de la CNPS rapportés par abidjan.net (presse).

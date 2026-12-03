@@ -1,0 +1,178 @@
+# Dispositif « droits d'enregistrement » de la Côte d'Ivoire — étapes datées et textes.
+# Validé par socle.dispositif. Dates = périodes d'application. statut : verifie | annonce | a_reconstituer.
+# Dépouillement du 2026-12-03 sur le corpus de textes gratuits (sources/textes-officiels.yml ;
+# preuves dans sources/citations-jo.yml ; méthode : docs/notes/depouillement-pf-enregistrement-foncier.md).
+# Pages = pages du PDF publié par l'institution émettrice. Chiffres lus par OCR vérifiés sur l'image.
+# Le CGI n'est gratuit qu'en HTML (dgi.cgici.com, version 2026) : cité par URL et article, avec ses
+# notes d'historique (textes modificatifs), sans PDF dans le corpus.
+# Périmètre : mutations immobilières à titre onéreux (art. 760 CGI), baux (art. 713, 715), fonds de
+# commerce (art. 721), échanges (art. 720), actes de sociétés (art. 754, 764 bis), successions (art. 735).
+
+id: droits-enregistrement
+titre: Droits d'enregistrement (mutations immobilières, baux, actes de sociétés, successions)
+etapes:
+  - periode: avant 2012
+    nature: >
+      Droits codifiés au Code général des impôts, Livre des droits d'enregistrement. Vente
+      d'immeubles : droit de mutation proportionnel de 10 % ; baux à durée limitée : 2,5 % (art. 713) ;
+      baux à vie ou à durée illimitée : 10 % (art. 715, loi n° 91-270 du 29 avril 1991) ; cession de
+      fonds de commerce : 10 % (art. 721, même loi) ; échanges d'immeubles : 6 % sans retour, 5 % sur
+      la moindre portion en cas de retour (art. 720) ; formation de sociétés : tarif dégressif
+      (art. 754) ; succession (jusqu'en 2016) : barème progressif dont le taux pouvait atteindre 45 %,
+      abattement de 20 000 000 F. Le taux de 10 % sur les immeubles et celui de 2,5 % sur les baux sont attestés par
+      l'annexe fiscale 2012 ; les taux d'échange antérieurs et le plafond de 45 % par les annexes 2019
+      et 2017. Les barèmes détaillés antérieurs (successions, sociétés) et les dates d'effet sont à
+      reconstituer (annexes fiscales antérieures à 2012 non publiées en libre accès).
+    statut: verifie
+    textes:
+      - titre: Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 (budget 2012), art. 21 — exposé des motifs (mutation 10 %, bail 2,5 %)
+        article: p. 75 du PDF (page imprimée 42)
+        url: https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf
+      - titre: Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art. 4 — exposé des motifs (échanges 6 % et 5 %)
+        article: p. 30 du PDF (page imprimée 6)
+        url: https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
+      - titre: Annexe fiscale pour 2017, art. 3 — exposé des motifs (taux de succession pouvant atteindre 45 %, abattement de 20 000 000 F)
+        article: p. 26 du PDF (page imprimée 5)
+        url: https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
+      - titre: Code général des impôts (version HTML DGI 2026), art. 713, 715, 721 et notes d'historique
+        url: https://dgi.cgici.com/V2026/page-177.html
+
+  - periode: 2012 (crédit-bail immobilier)
+    nature: >
+      Crédit-bail immobilier : droit de bail réduit de 2,5 % à 1,5 % pour le preneur pendant
+      l'exécution du contrat (art. 713) ; droit de mutation réduit de 10 % à 5 % pour le crédit-bailleur
+      lors de l'acquisition, et à 1 % pour l'acquisition par le preneur à la levée de l'option
+      (art. 760-3°). Le droit de vente de droit commun reste à 10 %.
+    date_effet: "2012-01-01"
+    statut: verifie
+    textes:
+      - titre: Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 (budget 2012), art. 21 — texte
+        article: p. 77 du PDF (page imprimée 43)
+        url: https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf
+
+  - periode: 2013-2015 (baisse du droit de mutation immobilière)
+    nature: >
+      Le droit d'enregistrement sur les cessions d'immeubles (art. 760-1° du CGI) est réduit
+      successivement de 10 % à 7 %, puis à 6 % et enfin à 4 % (exposé des motifs de l'annexe fiscale
+      2019). Textes : ordonnance n° 2013-280 du 24 avril 2013 (10 → 7 %, objectif « Doing Business »
+      annoncé au Conseil des ministres du 24 avril 2013), ordonnance n° 2014-163 du 2 avril 2014
+      (7 → 6 %) et ordonnance n° 2015-206 du 24 mars 2015 (→ 4 %). Le texte des ordonnances n'est pas
+      publié par un site national : la répartition des taux entre les trois ordonnances provient de la
+      transcription de l'ordonnance 2014-163 par une étude notariale (« remplacer le taux de 7 % par
+      6 % ») et de l'ordre chronologique ; les dates d'effet exactes sont à vérifier au JO. Le
+      crédit-bailleur bénéficie d'un droit réduit de moitié (2 % une fois le droit commun à 4 %).
+    date_effet: "2013-04-24"
+    rupture: true
+    statut: annonce
+    textes:
+      - titre: Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art. 4 — exposé des motifs (« successivement réduit de 10 % à 7 %, puis à 6 % et enfin à 4 % »)
+        article: p. 30 du PDF (page imprimée 6)
+        url: https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
+      - titre: Communiqué du Conseil des ministres du 22 avril 2015 (ratification de l'ordonnance n° 2015-206 du 24 mars 2015 modifiant l'article 760 du CGI, tel que modifié par l'ordonnance n° 2014-163)
+        article: p. 3 du PDF
+        url: https://www.gouv.ci/uploads/publications/1429777206CCM_220415_Vf.pdf
+      - titre: Code général des impôts (version HTML DGI 2026), art. 760 et note d'historique (ord. n° 2013-280, n° 2014-163, n° 2015-206 ; crédit-bail réduit de moitié, ord. n° 2015-771)
+        url: https://dgi.cgici.com/V2026/page-177.html
+      - titre: Ordonnance n° 2014-163 du 2 avril 2014 (transcription par l'étude notariale Angoua, source non officielle)
+        url: https://etudeangoua.com/2015/09/05/reduction-du-droit-de-mutation-en-matiere-immobiliere/
+
+  - periode: 2016 (cessions de droits sociaux)
+    nature: >
+      Les cessions de droits sociaux sont soumises à un droit proportionnel de 1 % (art. 764 bis du
+      CGI) au lieu du droit fixe antérieur (annexe fiscale 2016, art. 12) ; à partir de 2017 le droit
+      est à la charge du cédant et prélevé par la SGI ou le notaire, et les cessions de titres cotés à
+      la BRVM ainsi que certaines cessions d'étrangers à des Ivoiriens sont exonérées (annexe fiscale
+      2017, art. 6).
+    date_effet: "2016-01-01"
+    statut: verifie
+    textes:
+      - titre: Annexe fiscale pour 2017, art. 6 — exposé des motifs citant l'annexe fiscale à la loi n° 2015-840 du 28 décembre 2015 (budget 2016), art. 12
+        article: p. 34 du PDF (page imprimée 13)
+        url: https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
+      - titre: Code général des impôts (version HTML DGI 2026), art. 764 bis
+        url: https://dgi.cgici.com/V2026/page-177.html
+
+  - periode: successions et donations à partir de 2017
+    nature: >
+      Nouveau barème des droits de mutation par décès (art. 735), par part nette de chaque ayant
+      droit. Ligne directe et entre époux : 1 % jusqu'à 2 500 000 F, 2,5 % de 2 500 000 à 10 000 000,
+      4 % de 10 000 000 à 50 000 000, 5 % au-delà. Frères et sœurs : 6 % jusqu'à 10 000 000, 8,5 %
+      au-delà ; parents jusqu'au 4e degré : 10 % ; au-delà du 4e degré et non-parents : 12 %.
+      Abattement porté de 20 000 000 à 100 000 000 F par part d'enfant, d'ascendant, de conjoint
+      survivant et de frère ou sœur (150 000 000 F pour un enfant gravement handicapé), abattement de
+      50 % sur la résidence principale habitée par le conjoint survivant (art. 737).
+    date_effet: "2017-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 (budget 2017), art. 3
+        article: p. 26-27 (exposé des motifs) et p. 28-29 (texte) du PDF ; pages imprimées 5-8
+        url: https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
+      - titre: Code général des impôts (version HTML DGI 2026), art. 735 et 737
+        url: https://dgi.cgici.com/V2026/page-177.html
+
+  - periode: échanges d'immeubles à partir de 2019
+    nature: >
+      Pour aligner les échanges sur les ventes (4 %), le droit d'échange d'immeubles passe de 6 % à 3 %
+      sans retour et de 5 % à 2 % sur la moindre portion en cas de retour (art. 720 ; le retour est
+      taxé comme une vente). NB : la présentation DGI « Le système fiscal ivoirien » (2024, p. 60)
+      indique encore 4 % et 10 % ; la loi et le CGI 2026 font foi.
+    date_effet: "2019-01-01"
+    statut: verifie
+    textes:
+      - titre: Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art. 4
+        article: p. 30 du PDF (page imprimée 6)
+        url: https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
+      - titre: Code général des impôts (version HTML DGI 2026), art. 720
+        url: https://dgi.cgici.com/V2026/page-177.html
+
+  - periode: barème constaté 2020-2023
+    nature: >
+      Barème DGI : vente d'immeubles 4 % (et 3 % lorsque le vendeur n'est pas soumis aux BIC, mention
+      du barème non retrouvée dans le CGI) ; bail d'immeuble à durée limitée 2,5 %, à durée illimitée
+      ou à vie 10 % ; vente de fonds de commerce 10 % ; location de fonds 2,5 % ; vente et bail de
+      meubles : droit fixe de 18 000 F ; partage 1 % ; constitution, augmentation de capital et
+      prorogation de société 0,3 % (capital de 10 millions à 5 milliards) et 0,1 % au-delà ; cession de
+      droits sociaux 1 % ; successions et donations : barème progressif de l'art. 735. La DGI place
+      le seuil du 0,3 % à 10 millions (barème 2020, doctrine 2022) alors que le CGI 2026 et le dépliant
+      DGI 2025 écrivent « de zéro à cinq milliards » (art. 754, modifié par l'annexe fiscale 2013,
+      art. 14) : divergence non résolue (le régime des capitaux de moins de 10 millions est à vérifier).
+    statut: verifie
+    textes:
+      - titre: DGI, Barème de coûts en matière d'enregistrement (actes ou opérations)
+        article: p. 1 du PDF
+        url: https://www.dgi.gouv.ci/assets/documents/muation%20immobiliere/Bareme_couts_matiere_enregistrement_actes.pdf
+      - titre: "DGI, Doctrine fiscale 2022 — régime fiscal du groupement d'intérêt économique (art. 754 : 0,3 % / 0,1 % ; apports immobiliers 4 %, art. 760 ; meubles 18 000 F, art. 765)"
+        article: p. 349 du PDF
+        url: https://dgi.gouv.ci/assets/documents/pdf/DOCTRINE_FISCALE_2022.pdf
+      - titre: Code général des impôts (version HTML DGI 2026), art. 754
+        url: https://dgi.cgici.com/V2026/page-177.html
+
+  - periode: à partir de 2024
+    nature: >
+      Le droit fixe de 18 000 F (ventes de meubles, actes innomés, minimum de perception, etc.) est
+      porté à 25 000 F ; les cessions de terrains conclues hors notaire sont expressément soumises au
+      droit de 4 % à la charge de l'acquéreur, l'enregistrement préalable conditionnant l'arrêté de
+      concession définitive et l'inscription au Livre foncier ; la taxe de publicité foncière sur la
+      radiation d'hypothèque passe de 1,2 % à 0,6 %. État 2025 (dépliant DGI) : vente d'immeubles
+      4 %, immeubles situés à l'étranger 1,5 %, acquisitions des associations caritatives et du
+      crédit-bailleur 2 %, levée d'option de crédit-bail 1 % ; baux à durée limitée 2,5 % (1,5 % pour
+      le crédit-bail), baux à vie ou illimités 10 %, baux de meubles 25 000 F ; fonds de commerce
+      10 % ; échanges 3 % / 2 % ; partage 1 % ; formation de sociétés 0,3 % jusqu'à 5 milliards, 0,1 %
+      au-delà ; successions 1 % à 12 %. Prélèvement sur plus-value immobilière des particuliers
+      (art. 762) : 15 % selon le dépliant 2025, 17 % d'une plus-value forfaitaire de 20 % du prix selon
+      le CGI 2026 (annexe fiscale 2025, art. 37) — à reconcilier.
+    date_effet: "2024-01-01"
+    statut: verifie
+    textes:
+      - titre: Annexe fiscale à la loi de finances n° 2023-1000 du 18 décembre 2023 (budget 2024), art. 2 (droit fixe 25 000 F ; cessions de terrains hors notaire, art. 760)
+        article: p. 25-27 du PDF (pages imprimées 3-5)
+        url: https://www.dgbf.ci/wp-content/uploads/2024/03/ANNEXE-1-ANNEXE-FISCALE.pdf
+      - titre: Annexe fiscale pour 2024, note de présentation (taxe de publicité foncière 1,2 % → 0,6 %, art. 12)
+        article: p. 10 du PDF (page imprimée 66)
+        url: https://www.dgbf.ci/wp-content/uploads/2024/03/ANNEXE-1-ANNEXE-FISCALE.pdf
+      - titre: DGI, Impôts et taxes en Côte d'Ivoire, édition 2025 (Titre III, droits d'enregistrement)
+        article: p. 66 (actes des notaires, sociétés) et p. 70-78 (mutations, baux, successions, partage) du PDF
+        url: https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
+      - titre: Code général des impôts (version HTML DGI 2026), art. 760, 762, 765
+        url: https://dgi.cgici.com/V2026/page-177.html

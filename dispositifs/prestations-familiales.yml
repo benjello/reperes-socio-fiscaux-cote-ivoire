@@ -1,0 +1,115 @@
+# Dispositif « prestations familiales » de la CNPS (Côte d'Ivoire) — étapes datées et textes.
+# Validé par socle.dispositif. Dates = périodes d'application. statut : verifie | annonce | a_reconstituer.
+# Dépouillement du 2026-12-03 sur le corpus de textes gratuits (sources/textes-officiels.yml ;
+# preuves dans sources/citations-jo.yml ; méthode : docs/notes/depouillement-pf-enregistrement-foncier.md).
+# Pages = pages du PDF publié par l'institution émettrice. Chiffres lus par OCR vérifiés sur l'image.
+# Champ : salariés du secteur privé et assimilés affiliés à la CNPS (les agents de l'État relèvent d'un
+# régime d'allocations payées par le budget, exclu par l'art. 40 de la loi n° 99-477).
+# Financement (5 % + 0,75 % assurance maternité, à la charge de l'employeur) : voir cotisations-sociales.yml.
+
+id: prestations-familiales
+titre: Prestations familiales de la CNPS (allocations prénatales, de maternité, au foyer du travailleur, allocations familiales, indemnités journalières de maternité)
+etapes:
+  - periode: 1955-1999
+    nature: >
+      L'arrêté n° 8868 du 13 novembre 1955 institue la branche des prestations familiales au profit
+      des travailleurs salariés, gérée par la Caisse de compensation des prestations familiales de
+      Côte d'Ivoire (créée le 13 décembre 1955) ; la loi n° 64-190 du 1er août 1964 ajoute aux
+      indemnités journalières de la femme salariée en couches des frais d'accouchement, médicaux et
+      pharmaceutiques ; la loi n° 68-595 du 20 décembre 1968 (Code de prévoyance sociale) fait de la
+      caisse la CNPS. Historique rapporté par la CNPS (Guide de l'assuré social, p. 6). Montants de
+      l'époque à reconstituer : selon le directeur général de la CNPS (propos rapportés par la presse,
+      non vérifiés sur un texte), l'allocation familiale est restée à 1 500 FCFA par enfant et par mois
+      « pendant une trentaine d'années » avant 2015. Textes et décrets de taux au Journal officiel
+      (abonnés).
+    statut: a_reconstituer
+    textes:
+      - titre: CNPS, Guide de l'assuré social (présentation historique de la CNPS)
+        article: p. 6 du PDF
+        url: https://www.cnps.ci/wp-content/uploads/2021/04/GUIDE-ASSURE-SOCIAL.pdf
+      - titre: Arrêté n° 8868 du 13 novembre 1955 ; loi n° 64-190 du 1er août 1964 ; loi n° 68-595 du 20 décembre 1968 portant Code de prévoyance sociale (textes non disponibles en libre accès)
+
+  - periode: 1999-2014
+    nature: >
+      La loi n° 99-477 du 2 août 1999 refond le Code de prévoyance sociale. Titre consacré aux
+      prestations familiales (art. 38 à 62) : branche ouverte aux salariés ayant des enfants à charge
+      résidant en Côte d'Ivoire, après au moins trois mois consécutifs d'activité (art. 38). Elle
+      comprend l'allocation au foyer du travailleur (naissance de chacun des trois premiers enfants du
+      premier mariage, art. 43), les allocations prénatales (dues pour les neuf mois précédant la
+      naissance si la grossesse est déclarée dans les trois premiers mois, art. 44) et de maternité
+      (payées en trois fractions : la moitié à la naissance, un quart à six mois, un quart à douze
+      mois ; chaque naissance d'une naissance multiple compte comme une maternité distincte, art. 47),
+      les allocations familiales (par enfant à charge âgé de plus d'un an et de moins de quatorze ans,
+      limite portée à dix-huit ans en apprentissage et à vingt et un ans en cas d'études, d'infirmité
+      ou de maladie, art. 49) et une indemnité journalière égale au salaire pour la femme salariée en
+      congé de maternité (art. 53). Le taux des prestations est fixé par décret en fonction du SMIG
+      (art. 50). Les montants en vigueur pendant la période (allocation familiale de 1 500 FCFA selon
+      la CNPS) relèvent de décrets non disponibles en libre accès.
+    date_effet: "1999-08-02"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Loi n° 99-477 du 2 août 1999 portant modification du Code de prévoyance sociale (JORCI du 2 septembre 1999)
+        article: art. 38 à 43 (p. 5 du PDF, JO p. 709) ; art. 44 à 55 (p. 6, JO p. 710) ; art. 60 à 62 (p. 7, JO p. 711)
+        url: https://www.cnps.ci/wp-content/uploads/2020/08/Loi-n%C2%B0-99-477-du-02-ao%C3%BBt-1999-portant-modification-du-Code-de-Pr%C3%A9voyance-Sociale-Amendment-to-the-Social-Security-Code.pdf
+
+  - periode: allocations familiales à partir du 1er janvier 2015
+    nature: >
+      Revalorisation de l'allocation familiale à 2 500 FCFA par enfant et par mois, pour compter du
+      1er janvier 2015 (décision du conseil d'administration de la CNPS entérinée a posteriori par
+      un décret adopté en Conseil des ministres le 26 juillet 2017).
+    date_effet: "2015-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Communiqué du Conseil des ministres du 26 juillet 2017 (décret portant revalorisation du montant des allocations familiales versées par la CNPS)
+        article: p. 2-3 du PDF
+        url: https://www.gouv.ci/uploads/publications/1501147088CCM%20du%2026%2007%2017-V4%20DEF%20(1).pdf
+      - titre: Décret n° 2017-486 du 26 juillet 2017 portant revalorisation du montant des allocations familiales versées par la CNPS (numéro relevé sur NATLEX, texte non retrouvé en libre accès)
+
+  - periode: allocations familiales à partir du 1er juillet 2016
+    nature: >
+      L'allocation familiale passe à 5 000 FCFA par enfant et par mois, pour compter du 1er juillet
+      2016, payable par trimestre à terme échu, à la mère ou au tuteur légal. Montant inchangé dans
+      les fiches CNPS de 2018, 2021, 2022 et 2024.
+    date_effet: "2016-07-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Communiqué du Conseil des ministres du 26 juillet 2017 (décret de revalorisation)
+        article: p. 3 du PDF
+        url: https://www.gouv.ci/uploads/publications/1501147088CCM%20du%2026%2007%2017-V4%20DEF%20(1).pdf
+      - titre: CNPS, Bulletin d'informations statistiques sur les prestations familiales, juin 2022 (« revalorisation de 2016 … de 2.500 FCFA à 5.000 FCFA »)
+        article: p. 1 du PDF
+        url: https://www.cnps.ci/wp-content/uploads/2023/04/BULLETIN-DINFORMATIONS-STATISTIQUES-SUR-LES-PRESTATIONS-FAMILIALES-JUIN-2022.pdf
+      - titre: CNPS, fiche « Allocations familiales »
+        article: p. 1 du PDF
+        url: https://www.cnps.ci/wp-content/uploads/2022/11/ALLOCATIONS-FAMILIALES-V2.pdf
+
+  - periode: barème constaté 2018-2024 (date d'effet des montants autres que l'allocation familiale inconnue)
+    nature: >
+      Conditions générales : au moins trois mois de travail consécutifs chez un ou plusieurs
+      employeurs affiliés, être légalement marié (la femme salariée célibataire doit détenir une
+      ordonnance de puissance paternelle). Allocations prénatales : 3 000 F après le premier examen,
+      6 000 F après le deuxième, 4 500 F après le troisième (visites à 3, 6 et 7 mois et demi), soit
+      13 500 F par grossesse. Allocation de maternité : 18 000 F par enfant né viable, en trois
+      fractions de 9 000 F à la naissance, 4 500 F à six mois et 4 500 F à douze mois. Allocation au
+      foyer du travailleur : 18 000 F par enfant, en une fois, pour chacun des trois premiers enfants.
+      Allocations familiales : 5 000 F par enfant et par mois, de 1 à 14 ans (18 ans en apprentissage,
+      21 ans en cas d'études ou d'infirmité). Assurance maternité : indemnités journalières égales au
+      salaire pendant le congé de quatorze semaines (six avant, huit après l'accouchement), prolongeable
+      de trois semaines, plus remboursement des frais d'accouchement (taux journalier de la 2e
+      catégorie des hôpitaux publics + 5 000 F, + 2 000 F par enfant en cas de naissance multiple).
+      Prescription des droits : deux ans. Les textes réglementaires fixant ces montants et leur date
+      d'effet ne sont pas en libre accès : seules les publications CNPS les attestent.
+    statut: verifie
+    textes:
+      - titre: CNPS, dépliant « Prestations familiales » (édition 2018)
+        article: p. 1-2 du PDF
+        url: https://www.cnps.ci/wp-content/uploads/2020/08/Prestations-Familiales.pdf
+      - titre: CNPS, Guide de l'assuré social (prestations familiales et assurance maternité)
+        article: p. 10-14 du PDF
+        url: https://www.cnps.ci/wp-content/uploads/2021/04/GUIDE-ASSURE-SOCIAL.pdf
+      - titre: CNPS, fiche « Les allocations de maternité » (2024)
+        article: p. 1-4 du PDF
+        url: https://www.cnps.ci/wp-content/uploads/2024/07/LES-ALLOCATIONS-DE-MATERNITRE.pdf

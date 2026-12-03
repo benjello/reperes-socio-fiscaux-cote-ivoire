@@ -123,3 +123,25 @@ Reports :
   2012-03 (seule une copie ressaisie est libre), textes CGRAE d'avant 2012 (6 % / 12 %, `annonce`).
 - Non traités : CMU (CNAM), SMAG, SMIG horaire, minima catégoriels.
 - `docs/notes/corpus-textes-gratuits.md` compte encore 35 textes (40 désormais).
+
+## Dépouillement prestations familiales / enregistrement / impôt foncier (2026-12-03)
+
+Fait : `dispositifs/prestations-familiales.yml` (5 étapes), `dispositifs/droits-enregistrement.yml`
+(8), `dispositifs/taxe-fonciere.yml` (5), 24 citations (`sources/citations-jo.yml`), note
+`docs/notes/depouillement-pf-enregistrement-foncier.md` ; 7 textes ajoutés au corpus (2015-01,
+2017-03, 2018-02, 2020-05, 2022-03, 2022-04, 2024-05 ; corpus : 47 fascicules).
+
+Reports :
+- Aucune page `site/` ni golden pour ces trois dispositifs (non demandé) ; à ouvrir si besoin.
+- JO / textes non libres : décrets de montants PF avant 2015 et date d'effet des montants
+  prénatales / maternité / foyer ; décret n° 2017-486 ; ordonnances 2013-280, 2014-163, 2015-206
+  (dates exactes 10 → 7 → 6 → 4 %, aujourd'hui `annonce`) ; AF 2014 art. 9-11 (taux fonciers
+  9 % / 3 %, date d'effet 2014 tirée des notes du CGI HTML) et AF 2016 art. 12.
+- À réconcilier : seuil art. 754 (10 M selon DGI vs 0 selon CGI 2026) ; « 3 % si vendeur non BIC »
+  (barème DGI 2020) ; plus-value art. 762 (15 % vs 17 % × 20 %, relire AF 2025 art. 37) ;
+  AF 2026 13 % vs 0,5 % sur la valeur marchande ; numérotation art. 28/29 de l'AF 2025.
+- Erreur DGI à signaler dans les pages : « Système fiscal ivoirien » 2024 p. 60 (échanges 4 % / 10 %,
+  périmés depuis l'AF 2019 : 3 % / 2 %).
+- Le CGI HTML (dgi.cgici.com/V2026) n'est pas archivé dans le corpus : envisager une capture datée
+  des pages 40-43 et 177 si on veut le citer avec `verifier`.
+- `sources/textes-officiels.yml` : l'en-tête annonce toujours « 35 textes » (47 désormais).

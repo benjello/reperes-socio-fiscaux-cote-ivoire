@@ -372,3 +372,61 @@ textes:
     url_pdf: https://www.cnps.ci/wp-content/uploads/2021/04/GUIDE-ASSURE-SOCIAL.pdf
     url_page: https://www.cnps.ci/
     source: CNPS
+
+  # --- ajouts du dépouillement PF / enregistrement / foncier (2026-12-03) ; rang = fin d'année ---
+  - id: cnps-depliant-pf-2018
+    titre: CNPS — dépliant « Prestations familiales » (édition 2018 ; allocations prénatales, de maternité, au foyer, familiales — 5 000 F par enfant et par mois)
+    nature: document administratif
+    date: "2018 (édition 2018, mis en ligne en 2020)"
+    annee: 2018
+    url_pdf: https://www.cnps.ci/wp-content/uploads/2020/08/Prestations-Familiales.pdf
+    url_page: https://www.cnps.ci/salarie/
+    source: CNPS
+  - id: cnps-fiche-af-2022
+    titre: CNPS — fiche « Allocations familiales » (conditions, 5 000 F par mois et par enfant payés par trimestre)
+    nature: document administratif
+    date: "2022 (mise en ligne novembre 2022)"
+    annee: 2022
+    url_pdf: https://www.cnps.ci/wp-content/uploads/2022/11/ALLOCATIONS-FAMILIALES-V2.pdf
+    url_page: https://www.cnps.ci/salarie/
+    source: CNPS
+  - id: cnps-bulletin-pf-2022
+    titre: CNPS — Bulletin d'informations statistiques sur les prestations familiales, juin 2022, n° 01 (revalorisation 2016 de 2 500 à 5 000 FCFA)
+    nature: document administratif
+    date: "2022-06"
+    annee: 2022
+    url_pdf: https://www.cnps.ci/wp-content/uploads/2023/04/BULLETIN-DINFORMATIONS-STATISTIQUES-SUR-LES-PRESTATIONS-FAMILIALES-JUIN-2022.pdf
+    url_page: https://www.cnps.ci/
+    source: CNPS
+  - id: cnps-fiche-maternite-2024
+    titre: CNPS — fiche « Les allocations de maternité » (allocations prénatales, de maternité, au foyer du travailleur, familiales)
+    nature: document administratif
+    date: "2024 (mise en ligne juillet 2024)"
+    annee: 2024
+    url_pdf: https://www.cnps.ci/wp-content/uploads/2024/07/LES-ALLOCATIONS-DE-MATERNITRE.pdf
+    url_page: https://www.cnps.ci/salarie/
+    source: CNPS
+  - id: ccm-2017-07-26
+    titre: Communiqué du Conseil des ministres du 26 juillet 2017 (décret portant revalorisation des allocations familiales CNPS — 2 500 F au 1-1-2015, 5 000 F au 1-7-2016)
+    nature: communiqué
+    date: "2017-07-26"
+    annee: 2017
+    url_pdf: https://www.gouv.ci/uploads/publications/1501147088CCM%20du%2026%2007%2017-V4%20DEF%20(1).pdf
+    url_page: https://www.gouv.ci/
+    source: Portail officiel du Gouvernement (gouv.ci)
+  - id: ccm-2015-04-22
+    titre: Communiqué du Conseil des ministres du 22 avril 2015 (ratification de l'ordonnance n° 2015-206 du 24 mars 2015 modifiant l'article 760 du CGI — droit de mutation immobilière)
+    nature: communiqué
+    date: "2015-04-22"
+    annee: 2015
+    url_pdf: https://www.gouv.ci/uploads/publications/1429777206CCM_220415_Vf.pdf
+    url_page: https://www.gouv.ci/
+    source: Portail officiel du Gouvernement (gouv.ci)
+  - id: dgi-bareme-enregistrement-2020
+    titre: DGI — Barème de coûts en matière d'enregistrement (actes ou opérations, base d'imposition, tarifs)
+    nature: document administratif
+    date: "2020 (PDF créé le 2020-05-15)"
+    annee: 2020
+    url_pdf: https://www.dgi.gouv.ci/assets/documents/muation%20immobiliere/Bareme_couts_matiere_enregistrement_actes.pdf
+    url_page: https://www.dgi.gouv.ci/
+    source: DGI
