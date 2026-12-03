@@ -9,8 +9,7 @@ rupture dans les séries**, et deux PIB exprimés dans des bases différentes ne
 ## Le PIB nominal (base 2015)
 
 Le PIB nominal ci-dessous est celui diffusé par la base EDEN de la BCEAO [@bceaoeden], exprimé en
-**base 2015**. La série est lue dans un **instantané versionné** (le rendu ne dépend pas de la source
-vive).
+**base 2015**. La série est celle publiée à la date de consultation indiquée en source.
 
 ```{python}
 #| label: fig-pib-nominal
@@ -40,7 +39,7 @@ fr.register_provenance(
     source_ligne=("BCEAO EDEN, comptes nationaux (base 2015). Changements de base : "
                   "voir la chronologie ci-dessous."),
     unite="milliards de FCFA",
-    perimetre="PIB nominal, base 2015 (SCN 2008), série lue dans un instantané versionné.")
+    perimetre="PIB nominal, base 2015 (SCN 2008), série publiée par la BCEAO.")
 fr.figure_tabs(
     fig, df_pib, "pib-nominal", slug="pib-nominal", nominal=False,
     caption="PIB nominal de la Côte d'Ivoire (base 2015), en milliards de FCFA",
@@ -79,11 +78,10 @@ Les catégories *recette fiscale* et *cotisation* forment les
 des recettes fiscales (impôt sur les traitements et salaires, TVA, droits de douane) sont
 documentées dans ces repères — le rendement de chaque dispositif est présenté dans son chapitre.
 On présente ici deux lectures, pour les seules années où **les deux séries existent** : (i) la
-**pression fiscale stricto sensu**, recettes fiscales (`ci-recettes-fiscales`) sur **PIB nominal**
+**pression fiscale stricto sensu**, recettes fiscales sur **PIB nominal**
 ; (ii) la ligne **« Recettes totales et dons »**  sur le
 même PIB, qui inclut les dons et les recettes non fiscales et constitue donc un **majorant** de la
-pression fiscale. Les chiffres ne sont lus que dans les **instantanés versionnés** du cache (le
-rendu ne dépend pas d'une source vive), et aucun ratio n'est calculé pour une année où l'une des
+pression fiscale. Les chiffres sont ceux des séries publiées par la BCEAO à la date de consultation indiquée en source, et aucun ratio n'est calculé pour une année où l'une des
 deux séries manque.
 
 ```{python}
@@ -125,7 +123,7 @@ _Markdown(_q2.figure_tabs(
     _figf, _tablef, slug="pression-fiscale",
     caption="Pression fiscale stricto sensu (recettes fiscales en % du PIB, base PIB 2015)",
     sources_md=_srcf,
-    note_lecture=("Ratio calculé uniquement pour les années présentes dans les deux instantanés "
+    note_lecture=("Ratio calculé uniquement pour les années couvertes par les deux séries "
                   "(2018-2022). Recettes fiscales seules, hors dons et recettes non fiscales."),
 ))
 ```
@@ -173,7 +171,7 @@ Markdown(quarto.figure_tabs(
     fig, table, slug="recettes-pib",
     caption="Recettes totales et dons de l'État en % du PIB (base PIB 2015)",
     sources_md=sources,
-    note_lecture=("Ratio calculé uniquement pour les années présentes dans les deux instantanés "
+    note_lecture=("Ratio calculé uniquement pour les années couvertes par les deux séries "
                   "(PIB 2018-2022). Inclut les dons : majorant du taux de pression fiscale."),
 ))
 ```

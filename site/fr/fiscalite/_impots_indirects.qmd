@@ -113,7 +113,7 @@ dans l'agrégat **« Recettes fiscales »**.
 
 ::: {.callout-note title="Rendement à reconstituer"}
 Le TOFE détaillé de la BCEAO (base EDEN) 2018-2022 n'isole **aucune ligne TVA** : seul l'agrégat
-« Recettes fiscales » est disponible (série `ci-recettes-fiscales`, non spécifique à la TVA)
+« Recettes fiscales » est disponible (non spécifique à la TVA)
 [@bceaoeden]. Le rendement propre de la TVA reste **à reconstituer** depuis une autre source
 (annuaires DGI, lois de règlement), portée au backlog du dépôt.
 :::
@@ -193,9 +193,7 @@ Markdown(dispositif.chronologie_md(dispositif.charger(R / "droits-douane.yml")))
 
 Dans le cadre macro-économique, les droits de douane sont une **recette fiscale** rattachée à la
 ligne **« Impôts sur le commerce extérieur »** du [TOFE](#g-tofe). Le TOFE détaillé de la BCEAO
-(base EDEN) isole cette ligne sur 2018-2022 ; on en tire un **instantané versionné** du cache
-(`ci-commerce-exterieur`), mis en regard de l'agrégat **« Recettes fiscales »**
-(`ci-recettes-fiscales`). Le poids de ces recettes dans le PIB est présenté dans
+(base EDEN) isole cette ligne sur 2018-2022 ; on en reprend la série, mis en regard de l'agrégat **« Recettes fiscales »**. Le poids de ces recettes dans le PIB est présenté dans
 l'[annexe comptes nationaux](_annexe_comptes_nation.html).
 
 ```{python}
