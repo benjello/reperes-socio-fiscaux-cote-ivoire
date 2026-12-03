@@ -145,3 +145,23 @@ Reports :
 - Le CGI HTML (dgi.cgici.com/V2026) n'est pas archivé dans le corpus : envisager une capture datée
   des pages 40-43 et 177 si on veut le citer avec `verifier`.
 - `sources/textes-officiels.yml` : l'en-tête annonce toujours « 35 textes » (47 désormais).
+
+## Dépouillement retraites / droits d'accises (2026-12-03)
+
+Fait : `dispositifs/retraites.yml` (7 étapes), `dispositifs/droits-accises.yml` (21), 17 citations
+(`sources/citations-jo.yml`), note `docs/notes/depouillement-retraites-accises.md` ; 2 textes ajoutés
+au corpus (2012-06 décret 2012-652, OCR ; 2022-05 fiche CNPS vieillesse ; corpus : 49 fascicules).
+
+Reports :
+- JO / textes non libres : arrêtés de pension minimum CNPS (30 000 F : date et texte) ; ordonnance
+  2026 modifiant la loi 99-477 (réforme d'octobre 2025, aujourd'hui `annonce`) ; ordonnance 2025-407
+  (prime spéciale CGRAE) ; règles CGRAE d'avant 2012 ; ordonnance 2018-145 (accises, date d'effet) ;
+  annexes fiscales 2015, 2016, 2021 ; ordonnances TSU antérieures et 2014-50.
+- `cgrae.ci` bloqué (HTTP 503) : vérification manuelle.
+- Couche texte à encodage décalé (+29) des annexes fiscales 2017 et 2018 : la FTS n'y trouve rien ;
+  à remonter au socle (détection à l'indexation, ou OCR forcé de ces deux fichiers).
+- Divergences à suivre : base minimale tabac AF 2025 (40 000 F dans le PDF DGBF vs 20 000 F au CGI) ;
+  brochure DGI 2025 (solidarité 2 % au lieu de 6 %) ; brochure 2024 (tarifs TSU périmés).
+- Coquille de la loi 99-477 art. 150 (« minimum » pour « maximum ») à signaler dans les pages.
+- Pas de `site/` ni golden pour ces deux dispositifs (non demandé) ; `docs/notes/corpus-textes-gratuits.md`
+  et l'en-tête du manifeste ne comptent pas les 49 textes.

@@ -430,3 +430,20 @@ textes:
     url_pdf: https://www.dgi.gouv.ci/assets/documents/muation%20immobiliere/Bareme_couts_matiere_enregistrement_actes.pdf
     url_page: https://www.dgi.gouv.ci/
     source: DGI
+  # --- Ajouts du 2026-12-03 (dépouillement retraites / accises ; docs/notes/depouillement-retraites-accises.md)
+  - id: decret-2012-652
+    titre: Décret n° 2012-652 du 11 juillet 2012 portant fixation de la limite d'âge statutaire de départ à la retraite des personnels civils de l'État régis par le Statut général de la Fonction publique
+    nature: décret
+    date: "2012-07-11"
+    annee: 2012
+    url_pdf: https://web.sgg.gouv.ci/uploads/publications/1373646924Decret%20N_2012-652.pdf
+    url_page: https://web.sgg.gouv.ci/publications/sous-categorie/4
+    source: SGG
+  - id: cnps-fiche-vieillesse-2022
+    titre: CNPS — fiche « Assurance vieillesse » (conditions, mode de calcul, date de jouissance de la pension de retraite)
+    nature: document administratif
+    date: "2022 (mise en ligne novembre 2022)"
+    annee: 2022
+    url_pdf: https://www.cnps.ci/wp-content/uploads/2022/11/ASSURANCE-VIEILLESSE-V2.pdf
+    url_page: https://www.cnps.ci/salarie/
+    source: CNPS

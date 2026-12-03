@@ -638,3 +638,224 @@ citations:
 #   (« remplacer le taux de 7 % par 6 % ») par l'étude notariale Angoua (etudeangoua.com) ;
 # - décret n° 2017-486 du 26 juillet 2017 (allocations familiales) : référence NATLEX, texte non retrouvé ;
 # - allocation familiale de 1 500 F avant 2015 : propos du DG de la CNPS rapportés par abidjan.net (presse).
+
+# --- Ajouts du 2026-12-03 : retraites et droits d'accises (docs/notes/depouillement-retraites-accises.md)
+- jo: JORCI du 2 septembre 1999 (copie CNPS, cnps.ci)
+  texte_cite: Loi n° 99-477 du 2 août 1999, titre V (branche retraite), art. 149-160 — 55 ans, 15 ans, 10 meilleures
+    années, rendement 1,33 % / 1,7 %, « montant minimum … 50 % du salaire moyen d'activité », anticipation à 50 ans,
+    bonification 1/10 par enfant jusqu'à 16 ans (30 % max), pension minimum ≥ 50 % du SMIG, réversion 50 %, orphelins
+    20 %
+  url: https://www.cnps.ci/wp-content/uploads/2020/08/Loi-n%C2%B0-99-477-du-02-ao%C3%BBt-1999-portant-modification-du-Code-de-Pr%C3%A9voyance-Sociale-Amendment-to-the-Social-Security-Code.pdf
+  fichiers:
+  - dispositifs/retraites.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/1999/Loi-n%C2%B0-99-477-du-02-ao%C3%BBt-1999-portant-modification-du-Code-de-Pr%C3%A9voyance-Sociale-Amendment-to-the-Social-Security-Code.pdf
+  statut: verifie
+  page_constatee: 14 (JO p. 718, art. 149-155) ; 15 (JO p. 719, art. 155 in fine-160)
+  verifie_le: '2026-12-03'
+  note: >
+    Scan OCR. Vérifié sur l'image (150 et 300 dpi). ERREUR D'OCR rattrapée : l'OCR lit « 40 6% du salaire moyen
+    d'activité », l'image porte « 50 % ». Le texte publié dit bien « montant minimum » (l'ordonnance 2012-03 dit
+    « maximum ») : coquille probable du texte de 1999, reproduite telle quelle.
+- jo: Copie ressaisie (RMO Jobcenter) diffusée par eRegulations Côte d'Ivoire (CEPICI) — hors JO
+  texte_cite: Ordonnance n° 2012-03 du 11 janvier 2012, art. 149-163 ter, 168 bis-ter — 60 ans, 15 ans, 15 meilleures
+    années, plafond 50 %, 1,33 % / 1,7 %, anticipation 55 ans -5 %/an, bonification 10 % jusqu'à 21 ans, pension
+    minimum par arrêté, réversion dès 55 ans, allocation unique, transition +1 an par an sur 5 ans
+  url: https://cotedivoire.eregulations.org/media/ordonnance_code_prevoyance_sociale_225.pdf
+  fichiers:
+  - dispositifs/retraites.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2012/ordonnance_code_prevoyance_sociale_225.pdf
+  statut: verifie
+  page_constatee: 2-6
+  verifie_le: '2026-12-03'
+  note: Couche texte native (ressaisie). Texte officiel (JO) non libre d'accès ; contenu concordant avec le communiqué du 11-1-2012 et le guide CNPS.
+- jo: Copie officielle CNPS (cnps.ci) — hors JO
+  texte_cite: CNPS, Guide de l'assuré social — assurance vieillesse (conditions, montant, réversion) et annexe 2
+    (calendrier transitoire 56/11 ans en 2012 à 60/15 ans en 2016 ; formule PM = SMM × TR ; TR ≤ 50 %)
+  url: https://www.cnps.ci/wp-content/uploads/2021/04/GUIDE-ASSURE-SOCIAL.pdf
+  fichiers:
+  - dispositifs/retraites.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2021/GUIDE-ASSURE-SOCIAL.pdf
+  statut: verifie
+  page_constatee: 21-26 ; 40-43
+  verifie_le: '2026-12-03'
+  note: Couche texte native.
+- jo: Copie officielle CNPS (cnps.ci) — hors JO
+  texte_cite: CNPS, fiche « Assurance vieillesse » (2022) — 60 ans, 15 ans, anticipation dès 55 ans -5 %/an, 15
+    meilleures années, rendement 1,33 % ou 1,70 %
+  url: https://www.cnps.ci/wp-content/uploads/2022/11/ASSURANCE-VIEILLESSE-V2.pdf
+  fichiers:
+  - dispositifs/retraites.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2022/ASSURANCE-VIEILLESSE-V2.pdf
+  statut: verifie
+  page_constatee: 1
+  verifie_le: '2026-12-03'
+  note: Couche texte native. Ajoutée au corpus le 2026-12-03 (clé cote_ivoire-2022-05).
+- jo: Copie officielle SGG (web.sgg.gouv.ci) — hors JO
+  texte_cite: Ordonnance n° 2012-303 du 4 avril 2012 (CGRAE), art. 5-13 — limite d'âge, 15 ans sans condition
+    d'âge, annuités liquidables, émoluments de base, pourcentage par annuité, minimum ≥ % du SMIG, anticipation
+  url: https://web.sgg.gouv.ci/uploads/publications/1373647429Decret%20N_2012-303.pdf
+  fichiers:
+  - dispositifs/retraites.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2012/1373647429Decret%20N_2012-303.pdf
+  statut: verifie
+  page_constatee: 1-4 ; 43 (art. 214)
+  verifie_le: '2026-12-03'
+  note: Scan OCR ; numéros d'articles vérifiés sur l'image de la p. 3 (l'OCR les sépare du texte). Aucun chiffre dans ces articles (renvois au décret).
+- jo: Copie officielle SGG (web.sgg.gouv.ci) — hors JO
+  texte_cite: Décret n° 2012-365 du 18 avril 2012 — 15 ans (art. 2), réduction d'âge des femmes 1 an par enfant
+    (3 max, art. 3), 40 annuités et 5 dernières années (art. 4), 1,75 % (art. 5), minimum 50 % du SMIG, anticipation
+    5 ans à 5 %/an (art. 6) ; militaires art. 27-31 ; ex-agents temporaires 60 ans / 15 ans, 1,75 %, 30 annuités
+    (art. 45, 47)
+  url: https://web.sgg.gouv.ci/uploads/publications/1373647016Decret%20N_2012-365.pdf
+  fichiers:
+  - dispositifs/retraites.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2012/1373647016Decret%20N_2012-365.pdf
+  statut: verifie
+  page_constatee: 2-3 ; 7 ; 10
+  verifie_le: '2026-12-03'
+  note: >
+    Scan OCR ; chiffres vérifiés sur l'image des p. 2, 3, 7 et 10. L'OCR désaligne les numéros d'articles (colonne
+    de gauche) : sur l'image, les dispositions militaires sont aux art. 27-31 (et non 31), celles des ex-agents
+    temporaires aux art. 44-48.
+- jo: Copie officielle SGG (web.sgg.gouv.ci) — hors JO
+  texte_cite: Décret n° 2012-652 du 11 juillet 2012 — limite d'âge 60 ans (catégories D à A3) et 65 ans (A4 à A7) au
+    1er janvier 2012 (art. 2) ; transition pour ceux qui atteignent 57 ou 60 ans en 2012 (art. 3)
+  url: https://web.sgg.gouv.ci/uploads/publications/1373646924Decret%20N_2012-652.pdf
+  fichiers:
+  - dispositifs/retraites.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2012/1373646924Decret%20N_2012-652.pdf
+  statut: verifie
+  page_constatee: 2
+  verifie_le: '2026-12-03'
+  note: Scan ; lu sur l'image (100 dpi), puis OCR (statut indexe_ocr). Ajouté au corpus le 2026-12-03 (clé cote_ivoire-2012-06).
+- jo: Copie officielle DGBF (dgbf.ci) — hors JO
+  texte_cite: Annexe fiscale 2018 (loi n° 2017-870) — note (taux boissons avant/après, taux unique tabacs 35 % depuis
+    l'annexe 2015) ; art. 8 (boissons 40/35/40/25/40/45 %, non alcoolisées 20 %) ; art. 9 (tabacs 38 %) ; art. 40
+    (marbres, véhicules ≥ 13 CV, cosmétiques 10 %)
+  url: https://www.dgbf.ci/wp-content/uploads/2022/03/11-ANNEXE-FISCALE-2018.pdf
+  fichiers:
+  - dispositifs/droits-accises.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2017/11-ANNEXE-FISCALE-2018.pdf
+  statut: verifie
+  page_constatee: 7-8, 12 (note) ; 42 (art. 8) ; 45 (art. 9) ; 115-116 (art. 40)
+  verifie_le: '2026-12-03'
+  note: >
+    Couche texte à encodage de police décalé (pdftotext rend « &+$5*( » ; décodage par décalage de +29) :
+    illisible par recherche plein texte. Chiffres vérifiés sur l'image des p. 8, 42, 45, 115 et 116.
+- jo: Copie officielle Trésor (tresor.gouv.ci) — hors JO
+  texte_cite: Annexe fiscale 2019 (loi n° 2018-984) — art. 9 (marbres et véhicules ≥ 13 CV à 10 %) ; art. 10
+    (tabacs 36 → 37 %, rappel de l'ordonnance n° 2018-145, 38 → 36 % ; taux global 44 %)
+  url: https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
+  fichiers:
+  - dispositifs/droits-accises.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2018/Annexe_fiscale_2019-1.pdf
+  statut: verifie
+  page_constatee: 8 (note) ; 37 (art. 9) ; 38 (art. 10)
+  verifie_le: '2026-12-03'
+  note: Couche texte native.
+- jo: Copie officielle budget.gouv.ci — hors JO
+  texte_cite: Annexe fiscale 2020 (loi n° 2019-1080), art. 14 — tabacs 37 → 38 %, taux global 45 %
+  url: https://budget.gouv.ci/doc/loi/ANNEXE%20FISCALE%202020.pdf
+  fichiers:
+  - dispositifs/droits-accises.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2019/ANNEXE%20FISCALE%202020.pdf
+  statut: verifie
+  page_constatee: 8 (note) ; 49 (art. 14)
+  verifie_le: '2026-12-03'
+  note: Couche texte native (titre de l'article, « droits d'accices », avec coquille).
+- jo: Copie officielle budget.gouv.ci — hors JO
+  texte_cite: Annexe fiscale 2022 (loi n° 2021-899), art. 5 — tabacs 39 → 40 % (rappel 38 → 39 % par l'art. 4 de
+    l'annexe 2021), extension aux cigarettes électroniques, pipes, chicha ; hydroquinone 50 → 15 % (rappel de l'art.
+    26 de l'annexe 2021)
+  url: https://budget.gouv.ci/doc/loi/An2022.pdf
+  fichiers:
+  - dispositifs/droits-accises.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2021/An2022.pdf
+  statut: verifie
+  page_constatee: 5 (note) ; 31 (art. 5, page imprimée 12)
+  verifie_le: '2026-12-03'
+  note: Couche texte native.
+- jo: Copie officielle DGBF (dgbf.ci) — hors JO
+  texte_cite: Annexe fiscale 2023 (loi n° 2022-974), art. 4 — tabacs 40 → 41 %, taux global 48 %
+  url: https://www.dgbf.ci/wp-content/uploads/2022/12/ANNEXE-1-ANNEXE-FISCALE-2023.pdf
+  fichiers:
+  - dispositifs/droits-accises.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2022/ANNEXE-1-ANNEXE-FISCALE-2023.pdf
+  statut: verifie
+  page_constatee: 8 (note) ; 18 (art. 4, page imprimée 4)
+  verifie_le: '2026-12-03'
+  note: Couche texte native.
+- jo: Copie officielle DGBF (dgbf.ci) — hors JO
+  texte_cite: Annexe fiscale 2024 (loi n° 2023-1000), art. 8 (tabacs 41 → 42 %, taux global 49 %) et art. 6 (timbre
+    fiscal sur les produits du tabac, art. 1151 CGI)
+  url: https://www.dgbf.ci/wp-content/uploads/2024/03/ANNEXE-1-ANNEXE-FISCALE.pdf
+  fichiers:
+  - dispositifs/droits-accises.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2023/ANNEXE-1-ANNEXE-FISCALE.pdf
+  statut: verifie
+  page_constatee: 9-10 (note) ; 33 (art. 6) ; 39 (art. 8)
+  verifie_le: '2026-12-03'
+  note: Couche texte native.
+- jo: Copie officielle DGBF (dgbf.ci) — hors JO
+  texte_cite: Annexe fiscale 2025 (loi n° 2024-1109), art. 19 — tabacs 42 → 57 %, sport 5 → 7 %, solidarité 2 → 6 %
+    (décomposition 42 + 5 + 2 = 49 %) ; prix minimum « 40 000 francs les 1000 cigarettes »
+  url: https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
+  fichiers:
+  - dispositifs/droits-accises.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2024/Annexe1-Annexe-Fiscale.pdf
+  statut: verifie
+  page_constatee: 8 (note) ; 85-87 (art. 19)
+  verifie_le: '2026-12-03'
+  note: >
+    Couche texte native. DIVERGENCE : ce PDF porte un minimum de 40 000 F les 1 000 cigarettes ; le CGI 2026
+    (art. 419, 1085, note « loi n° 2024-1109, art. 19-2 ») et l'annexe 2026 (p. 100) disent 20 000 F. Version
+    codifiée retenue ; le PDF DGBF est vraisemblablement le projet.
+- jo: Copie officielle DGBF (dgbf.ci) — hors JO
+  texte_cite: Annexe fiscale 2026 (loi n° 2025-987), art. 26 — base minimale des tabacs importés hors union douanière
+    20 000 → 25 000 F les 1 000 cigarettes (art. 419 et 1085 CGI)
+  url: https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-1-Annexe-Fiscale-2026.pdf
+  fichiers:
+  - dispositifs/droits-accises.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2025/Annexe-1-Annexe-Fiscale-2026.pdf
+  statut: verifie
+  page_constatee: 11 (note) ; 100-101 (art. 26, pages imprimées 58-59)
+  verifie_le: '2026-12-03'
+  note: Couche texte native.
+- jo: Copie officielle DGI (dgi.gouv.ci) — hors JO
+  texte_cite: DGI, Impôts et taxes en Côte d'Ivoire, édition 2025 — droits d'accises (TSU 85/75/25/25 F par litre, DDO
+    45 F, fuel 10 F, graisses 20 F par kg ; eau 0/27/165/221/108 F/m³ ; boissons 40/40/40/35/17/40/45/14/14 % ; tabacs
+    57 %, base minimale 20 000 F ; cartouches 12 F ; marbres, véhicules, cosmétiques 10 %, hydroquinone 15 %) ;
+    taxe sport 7 % (p. 87) ; taxe de solidarité « 2 % » (p. 94)
+  url: https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
+  fichiers:
+  - dispositifs/droits-accises.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2025/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
+  statut: verifie
+  page_constatee: 52-56 ; 87 ; 94
+  verifie_le: '2026-12-03'
+  note: Couche texte native. La taxe de solidarité y figure encore à 2 % (6 % depuis 2025 selon le CGI 2026 art. 1133) ; brochure non mise à jour sur ce point.
+- jo: Copie officielle DGI (dgi.gouv.ci) — hors JO
+  texte_cite: DGI, Le système fiscal ivoirien (2024) — droits d'accises (produits pétroliers « 25 F à 220 F » par
+    litre, 50 F/kg fuel, DDO 115 F ; eau ; boissons ; tabacs ; marbres, véhicules, cosmétiques)
+  url: https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
+  fichiers:
+  - dispositifs/droits-accises.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2024/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
+  statut: verifie
+  page_constatee: 53-55
+  verifie_le: '2026-12-03'
+  note: >
+    Couche texte native (PDF du 17-9-2024). Tarifs pétroliers DISCORDANTS avec le CGI 2026 (art. 408) et la
+    brochure 2025 : non retenus. Tableau des tabacs mal aligné à l'extraction (le « 42 % » ne s'attache qu'à une
+    ligne) : non utilisé pour les taux.
+
+# Sources consultées en HTML (retraites, accises), sans PDF dans le corpus (citées par URL dans les dispositifs) :
+# - CGI, version HTML DGI 2026 (dgi.cgici.com/V2026/page-113, 114, 116, 124, 250, 284.html) : art. 403-408 (TSU),
+#   418-419 (taux en vigueur et versions 2022-2024 ; notes d'historique citant notamment la loi n° 2014-861, l'ord.
+#   n° 2018-145 art. 1 et 2, la loi n° 2020-972 art. 4 et 26), 1085 (sport 5 → 7 %), 1133 (solidarité 2 → 6 %) —
+#   consulté le 2026-12-03 ;
+# - communiqués du Conseil des ministres du 1er octobre 2025 et du 23 septembre 2026 (presidence.ci) : réforme CNPS
+#   (pension minimum 30 000 → 60 000 F, pension proportionnelle minimum 30 000 → 37 000 F, annuité 2 % puis 1,7 %,
+#   plafond 50 → 100 %, orphelins) et ordonnances de 2026 — statut `annonce` (texte normatif non publié) ;
+# - ministère de la Fonction publique, page « Comment vite percevoir sa pension » : limite d'âge 57 → 60 et 60 → 65
+#   ans ; cgrae.ci (pages « Pension de retraite » et FAQ) BLOQUÉ (HTTP 503, pare-feu ; certificat TLS incomplet).

@@ -1,0 +1,316 @@
+# Dispositif « droits d'accises » de la Côte d'Ivoire — étapes datées et textes.
+# Validé par socle.dispositif. Dates = périodes d'application. statut : verifie | annonce | a_reconstituer.
+# Dépouillement du 2026-12-03 sur le corpus de textes gratuits (sources/textes-officiels.yml ;
+# preuves dans sources/citations-jo.yml ; méthode : docs/notes/depouillement-retraites-accises.md).
+# Pages = pages du PDF publié par l'institution émettrice (les annexes fiscales ont une pagination
+# imprimée différente). CGI = version HTML de la DGI, édition 2026 (dgi.cgici.com/V2026), consultée le
+# 2026-12-03 : elle donne le texte en vigueur et, pour certains articles, les versions 2022-2024.
+# CGI, livre II, 2e partie, titre premier « Droits d'accises » : taxe spécifique unique sur les produits
+# pétroliers (art. 403-408), taxe spéciale sur la consommation d'eau (art. 412), taxes spéciales des
+# art. 418-419 (boissons, tabacs, cartouches, marbres, véhicules, cosmétiques). Taxes connexes sur le
+# tabac hors titre : taxe pour le développement du sport (art. 1085), taxe de solidarité et de lutte
+# contre le SIDA et le tabagisme (art. 1133), timbre fiscal (art. 1151).
+# Tous les taux ad valorem s'appliquent au prix de vente sortie-usine hors TVA (production locale) ou à
+# la valeur en douane augmentée des droits et taxes hors TVA, majorée de 25 % (importations ; sans
+# majoration pour les tabacs) — CGI art. 419.
+
+id: droits-accises
+titre: Droits d'accises et taxes spécifiques (tabacs, boissons, produits pétroliers, autres)
+etapes:
+  # ------------------------------------------------------------------ Tabacs
+  - periode: Tabacs — avant 2015
+    nature: >
+      Taux différenciés selon le type de tabac (cigares, cigarettes, tabac à fumer…), fixés par les
+      annexes fiscales successives (lois n° 89-1332, 95-05, 2003-206, ordonnance n° 2008-381, loi
+      n° 2013-908 d'après les notes d'historique du CGI). Taxe spéciale pour le développement du sport
+      instituée en 2006 (ordonnance n° 2006-234) et taxe de solidarité et de lutte contre le SIDA et le
+      tabagisme en 2008 (ordonnance n° 2008-381, art. 48). Taux de la période non établis par le corpus.
+    statut: a_reconstituer
+    textes:
+      - titre: Annexes fiscales antérieures à 2015 (non disponibles en libre accès sur un site national)
+
+  - periode: Tabacs — 2015-2017
+    nature: >
+      L'annexe fiscale pour 2015 (loi n° 2014-861 du 22 décembre 2014, art. 5) remplace les taux par
+      type de tabac par un taux unique de 35 % pour toutes les catégories de tabacs.
+    date_effet: "2015-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Annexe fiscale à la loi n° 2017-870 du 27 décembre 2017 (budget 2018), note de présentation
+        article: p. 8 du PDF (page imprimée VI) — rappel du taux unique de 35 % fixé par l'annexe 2015
+        url: https://www.dgbf.ci/wp-content/uploads/2022/03/11-ANNEXE-FISCALE-2018.pdf
+      - titre: Code général des impôts (HTML DGI 2026), art. 418-III, notes d'historique (loi n° 2014-861, an. fiscale, art. 5-1 et 5-2)
+        url: https://dgi.cgici.com/V2026/page-124.html
+
+  - periode: Tabacs — 2018
+    nature: >
+      Annexe fiscale 2018 (loi n° 2017-870, art. 9) : taux unique porté de 35 % à 38 % au 1er janvier
+      2018. L'ordonnance n° 2018-145 du 14 février 2018 (art. 2) le ramène à 36 %.
+    date_effet: "2018-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Annexe fiscale à la loi n° 2017-870 du 27 décembre 2017 (budget 2018), art. 9
+        article: p. 45 du PDF (page imprimée 20) — couche texte à encodage décalé, vérifiée sur l'image
+        url: https://www.dgbf.ci/wp-content/uploads/2022/03/11-ANNEXE-FISCALE-2018.pdf
+      - titre: Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art. 10, exposé des motifs (rappel de l'ordonnance n° 2018-145, 38 % → 36 %)
+        article: p. 38 du PDF (page imprimée 14)
+        url: https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
+      - titre: Ordonnance n° 2018-145 du 14 février 2018 relative à l'aménagement de l'annexe fiscale 2018 (texte non publié en libre accès sur un site national)
+
+  - periode: Tabacs — 2019
+    nature: >
+      Taux des droits d'accises porté de 36 % à 37 % ; taux global de taxation des tabacs de 44 %
+      (droits d'accises + 5 % de taxe pour le développement du sport + 2 % de taxe de solidarité).
+    date_effet: "2019-01-01"
+    statut: verifie
+    textes:
+      - titre: Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art. 10
+        article: p. 8 (note, taux global 44 %) et p. 38 (texte) du PDF
+        url: https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
+
+  - periode: Tabacs — 2020
+    nature: Droits d'accises de 37 % à 38 % ; taux global 45 %.
+    date_effet: "2020-01-01"
+    statut: verifie
+    textes:
+      - titre: Annexe fiscale à la loi n° 2019-1080 du 18 décembre 2019 (budget 2020), art. 14
+        article: p. 49 du PDF (page imprimée 29)
+        url: https://budget.gouv.ci/doc/loi/ANNEXE%20FISCALE%202020.pdf
+
+  - periode: Tabacs — 2021
+    nature: >
+      Droits d'accises de 38 % à 39 % (annexe fiscale 2021, loi n° 2020-972, art. 4) ; taux global 46 %.
+      L'annexe 2021 elle-même n'est pas dans le corpus : taux établi par le rappel de l'annexe 2022 et
+      par la version antérieure de l'art. 418 affichée par le CGI.
+    date_effet: "2021-01-01"
+    statut: verifie
+    textes:
+      - titre: Annexe fiscale à la loi n° 2021-899 du 21 décembre 2021 (budget 2022), art. 5, exposé des motifs
+        article: p. 31 du PDF (page imprimée 12)
+        url: https://budget.gouv.ci/doc/loi/An2022.pdf
+      - titre: Code général des impôts (HTML DGI 2026), art. 418-III, version antérieure (39 %, loi n° 2020-972, an. fiscale, art. 4-1)
+        url: https://dgi.cgici.com/V2026/page-124.html
+
+  - periode: Tabacs — 2022
+    nature: >
+      Droits d'accises de 39 % à 40 %, étendus à la cigarette électronique, aux pipes et leurs parties,
+      aux préparations pour pipes, aux produits et matériels de la chicha et de la cigarette
+      électronique (même extension pour la taxe pour le développement du sport, art. 1085) ; taux
+      global 47 %.
+    date_effet: "2022-01-01"
+    statut: verifie
+    textes:
+      - titre: Annexe fiscale à la loi n° 2021-899 du 21 décembre 2021 (budget 2022), art. 5-1 et 5-2
+        article: p. 5 (note) et p. 31 (texte) du PDF
+        url: https://budget.gouv.ci/doc/loi/An2022.pdf
+
+  - periode: Tabacs — 2023
+    nature: Droits d'accises de 40 % à 41 % ; taux global 48 %.
+    date_effet: "2023-01-01"
+    statut: verifie
+    textes:
+      - titre: Annexe fiscale à la loi n° 2022-974 du 20 décembre 2022 (budget 2023), art. 4
+        article: p. 8 (note) et p. 18 (texte) du PDF
+        url: https://www.dgbf.ci/wp-content/uploads/2022/12/ANNEXE-1-ANNEXE-FISCALE-2023.pdf
+
+  - periode: Tabacs — 2024
+    nature: >
+      Droits d'accises de 41 % à 42 % ; taux global 49 % (42 % + 5 % sport + 2 % solidarité). Institution
+      d'un timbre fiscal sur les produits du tabac (CGI art. 1151), tarif fixé par arrêté conjoint.
+    date_effet: "2024-01-01"
+    statut: verifie
+    textes:
+      - titre: Annexe fiscale à la loi n° 2023-1000 du 18 décembre 2023 (budget 2024), art. 8 (accises) et art. 6 (timbre fiscal)
+        article: p. 39 (art. 8) et p. 33 (art. 6) du PDF
+        url: https://www.dgbf.ci/wp-content/uploads/2024/03/ANNEXE-1-ANNEXE-FISCALE.pdf
+      - titre: Annexe fiscale à la loi n° 2024-1109 du 18 décembre 2024 (budget 2025), art. 19, exposé des motifs (décomposition 42 + 5 + 2 = 49 %)
+        article: p. 85 du PDF
+        url: https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
+
+  - periode: Tabacs — 2025
+    nature: >
+      Droits d'accises de 42 % à 57 % ; taxe spéciale pour le développement du sport de 5 % à 7 % (art.
+      1085) ; taxe de solidarité et de lutte contre le SIDA et le tabagisme de 2 % à 6 % (art. 1133) :
+      taux global 70 %. Prix de vente sortie-usine minimal (base) porté à 20 000 F les 1 000 cigarettes,
+      quelle que soit l'origine (CGI art. 419 et 1085 ; annexe 2026). Le PDF de l'annexe 2025 publié par
+      la DGBF porte « 40 000 francs » : version divergente du texte codifié (probablement le projet).
+      La brochure DGI 2025 affiche encore 2 % pour la taxe de solidarité (non mise à jour).
+    date_effet: "2025-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Annexe fiscale à la loi n° 2024-1109 du 18 décembre 2024 (budget 2025), art. 19
+        article: p. 8 (note) et p. 85-87 (exposé et texte) du PDF
+        url: https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
+      - titre: Code général des impôts (HTML DGI 2026), art. 418-III (57 %) et art. 419 (base minimale 20 000 F)
+        url: https://dgi.cgici.com/V2026/page-124.html
+      - titre: Code général des impôts (HTML DGI 2026), art. 1085 (7 %)
+        url: https://dgi.cgici.com/V2026/page-250.html
+      - titre: Code général des impôts (HTML DGI 2026), art. 1133 (6 %)
+        url: https://dgi.cgici.com/V2026/page-284.html
+
+  - periode: Tabacs — 2026
+    nature: >
+      Base minimale des tabacs importés d'un État non lié à la Côte d'Ivoire par un accord d'union
+      douanière portée de 20 000 à 25 000 F les 1 000 cigarettes (art. 419 et 1085) ; 20 000 F pour
+      les autres. Taux inchangés (57 % + 7 % + 6 %).
+    date_effet: "2026-01-01"
+    statut: verifie
+    textes:
+      - titre: Annexe fiscale à la loi n° 2025-987 du 19 décembre 2025 (budget 2026), art. 26
+        article: p. 11 (note) et p. 100-101 (texte) du PDF
+        url: https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-1-Annexe-Fiscale-2026.pdf
+      - titre: Code général des impôts (HTML DGI 2026), art. 419-3 et 1085
+        url: https://dgi.cgici.com/V2026/page-124.html
+
+  # ------------------------------------------------------------------ Boissons
+  - periode: Boissons — avant 2018
+    nature: >
+      Taux en vigueur fin 2017 (rappelés par l'annexe 2018) : champagne 25 %, vins ordinaires 25 %, vins
+      mousseux et vins AC 30 %, bières et cidres 15 %, autres boissons alcoolisées de moins de 35° 35 %,
+      de 35° et plus 45 % ; boissons énergétiques et autres boissons non alcoolisées 12 %, assises sur le
+      prix de revient hors taxes sortie-usine (non conforme à la directive UEMOA). Dates et textes
+      d'institution de ces taux (lois de 2003, 2004, ordonnance n° 2008-381, loi n° 2013-908 selon le
+      CGI) non établis par le corpus.
+    statut: verifie
+    textes:
+      - titre: Annexe fiscale à la loi n° 2017-870 du 27 décembre 2017 (budget 2018), note de présentation (art. 8)
+        article: p. 7-8 du PDF (pages imprimées 6-VI) — couche texte à encodage décalé, vérifiée sur l'image
+        url: https://www.dgbf.ci/wp-content/uploads/2022/03/11-ANNEXE-FISCALE-2018.pdf
+
+  - periode: Boissons — 1er janvier 2018
+    nature: >
+      Annexe fiscale 2018 (loi n° 2017-870, art. 8) : champagne 40 %, vins ordinaires 35 %, mousseux et
+      AC 40 %, bières et cidres 25 %, autres alcools de moins de 35° 40 %, de plus de 35° 45 % ;
+      boissons énergétiques et autres non alcoolisées 20 % ; base des boissons non alcoolisées : prix de
+      vente sortie-usine hors TVA.
+    date_effet: "2018-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Annexe fiscale à la loi n° 2017-870 du 27 décembre 2017 (budget 2018), art. 8
+        article: p. 42 du PDF (page imprimée 17), vérifiée sur l'image
+        url: https://www.dgbf.ci/wp-content/uploads/2022/03/11-ANNEXE-FISCALE-2018.pdf
+
+  - periode: Boissons — depuis l'ordonnance n° 2018-145 (février 2018)
+    nature: >
+      L'ordonnance n° 2018-145 du 14 février 2018 (art. 2-2) ramène les bières et cidres à 17 % et les
+      boissons énergétiques et autres boissons non alcoolisées (hors eau) à 14 % ; autres taux inchangés
+      (champagne 40 %, vins ordinaires 35 %, mousseux et AC 40 %, alcools de moins de 35° 40 %, de 35° et
+      plus 45 %). Mélanges alcool-boisson sucrée titrant au plus 9° traités comme des bières. Taux
+      identiques dans les versions 2022, 2023, 2024 et 2026 de l'art. 418. Texte de l'ordonnance non vu :
+      sa date d'effet exacte n'est pas établie.
+    date_effet: "2018-02-14"
+    statut: verifie
+    textes:
+      - titre: Code général des impôts (HTML DGI 2026), art. 418-I et II, notes d'historique (ord. n° 2018-145, art. 2-2)
+        url: https://dgi.cgici.com/V2026/page-124.html
+      - titre: DGI, Impôts et taxes en Côte d'Ivoire, édition 2025 (taxe spéciale sur les boissons)
+        article: p. 53-54 du PDF
+        url: https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
+
+  # ------------------------------------------------------------------ Produits pétroliers
+  - periode: Produits pétroliers — avant 2014
+    nature: >
+      Taxe spécifique unique (TSU) sur les importations et cessions de produits pétroliers (CGI art.
+      403, loi n° 91-270 ; ordonnance n° 2009-70). Tarifs antérieurs (ordonnances n° 97-218, 2000-252,
+      2008-312, 2009-70) non établis par le corpus.
+    statut: a_reconstituer
+    textes:
+      - titre: Ordonnances de tarif antérieures à 2014 (non disponibles en libre accès)
+
+  - periode: Produits pétroliers — depuis 2014
+    nature: >
+      Tarifs de la TSU (CGI art. 408, dernier texte cité : ordonnance n° 2014-50 du 4 février 2014,
+      art. 1) — par litre à 15 °C : super carburant et essences spéciales 85 F, essence auto 75 F,
+      gas-oil 25 F, huiles minérales 25 F ; carburéacteur, pétrole lampant, essence pour aérodynes
+      exonérés ; par kilogramme : Distillate Diesel Oil 45 F (DDO ad exonéré), fuel-oil domestique,
+      léger et lourd (FO 180) 10 F, graisses consistantes 20 F. Base : litres ou kilogrammes vendus,
+      livrés ou importés (art. 407). La brochure DGI « Le système fiscal ivoirien » (2024) donne d'autres
+      chiffres (25 à 220 F/l ; 50 F/kg ; DDO 115 F) : non retenus, contredits par le CGI 2026 et la
+      brochure 2025. Date d'effet de l'ordonnance n° 2014-50 non vérifiée (texte non vu).
+    date_effet: "2014-02-04"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Code général des impôts (HTML DGI 2026), art. 403-404
+        url: https://dgi.cgici.com/V2026/page-113.html
+      - titre: Code général des impôts (HTML DGI 2026), art. 407-408
+        url: https://dgi.cgici.com/V2026/page-116.html
+      - titre: DGI, Impôts et taxes en Côte d'Ivoire, édition 2025 (taxe spécifique unique)
+        article: p. 52-53 du PDF
+        url: https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
+
+  # ------------------------------------------------------------------ Autres produits
+  - periode: Eau, cartouches — situation 2024-2025
+    nature: >
+      Taxe spéciale sur la consommation d'eau (CGI art. 412), par m³ : tranche sociale 0 F, domestique
+      27 F, normale 165 F, industrielle 221 F, administration 108 F. Taxe spéciale sur les cartouches
+      (art. 418-IV) : 12 F par cartouche chargée, douille amorcée ou amorce (loi n° 70-209, an. fiscale,
+      art. 19). Dates d'institution des tarifs de l'eau non établies.
+    statut: verifie
+    textes:
+      - titre: DGI, Impôts et taxes en Côte d'Ivoire, édition 2025
+        article: p. 53 (eau) et p. 55 (cartouches) du PDF
+        url: https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
+      - titre: DGI, Le système fiscal ivoirien (2024)
+        article: p. 54 du PDF (eau)
+        url: https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
+      - titre: Code général des impôts (HTML DGI 2026), art. 418-IV
+        url: https://dgi.cgici.com/V2026/page-124.html
+
+  - periode: Marbres, véhicules ≥ 13 CV, cosmétiques — 2018
+    nature: >
+      Annexe fiscale 2018 (loi n° 2017-870, art. 40) : institution de droits d'accises de 10 % sur les
+      marbres, les véhicules de tourisme d'au moins 13 chevaux et les produits de parfumerie et
+      cosmétiques (y compris extensions de cheveux et mèches) ; abrogés par l'ordonnance n° 2018-145 du
+      14 février 2018 (art. 1).
+    date_effet: "2018-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Annexe fiscale à la loi n° 2017-870 du 27 décembre 2017 (budget 2018), art. 40
+        article: p. 12 (note) et p. 115-116 (texte) du PDF, vérifiées sur l'image
+        url: https://www.dgbf.ci/wp-content/uploads/2022/03/11-ANNEXE-FISCALE-2018.pdf
+      - titre: Code général des impôts (HTML DGI 2026), art. 418-V et VI (« Abrogé », ord. n° 2018-145, art. 1)
+        url: https://dgi.cgici.com/V2026/page-124.html
+
+  - periode: Marbres, véhicules ≥ 13 CV — depuis 2019
+    nature: Droits d'accises de 10 % rétablis sur les marbres et les véhicules de tourisme d'au moins 13 chevaux.
+    date_effet: "2019-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art. 9
+        article: p. 8 (note) et p. 37 (texte) du PDF
+        url: https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
+
+  - periode: Produits de parfumerie et cosmétiques — 2021
+    nature: >
+      Droits d'accises de 10 % rétablis sur les produits de beauté, cosmétiques, parfums, extensions de
+      cheveux et mèches ; 50 % pour les produits contenant de l'hydroquinone (annexe fiscale 2021, loi
+      n° 2020-972, art. 26 ; annexe 2021 absente du corpus).
+    date_effet: "2021-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Code général des impôts (HTML DGI 2026), art. 418-VII, version antérieure (« porté à 50 % », loi n° 2020-972, an. fiscale, art. 26-1)
+        url: https://dgi.cgici.com/V2026/page-124.html
+      - titre: Annexe fiscale à la loi n° 2021-899 du 21 décembre 2021 (budget 2022), art. 5, exposé des motifs (rappel de l'art. 26 de l'annexe 2021)
+        article: p. 5 du PDF
+        url: https://budget.gouv.ci/doc/loi/An2022.pdf
+
+  - periode: Produits de parfumerie et cosmétiques — depuis 2022
+    nature: >
+      Taux des produits contenant de l'hydroquinone ramené de 50 % à 15 % (plafond UEMOA) ; 10 % pour
+      les autres. Situation inchangée dans le CGI 2026.
+    date_effet: "2022-01-01"
+    statut: verifie
+    textes:
+      - titre: Annexe fiscale à la loi n° 2021-899 du 21 décembre 2021 (budget 2022), art. 5-3
+        article: p. 31 du PDF
+        url: https://budget.gouv.ci/doc/loi/An2022.pdf
+      - titre: Code général des impôts (HTML DGI 2026), art. 418-VII
+        url: https://dgi.cgici.com/V2026/page-124.html
