@@ -13,6 +13,8 @@ book:
   - index.qmd
   - _impot_revenu.qmd
   - _impots_indirects.qmd
+  - _droits_enregistrement.qmd
+  - _taxe_fonciere.qmd
   appendices:
   - _annexe_comptes_nation.qmd
   - _glossaire.qmd

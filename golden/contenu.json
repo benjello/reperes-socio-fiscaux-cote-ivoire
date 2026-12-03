@@ -1,5 +1,5 @@
 {
- "n_pages": 12,
+ "n_pages": 15,
  "pages": {
   "fr/comment-constitue.html": {
    "empreinte": "1ef834a1b470216c1b29215bfb14792d9d71aac9",
@@ -20,6 +20,17 @@
     "Table des matières",
     "1 Les cotisations sociales",
     "1.1 Continuités et ruptures",
+    "Base législative"
+   ]
+  },
+  "fr/cotisations-sociales/_prestations_familiales.html": {
+   "empreinte": "8805212f0021ace027336b49371dfedad24ec98c",
+   "figures": 0,
+   "n_cellules": 18,
+   "titres": [
+    "Table des matières",
+    "2 Les prestations familiales",
+    "2.1 Continuités et ruptures",
     "Base législative"
    ]
   },
@@ -46,6 +57,17 @@
     "Recettes totales et dons (majorant)",
     "Ce qui manque",
     "Base documentaire"
+   ]
+  },
+  "fr/fiscalite/_droits_enregistrement.html": {
+   "empreinte": "40ec9d13846f6e1b8c338779f29cec470969d24f",
+   "figures": 0,
+   "n_cellules": 27,
+   "titres": [
+    "Table des matières",
+    "3 Les droits d’enregistrement",
+    "3.1 Continuités et ruptures",
+    "Base législative"
    ]
   },
   "fr/fiscalite/_glossaire.html": {
@@ -101,6 +123,17 @@
     "2.2 Les droits de douane",
     "2.2.1 Continuités et ruptures",
     "2.2.2 Le rendement",
+    "Base législative"
+   ]
+  },
+  "fr/fiscalite/_taxe_fonciere.html": {
+   "empreinte": "ed6625e8e8da303a58f46c9673eddf8d2494790f",
+   "figures": 0,
+   "n_cellules": 18,
+   "titres": [
+    "Table des matières",
+    "4 La taxe foncière",
+    "4.1 Continuités et ruptures",
     "Base législative"
    ]
   },
