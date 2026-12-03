@@ -1,5 +1,5 @@
 {
- "n_pages": 15,
+ "n_pages": 18,
  "pages": {
   "fr/comment-constitue.html": {
    "empreinte": "1ef834a1b470216c1b29215bfb14792d9d71aac9",
@@ -57,6 +57,17 @@
     "Recettes totales et dons (majorant)",
     "Ce qui manque",
     "Base documentaire"
+   ]
+  },
+  "fr/fiscalite/_droits_accises.html": {
+   "empreinte": "fb52217add8bce5e3c29a0f1c706ef40c2c5eb12",
+   "figures": 0,
+   "n_cellules": 66,
+   "titres": [
+    "Table des matières",
+    "5 Les droits d’accises",
+    "5.1 Continuités et ruptures",
+    "Base législative"
    ]
   },
   "fr/fiscalite/_droits_enregistrement.html": {
@@ -178,6 +189,27 @@
    "titres": [
     "Table des matières",
     "Le marché du travail",
+    "Présentation"
+   ]
+  },
+  "fr/retraites/_retraites.html": {
+   "empreinte": "e8b697b698ac8552a05d0c4f307df4973769b2ca",
+   "figures": 0,
+   "n_cellules": 24,
+   "titres": [
+    "Table des matières",
+    "1 Les régimes de retraite",
+    "1.1 Continuités et ruptures",
+    "Base législative"
+   ]
+  },
+  "fr/retraites/index.html": {
+   "empreinte": "ace2a9f222da8850af38b9d6ae2eea0fc8df1ed7",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "Les retraites",
     "Présentation"
    ]
   },

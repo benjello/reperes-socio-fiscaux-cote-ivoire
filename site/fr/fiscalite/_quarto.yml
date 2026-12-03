@@ -15,6 +15,7 @@ book:
   - _impots_indirects.qmd
   - _droits_enregistrement.qmd
   - _taxe_fonciere.qmd
+  - _droits_accises.qmd
   appendices:
   - _annexe_comptes_nation.qmd
   - _glossaire.qmd
