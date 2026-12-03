@@ -1,5 +1,5 @@
 {
- "n_pages": 8,
+ "n_pages": 12,
  "pages": {
   "fr/comment-constitue.html": {
    "empreinte": "1ef834a1b470216c1b29215bfb14792d9d71aac9",
@@ -10,6 +10,27 @@
     "Les sources",
     "La datation : continuités et ruptures",
     "Les barèmes chiffrés"
+   ]
+  },
+  "fr/cotisations-sociales/_cotisations.html": {
+   "empreinte": "183042e6a71d909f90dc50567baf2ab14b04fa58",
+   "figures": 0,
+   "n_cellules": 27,
+   "titres": [
+    "Table des matières",
+    "1 Les cotisations sociales",
+    "1.1 Continuités et ruptures",
+    "Base législative"
+   ]
+  },
+  "fr/cotisations-sociales/index.html": {
+   "empreinte": "9e3e55439d359eaa47b0a47253e04c915994716a",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "Les cotisations sociales",
+    "Présentation"
    ]
   },
   "fr/fiscalite/_annexe_comptes_nation.html": {
@@ -94,13 +115,37 @@
    ]
   },
   "fr/index.html": {
-   "empreinte": "de22d0a44dae70193ed6091616b7ebe2bd211951",
+   "empreinte": "2e51b4a679dee07a68af5c4fb6eb66041db99fb8",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
     "Repères socio-fiscaux — Côte d’Ivoire",
     "Les parties",
-    "I. Les prélèvements"
+    "I. Les prélèvements",
+    "II. La protection sociale",
+    "III. Le marché du travail"
+   ]
+  },
+  "fr/marche-travail/_salaire_minimum.html": {
+   "empreinte": "9767fc8907240b3a8384e1aa3a6c111139856bec",
+   "figures": 1,
+   "n_cellules": 12,
+   "titres": [
+    "Table des matières",
+    "1 Le salaire minimum",
+    "1.1 Le montant dans le temps",
+    "1.2 Continuités et ruptures",
+    "Base législative"
+   ]
+  },
+  "fr/marche-travail/index.html": {
+   "empreinte": "0dc73cc0e0954f85126bfd05fc3ff5f83186d564",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "Le marché du travail",
+    "Présentation"
    ]
   },
   "index.html": {

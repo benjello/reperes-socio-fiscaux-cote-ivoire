@@ -19,4 +19,20 @@ Ce que l'État prélève : l'impôt sur les traitements et salaires et les impô
 
   L'impôt sur les traitements et salaires — barème progressif issu de la réforme de 2024 qui a fusionné trois anciens impôts cédulaires — et les impôts indirects — taxe sur la valeur ajoutée et droits de douane sous le tarif extérieur commun de la CEDEAO. Chaque chapitre indique le rendement du dispositif quand une série est en cache ; une annexe replace les recettes dans les comptes nationaux (pression fiscale, PIB et ses bases successives).
 
+### II. La protection sociale
+
+Ce que financent les cotisations sociales : retraites, prestations familiales, maternité, accidents du travail.
+
+- [Les cotisations sociales](./cotisations-sociales/)
+
+  Les taux de cotisation par régime, leurs parts patronale et salariale et les plafonds, chacun rattaché à son texte officiel.
+
+### III. Le marché du travail
+
+Le salaire minimum : montants successifs et textes qui les fixent.
+
+- [Le marché du travail](./marche-travail/)
+
+  Le salaire minimum interprofessionnel garanti, ses revalorisations et leurs textes.
+
 :::

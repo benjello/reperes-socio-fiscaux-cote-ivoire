@@ -50,3 +50,23 @@ parties:
     annexes:
     - _annexe_comptes_nation.qmd
     - _glossaire.qmd
+- titre: II. La protection sociale
+  resume: 'Ce que financent les cotisations sociales : retraites, prestations familiales,
+    maternité, accidents du travail.'
+  volumes:
+  - slug: cotisations-sociales
+    titre: Les cotisations sociales
+    resume: 'Les taux de cotisation par régime, leurs parts patronale et salariale et les plafonds,
+      chacun rattaché à son texte officiel.'
+    chapitres:
+    - index.qmd
+    - _cotisations.qmd
+- titre: III. Le marché du travail
+  resume: 'Le salaire minimum : montants successifs et textes qui les fixent.'
+  volumes:
+  - slug: marche-travail
+    titre: Le marché du travail
+    resume: 'Le salaire minimum interprofessionnel garanti, ses revalorisations et leurs textes.'
+    chapitres:
+    - index.qmd
+    - _salaire_minimum.qmd
