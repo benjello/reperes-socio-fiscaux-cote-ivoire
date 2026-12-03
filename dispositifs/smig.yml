@@ -1,0 +1,53 @@
+# Dispositif « salaire minimum interprofessionnel garanti (SMIG) » de la Côte d'Ivoire.
+# Validé par socle.dispositif. statut : verifie | annonce | a_reconstituer.
+# Dépouillement du 2026-12-03 (docs/notes/depouillement-cnps-smig.md ; preuves :
+# sources/citations-jo.yml). Série : data/smig.csv. Montants mensuels en FCFA.
+
+id: smig
+titre: Salaire minimum interprofessionnel garanti (SMIG)
+etapes:
+  - periode: avant novembre 2013
+    nature: >
+      SMIG mensuel de 36 607 FCFA, montant « actuel » cité par le guide de l'employeur de la CNPS
+      comme plancher de cotisation (et base du plafond retraite de 1 647 315 FCFA = 45 × 36 607). Le
+      décret qui l'a fixé, sa date d'effet et les montants antérieurs ne sont pas dans le corpus
+      gratuit (Journal officiel aux abonnés).
+    statut: verifie
+    textes:
+      - titre: CNPS, Guide de l'employeur (mis en ligne en 2021, contenu antérieur à la revalorisation de 2013)
+        article: p. 12 du PDF
+        url: https://www.cnps.ci/wp-content/uploads/2021/04/GUIDE-EMPLOYEUR.pdf
+      - titre: Décret fixant le SMIG à 36 607 FCFA (numéro et date à reconstituer, JO)
+
+  - periode: novembre 2013 - décembre 2022
+    nature: >
+      Le décret n° 2013-791 du 20 novembre 2013 fixe le SMIG à 60 000 FCFA (art. 1), sur la base du
+      protocole d'accord de la Commission indépendante permanente de concertation du 2 octobre 2008.
+      Le décret ne précise pas de date d'effet distincte de sa signature. L'annexe fiscale pour 2017
+      cite ce décret comme référence du salaire minimum (crédit d'impôt pour création d'emplois,
+      art. 111 du CGI).
+    date_effet: "2013-11-20"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Décret n° 2013-791 du 20 novembre 2013 portant revalorisation du salaire minimum interprofessionnel garanti, en abrégé SMIG
+        article: art. 1 (p. 2 du PDF ; fichier publié par le SGG sous le nom « Decret_N_2013_711 »)
+        url: https://web.sgg.gouv.ci/uploads/publications/1399281753Decret_N_2013_711_du_18_octobre_2013.pdf
+      - titre: Annexe fiscale à la loi de finances pour 2017 (référence au décret n° 2013-791)
+        article: p. 25 du PDF (page imprimée 4 ; OCR, vérifié sur l'image)
+        url: https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
+
+  - periode: à partir de janvier 2023
+    nature: >
+      Le décret n° 2022-986 du 21 décembre 2022 porte le SMIG de 60 000 à 75 000 FCFA à compter du
+      1er janvier 2023 (+25 %). Le texte du décret n'a pas été retrouvé sur un site national
+      accessible (dcf.ci injoignable) ; montant, numéro et date d'effet attestés par le communiqué de
+      la CNPS, qui en tire le nouveau plancher et les nouveaux plafonds de cotisation.
+    date_effet: "2023-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Décret n° 2022-986 du 21 décembre 2022 portant revalorisation du SMIG (texte non retrouvé sur un site national ; cité par la CNPS)
+      - titre: CNPS, communiqué « Nouveau plafond des cotisations sociales de la CNPS » (janvier 2023)
+        article: p. 1 du PDF
+        url: https://www.cnps.ci/wp-content/uploads/2023/01/NOUVEAU-PLAFOND-DES-COTISATIONS-SOCIALES-DE-LA-CNPS.pdf

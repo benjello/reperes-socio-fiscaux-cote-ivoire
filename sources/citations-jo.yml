@@ -146,8 +146,196 @@ citations:
   verifie_le: '2026-12-03'
   note: Scan (OCR tesseract) ; taux vérifiés visuellement sur l'image des p. 1-2.
 
+# --- Dépouillement CNPS / CGRAE / SMIG (2026-12-03, docs/notes/depouillement-cnps-smig.md) ---------
+- jo: JORCI du 2 septembre 1999 (extrait publié par la CNPS, cnps.ci)
+  texte_cite: Loi n° 99-477 du 2 août 1999 portant modification du Code de prévoyance sociale — art. 12
+    (prestations familiales 5,75 % dont 0,75 % maternité), art. 10 et 13 (PF et AT à la charge exclusive de
+    l'employeur), art. 17 (AT/MP 2 % à 5 %), art. 21 (retraite — 50 % au moins employeur, 50 % au plus
+    salarié, taux par décret), art. 23 (assiette plafonnée par décret, plancher SMIG)
+  url: https://www.cnps.ci/wp-content/uploads/2020/08/Loi-n%C2%B0-99-477-du-02-ao%C3%BBt-1999-portant-modification-du-Code-de-Pr%C3%A9voyance-Sociale-Amendment-to-the-Social-Security-Code.pdf
+  fichiers:
+  - dispositifs/cotisations-sociales.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/1999/Loi-n%C2%B0-99-477-du-02-ao%C3%BBt-1999-portant-modification-du-Code-de-Pr%C3%A9voyance-Sociale-Amendment-to-the-Social-Security-Code.pdf
+  statut: verifie
+  page_constatee: 2 (art. 10, 12 ; JO p. 706) ; 3 (art. 13, 17, 21 ; JO p. 707) ; 4 (art. 23 ; JO p. 708)
+  verifie_le: '2026-12-03'
+  note: >
+    Scan sans couche texte — OCR complet tesseract (socle-corpus ocr --liste, clé cote_ivoire-1999-01,
+    statut indexe_ocr). « 5,75 % », « 0,75 % » (p. 2), « 2 % à 5 % » et « 50 % » / « 50 % » (p. 3) vérifiés
+    visuellement sur l'image des pages. La loi ne fixe pas le taux retraite (renvoi au décret).
+- jo: Copie officielle du Gouvernement (gouv.ci) — hors JO
+  texte_cite: Communiqué du Conseil des ministres du 11 janvier 2012 — réforme de la branche retraite de la
+    CNPS — âge de 55 à 60 ans, taux de cotisation de 8 à 12 % en 2012 puis 14 % dès janvier 2013
+  url: https://www.gouv.ci/uploads/publications/1372331568CCM_11_01_2012.pdf
+  fichiers:
+  - dispositifs/cotisations-sociales.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2012/1372331568CCM_11_01_2012.pdf
+  statut: verifie
+  page_constatee: 2-3
+  verifie_le: '2026-12-03'
+  note: Couche texte native. Communiqué gouvernemental, pas le texte normatif.
+- jo: Copie ressaisie diffusée par le portail eRegulations Côte d'Ivoire (CEPICI) — hors JO
+  texte_cite: Ordonnance n° 2012-03 du 11 janvier 2012 — art. 22 nouveau du Code de prévoyance sociale (retraite
+    14 %, 12 % jusqu'au 31 décembre 2012 ; répartition 55 % employeur / 45 % travailleur) ; art. 150 (âge 60 ans)
+  url: https://cotedivoire.eregulations.org/media/ordonnance_code_prevoyance_sociale_225.pdf
+  fichiers:
+  - dispositifs/cotisations-sociales.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2012/ordonnance_code_prevoyance_sociale_225.pdf
+  statut: verifie
+  page_constatee: 1-2
+  verifie_le: '2026-12-03'
+  note: >
+    Couche texte native, mais copie RESSAISIE par un cabinet privé (pied de page « RMO JOBCENTER CI
+    © 2012 »), hébergée par le portail national eRegulations ; aucun site CNPS/SGG ne publie
+    l'ordonnance. Contenu recoupé par le communiqué du Conseil des ministres du 11-1-2012 (taux) et
+    par les guides CNPS (14 %, 55/45). À confronter au JO quand il sera accessible.
+- jo: Copie officielle CNPS (cnps.ci) — hors JO
+  texte_cite: CNPS, Guide de l'employeur — taux (PF 5 %, AM 0,75 %, AT 2 à 5 %, vieillesse 14 %), répartition
+    retraite 55 % / 45 %, plancher = SMIG « actuel » de 36 607 FCFA, plafonds 70 000 FCFA (PF, AM, AT) et
+    1 647 315 FCFA (retraite) par mois
+  url: https://www.cnps.ci/wp-content/uploads/2021/04/GUIDE-EMPLOYEUR.pdf
+  fichiers:
+  - dispositifs/cotisations-sociales.yml
+  - dispositifs/smig.yml
+  - data/smig.csv
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2021/GUIDE-EMPLOYEUR.pdf
+  statut: verifie
+  page_constatee: 12
+  verifie_le: '2026-12-03'
+  note: >
+    Couche texte native. Document de vulgarisation, de millésime mixte — taux de 14 % (post-2012)
+    mais SMIG de 36 607 FCFA et plafond retraite de 1 647 315 FCFA (= 45 × 36 607, antérieurs à la
+    revalorisation de novembre 2013).
+- jo: Copie officielle CNPS (cnps.ci) — hors JO
+  texte_cite: CNPS, Guide de l'assuré social — PF 5,75 % dont 0,75 % maternité et AT 2 à 5 % sous plafond de
+    70 000 F par mois ; retraite 14 % sous plafond de 2 700 000 FCFA par mois, 7,7 % employeur / 6,3 % travailleur
+  url: https://www.cnps.ci/wp-content/uploads/2021/04/GUIDE-ASSURE-SOCIAL.pdf
+  fichiers:
+  - dispositifs/cotisations-sociales.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2021/GUIDE-ASSURE-SOCIAL.pdf
+  statut: verifie
+  page_constatee: 9
+  verifie_le: '2026-12-03'
+  note: Couche texte native (PDF créé le 2021-03-30). Ne date pas l'entrée en vigueur du plafond de 2 700 000 FCFA.
+- jo: Copie officielle CNPS (cnps.ci) — hors JO
+  texte_cite: CNPS, fiche « Recouvrement » (édition 2018) — taux 5 % PF, 0,75 % AM, 2 à 5 % AT/MP, 14 % vieillesse
+  url: https://www.cnps.ci/wp-content/uploads/2020/08/Recouvrement.pdf
+  fichiers:
+  - dispositifs/cotisations-sociales.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2020/Recouvrement.pdf
+  statut: verifie
+  page_constatee: 1
+  verifie_le: '2026-12-03'
+  note: Couche texte native.
+- jo: Copie officielle CNPS (cnps.ci) — hors JO
+  texte_cite: CNPS, communiqué (janvier 2023) — décret n° 2022-986 du 21 décembre 2022, SMIG de 60 000 à 75 000
+    FCFA ; au 1er janvier 2023 plancher 75 000 FCFA, plafond retraite 3 375 000 FCFA, plafond des autres
+    branches 75 000 FCFA par mois
+  url: https://www.cnps.ci/wp-content/uploads/2023/01/NOUVEAU-PLAFOND-DES-COTISATIONS-SOCIALES-DE-LA-CNPS.pdf
+  fichiers:
+  - dispositifs/cotisations-sociales.yml
+  - dispositifs/smig.yml
+  - data/smig.csv
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2023/NOUVEAU-PLAFOND-DES-COTISATIONS-SOCIALES-DE-LA-CNPS.pdf
+  statut: verifie
+  page_constatee: 1
+  verifie_le: '2026-12-03'
+  note: Couche texte native. Le décret n° 2022-986 lui-même n'est pas dans le corpus.
+- jo: Copie officielle CNPS (cnps.ci) — hors JO
+  texte_cite: Ordonnance n° 2019-636 du 17 juillet 2019 portant institution de régimes de prévoyance sociale des
+    travailleurs indépendants — art. 2 (RSTI et retraite complémentaire), art. 17 (taux fixés par décret)
+  url: https://www.cnps.ci/wp-content/uploads/2020/08/ORDON-N-%C2%A6-2019-636-DU-17-07-2019-TRAVAILLEUR-INDEP.pdf
+  fichiers:
+  - dispositifs/cotisations-sociales.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2019/ORDON-N-%C2%A6-2019-636-DU-17-07-2019-TRAVAILLEUR-INDEP.pdf
+  statut: verifie
+  page_constatee: 2 (art. 2) ; 5 (art. 17)
+  verifie_le: '2026-12-03'
+  note: Scan — OCR complet tesseract (clé cote_ivoire-2019-02) ; aucun chiffre repris.
+- jo: JORCI du 18 mai 2020 (extrait publié par la CNPS, cnps.ci)
+  texte_cite: Décret n° 2020-308 du 4 mars 2020 — art. 6 (RSTI 12 % du revenu forfaitaire mensuel déclaré — 9 %
+    vieillesse, 3 % maladie, accident et maternité ; retraite complémentaire 9 % de l'écart au revenu plafond)
+  url: https://www.cnps.ci/wp-content/uploads/2020/08/Decret-n-%C2%A62020-308-du-4-mars-2020-fixant-les-modalit%C3%A9s-de-fonctionnement-des-r%C3%A9gimes-de-pr%C3%A9voyance-sociale-des-travailleurs-2.pdf
+  fichiers:
+  - dispositifs/cotisations-sociales.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2020/Decret-n-%C2%A62020-308-du-4-mars-2020-fixant-les-modalit%C3%A9s-de-fonctionnement-des-r%C3%A9gimes-de-pr%C3%A9voyance-sociale-des-travailleurs-2.pdf
+  statut: verifie
+  page_constatee: 1 (JO p. 581)
+  verifie_le: '2026-12-03'
+  note: Couche texte du producteur (OCR du JO) ; 12 %, 9 %, 3 % et 9 % vérifiés visuellement sur l'image de la p. 1.
+- jo: Copie officielle CNPS (cnps.ci) — hors JO
+  texte_cite: Arrêté n° 2020-065/MEPS/CAB du 16 juillet 2020 — revenus planchers du RSTI par catégorie (30 000 à
+    150 000 FCFA ; cotisations minimales 3 600 à 18 000 FCFA) ; revenu plafond 180 000 FCFA par mois (art. 5)
+  url: https://www.cnps.ci/wp-content/uploads/2020/08/Arr%C3%AAt%C3%A9-revenu-plancher-RSTI.pdf
+  fichiers:
+  - dispositifs/cotisations-sociales.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2020/Arr%C3%AAt%C3%A9-revenu-plancher-RSTI.pdf
+  statut: verifie
+  page_constatee: 1 (numéro et date) ; 3 (art. 4-5, tableau) ; 3-4 (art. 8-10)
+  verifie_le: '2026-12-03'
+  note: >
+    Scan — OCR complet tesseract (clé cote_ivoire-2020-04). Numéro et date manuscrits/tamponnés (p. 1),
+    tableau des planchers et plafond de 180 000 FCFA (p. 3) vérifiés visuellement sur l'image.
+- jo: Copie certifiée conforme SGG (web.sgg.gouv.ci) — hors JO
+  texte_cite: Ordonnance n° 2012-303 du 4 avril 2012 portant organisation des régimes de pensions gérés par la
+    CGRAE — art. 55 (retenue sur traitement indiciaire et contribution de l'État fixées par décret), art. 214
+    (entrée en vigueur au 1er janvier 2012)
+  url: https://web.sgg.gouv.ci/uploads/publications/1373647429Decret%20N_2012-303.pdf
+  fichiers:
+  - dispositifs/cotisations-sociales.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2012/1373647429Decret%20N_2012-303.pdf
+  statut: verifie
+  page_constatee: 13 (art. 55) ; 43 (art. 214)
+  verifie_le: '2026-12-03'
+  note: Scan — OCR complet tesseract (clé cote_ivoire-2012-02) ; date d'entrée en vigueur vérifiée sur l'image de la p. 43.
+- jo: Copie certifiée conforme SGG (web.sgg.gouv.ci) — hors JO
+  texte_cite: Décret n° 2012-365 du 18 avril 2012 — retenue pour pension 8,33 % et contribution employeur 16,67 %
+    (fonctionnaires art. 18, militaires art. 37, agents non titulaires art. 44, ambassadeurs art. 61) ;
+    traitement annuel à l'indice 100 — 280 148 FCFA (art. 19)
+  url: https://web.sgg.gouv.ci/uploads/publications/1373647016Decret%20N_2012-365.pdf
+  fichiers:
+  - dispositifs/cotisations-sociales.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2012/1373647016Decret%20N_2012-365.pdf
+  statut: verifie
+  page_constatee: 5 (art. 18-19) ; 9 (art. 37) ; 10 (art. 44) ; 13 (art. 61)
+  verifie_le: '2026-12-03'
+  note: >
+    Scan — OCR complet tesseract (clé cote_ivoire-2012-03). Tous les taux et le montant de 280 148
+    vérifiés visuellement sur l'image des p. 5, 9, 10 et 13. CORRECTION d'OCR — l'OCR lisait « 15,67 % »
+    pour la contribution employeur des ambassadeurs (art. 61) ; l'image porte 16,67 %.
+- jo: Copie officielle SGG (web.sgg.gouv.ci) — hors JO
+  texte_cite: Décret n° 2013-791 du 20 novembre 2013 portant revalorisation du SMIG — art. 1 (SMIG fixé à
+    60 000 FCFA)
+  url: https://web.sgg.gouv.ci/uploads/publications/1399281753Decret_N_2013_711_du_18_octobre_2013.pdf
+  fichiers:
+  - dispositifs/smig.yml
+  - data/smig.csv
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2013/1399281753Decret_N_2013_711_du_18_octobre_2013.pdf
+  statut: verifie
+  page_constatee: 1 (titre) ; 2 (art. 1, signature)
+  verifie_le: '2026-12-03'
+  note: >
+    Couche texte native. Le SGG a interverti les fichiers — celui nommé « Decret_N_2013_711 » contient le
+    décret SMIG n° 2013-791, et celui nommé « Decret_N_2013_791 » (clé cote_ivoire-2013-02, entrée
+    decret-2013-791 du manifeste) contient le décret n° 2013-711 sur le téléphone au volant.
+- jo: Copie officielle DGBF (dgbf.ci) — hors JO
+  texte_cite: Annexe fiscale pour 2017, art. 3 (art. 111 CGI) — cite le décret n° 2013-791 du 20 novembre 2013
+    portant revalorisation du SMIG
+  url: https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
+  fichiers:
+  - dispositifs/smig.yml
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2016/4-ANNEXE-FISCALE-2017.pdf
+  statut: verifie
+  page_constatee: 25 (page imprimée 4)
+  verifie_le: '2026-12-03'
+  note: Polices non décodables, OCR tesseract ; référence vérifiée visuellement sur l'image.
+
 # Non vérifiables dans le corpus gratuit (restent cités, statut porté par le dispositif) :
 # - ordonnance n° 2023-719 (texte intégral : copie tierce cotedivoirepaie.ci seulement) ;
 # - loi de finances pour 2003 (TVA 20 % → 18 %) : non publiée en libre accès (finances.gouv.ci
 #   n'a rien pour 2003 ; la loi de finances 2002 publiée ne comporte pas son annexe fiscale) ;
 # - TEC UEMOA (2000) : aucune circulaire ivoirienne de mise en œuvre retrouvée.
+# - décret n° 2022-986 du 21 décembre 2022 (SMIG 75 000) : seule copie repérée sur dcf.ci, injoignable ;
+#   contenu attesté par le communiqué CNPS de janvier 2023 ;
+# - décrets de taux et de plafond CNPS (retraite avant 2012, plafond de 2 700 000 FCFA) et décret
+#   fixant le SMIG à 36 607 FCFA : JO aux abonnés.

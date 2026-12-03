@@ -1,0 +1,158 @@
+# Dispositif « cotisations sociales » de la Côte d'Ivoire — étapes datées et textes.
+# Validé par socle.dispositif. Dates = périodes d'application. statut : verifie | annonce | a_reconstituer.
+# Dépouillement du 2026-12-03 sur le corpus de textes gratuits (sources/textes-officiels.yml ;
+# preuves dans sources/citations-jo.yml ; méthode : docs/notes/depouillement-cnps-smig.md).
+# Pages = pages du PDF publié par l'institution émettrice. Chiffres lus par OCR vérifiés sur l'image.
+# Deux régimes : CNPS (salariés du privé, puis travailleurs indépendants) et CGRAE (agents de l'État).
+
+id: cotisations-sociales
+titre: Cotisations sociales (CNPS — salariés et indépendants ; CGRAE — agents de l'État)
+etapes:
+  # ------------------------------------------------------------------ CNPS, salariés du privé
+  - periode: CNPS — avant 1999
+    nature: >
+      Code de prévoyance sociale antérieur à la loi n° 99-477 (régime géré par la CNPS : prestations
+      familiales, accidents du travail, retraite). Taux, plafonds et textes successifs non disponibles
+      dans le corpus gratuit (Journal officiel aux abonnés).
+    statut: a_reconstituer
+    textes:
+      - titre: Code de prévoyance sociale antérieur à 1999 et décrets de taux (JO, non libre d'accès)
+
+  - periode: CNPS — 1999-2011
+    nature: >
+      La loi n° 99-477 du 2 août 1999 refond le Code de prévoyance sociale (trois branches gérées par
+      la CNPS). Prestations familiales : 5,75 % des rémunérations mensuelles soumises à cotisation,
+      dont 0,75 % au titre de l'assurance maternité, entièrement à la charge de l'employeur
+      (art. 10 et 12). Accidents du travail et maladies professionnelles : 2 % à 5 % selon le risque
+      de l'activité, entièrement à la charge de l'employeur (art. 13 et 17). Retraite : contributions
+      réparties à 50 % au moins pour l'employeur et 50 % au plus pour le salarié, le taux et la
+      répartition étant fixés par décret (art. 21) ; le taux en vigueur jusqu'en 2011 était de 8 %
+      (communiqué du Conseil des ministres du 11 janvier 2012). Assiette : ensemble des salaires y
+      compris avantages en nature, plafonnée par décret, jamais inférieure au SMIG (art. 23). Le
+      décret de taux retraite et sa répartition exacte avant 2012 ne sont pas dans le corpus.
+    date_effet: "1999-08-02"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Loi n° 99-477 du 2 août 1999 portant modification du Code de prévoyance sociale (JORCI du 2 septembre 1999)
+        article: art. 12 (p. 2 du PDF, JO p. 706) ; art. 13, 17 et 21 (p. 3, JO p. 707) ; art. 23 (p. 4, JO p. 708)
+        url: https://www.cnps.ci/wp-content/uploads/2020/08/Loi-n%C2%B0-99-477-du-02-ao%C3%BBt-1999-portant-modification-du-Code-de-Pr%C3%A9voyance-Sociale-Amendment-to-the-Social-Security-Code.pdf
+      - titre: Communiqué du Conseil des ministres du 11 janvier 2012 (taux retraite de 8 % avant la réforme)
+        article: p. 3 du PDF
+        url: https://www.gouv.ci/uploads/publications/1372331568CCM_11_01_2012.pdf
+
+  - periode: CNPS — 2012
+    nature: >
+      Réforme de la branche retraite (déficitaire depuis 2004) : l'ordonnance n° 2012-03 du 11 janvier
+      2012 réécrit l'art. 22 du Code. Le taux de cotisation retraite est fixé à 14 % des salaires
+      soumis à cotisation, mais à 12 % de la signature de l'ordonnance au 31 décembre 2012 ;
+      répartition 55 % employeur, 45 % salarié (soit 6,6 % / 5,4 % en 2012). Âge de la retraite porté
+      de 55 à 60 ans. Les autres branches sont inchangées.
+    date_effet: "2012-01-11"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Ordonnance n° 2012-03 du 11 janvier 2012 modifiant les articles 22, 50, 95, 149 à 163 ter et complétant l'article 168 de la loi n° 99-477
+        article: art. 22 nouveau (p. 1-2 du PDF) — copie ressaisie diffusée par le portail eRegulations Côte d'Ivoire (CEPICI)
+        url: https://cotedivoire.eregulations.org/media/ordonnance_code_prevoyance_sociale_225.pdf
+      - titre: Communiqué du Conseil des ministres du 11 janvier 2012 (taux de 8 à 12 % en 2012, puis 14 % dès janvier 2013 ; âge de 55 à 60 ans)
+        article: p. 2-3 du PDF
+        url: https://www.gouv.ci/uploads/publications/1372331568CCM_11_01_2012.pdf
+
+  - periode: CNPS — 2013-2022
+    nature: >
+      Taux en vigueur : prestations familiales 5 % et assurance maternité 0,75 % (5,75 % au total),
+      accidents du travail 2 % à 5 %, tous à la charge de l'employeur ; retraite 14 %, dont 7,7 %
+      employeur et 6,3 % salarié. Assiette plancher : le SMIG. Plafonds mensuels : 70 000 FCFA pour
+      les prestations familiales, la maternité et les accidents du travail ; pour la retraite,
+      45 fois le SMIG — 1 647 315 FCFA (sur la base du SMIG de 36 607 FCFA, guide employeur) puis
+      2 700 000 FCFA (= 45 × 60 000, guide de l'assuré social mis en ligne en 2021). La date de
+      passage au plafond de 2 700 000 FCFA (et le texte qui le fixe) n'est pas établie par le corpus.
+    date_effet: "2013-01-01"
+    statut: verifie
+    textes:
+      - titre: Ordonnance n° 2012-03 du 11 janvier 2012 (taux retraite de 14 % au-delà du 31 décembre 2012)
+        article: art. 22 nouveau (p. 1 du PDF)
+        url: https://cotedivoire.eregulations.org/media/ordonnance_code_prevoyance_sociale_225.pdf
+      - titre: CNPS, Guide de l'assuré social (mis en ligne en mars 2021)
+        article: p. 9 du PDF (5,75 % dont 0,75 % maternité sous plafond de 70 000 F ; AT 2 à 5 % ; retraite 14 % sous plafond de 2 700 000 FCFA, 7,7 % / 6,3 %)
+        url: https://www.cnps.ci/wp-content/uploads/2021/04/GUIDE-ASSURE-SOCIAL.pdf
+      - titre: CNPS, Guide de l'employeur (mis en ligne en 2021, contenu partiellement antérieur à 2013)
+        article: p. 12 du PDF (taux ; répartition 55/45 ; plancher SMIG « actuel » de 36 607 FCFA ; plafonds 70 000 F et 1 647 315 FCFA par mois)
+        url: https://www.cnps.ci/wp-content/uploads/2021/04/GUIDE-EMPLOYEUR.pdf
+      - titre: CNPS, fiche « Recouvrement » (édition 2018)
+        article: p. 1 du PDF (taux 5 % / 0,75 % / 2 à 5 % / 14 %)
+        url: https://www.cnps.ci/wp-content/uploads/2020/08/Recouvrement.pdf
+
+  - periode: CNPS — à partir de 2023
+    nature: >
+      Conséquence de la revalorisation du SMIG à 75 000 FCFA (décret n° 2022-986 du 21 décembre
+      2022), à compter du 1er janvier 2023 : salaire mensuel plancher de cotisation (toutes branches)
+      75 000 FCFA ; plafond mensuel de la branche retraite 3 375 000 FCFA (= 45 × 75 000) ; plafond
+      mensuel des autres branches (assurance maternité, prestations familiales, accidents du travail)
+      75 000 FCFA. Taux inchangés.
+    date_effet: "2023-01-01"
+    statut: verifie
+    textes:
+      - titre: CNPS, communiqué « Nouveau plafond des cotisations sociales de la CNPS » (janvier 2023)
+        article: p. 1 du PDF
+        url: https://www.cnps.ci/wp-content/uploads/2023/01/NOUVEAU-PLAFOND-DES-COTISATIONS-SOCIALES-DE-LA-CNPS.pdf
+
+  # ------------------------------------------------------------------ CNPS, travailleurs indépendants
+  - periode: CNPS — travailleurs indépendants, à partir de 2020
+    nature: >
+      L'ordonnance n° 2019-636 du 17 juillet 2019 institue le régime social des travailleurs
+      indépendants (RSTI : maladie, accident, maternité, vieillesse) et une retraite complémentaire
+      obligatoire, gérés par la CNPS ; les taux sont renvoyés au décret (art. 17). Le décret
+      n° 2020-308 du 4 mars 2020 fixe la cotisation RSTI à 12 % du revenu forfaitaire mensuel déclaré
+      (9 % vieillesse, 3 % maladie, accident et maternité) et la retraite complémentaire à 9 % de
+      l'écart entre le revenu déclaré et le revenu plafond (art. 6). L'arrêté n° 2020-065/MEPS/CAB du
+      16 juillet 2020 fixe le revenu plafond à 180 000 FCFA par mois et des revenus planchers de
+      30 000 FCFA (sportifs, commerçants) à 150 000 FCFA (professions libérales et mandataires
+      sociaux, Ivoiriens travaillant à l'étranger), soit des cotisations minimales de 3 600 à
+      18 000 FCFA ; les Ivoiriens de l'étranger ne paient pas les 3 % maladie (13 500 FCFA pour
+      150 000).
+    date_effet: "2020-03-04"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Ordonnance n° 2019-636 du 17 juillet 2019 portant institution de régimes de prévoyance sociale des travailleurs indépendants
+        article: art. 2 (p. 2 du PDF), art. 17 (p. 5)
+        url: https://www.cnps.ci/wp-content/uploads/2020/08/ORDON-N-%C2%A6-2019-636-DU-17-07-2019-TRAVAILLEUR-INDEP.pdf
+      - titre: Décret n° 2020-308 du 4 mars 2020 fixant les modalités de fonctionnement des régimes de prévoyance sociale des travailleurs indépendants (JORCI du 18 mai 2020)
+        article: art. 6 (p. 1 du PDF, JO p. 581)
+        url: https://www.cnps.ci/wp-content/uploads/2020/08/Decret-n-%C2%A62020-308-du-4-mars-2020-fixant-les-modalit%C3%A9s-de-fonctionnement-des-r%C3%A9gimes-de-pr%C3%A9voyance-sociale-des-travailleurs-2.pdf
+      - titre: Arrêté n° 2020-065/MEPS/CAB du 16 juillet 2020 fixant le revenu plancher par catégorie socioprofessionnelle et le revenu plafond du RSTI
+        article: art. 4-5 (p. 3 du PDF), art. 8-10 (p. 3-4)
+        url: https://www.cnps.ci/wp-content/uploads/2020/08/Arr%C3%AAt%C3%A9-revenu-plancher-RSTI.pdf
+
+  # ------------------------------------------------------------------ CGRAE, agents de l'État
+  - periode: CGRAE — jusqu'en 2011
+    nature: >
+      Pensions des fonctionnaires : cotisation de 18 % du traitement indiciaire, dont 6 % retenus sur
+      le fonctionnaire et 12 % de part patronale de l'État, « aux lendemains de l'indépendance jusqu'à
+      fin 2011 ». Source : intervention du directeur général de la Fonction publique publiée par le
+      ministère (pas un texte normatif) ; les textes de taux antérieurs ne sont pas dans le corpus.
+    statut: annonce
+    textes:
+      - titre: Ministère de la Fonction publique, « Comment vite percevoir sa pension » (page web)
+        url: https://www.fonctionpublique.gouv.ci/index.php/front-page/navigator/viewpage/_alaune/223
+
+  - periode: CGRAE — à partir de 2012
+    nature: >
+      L'ordonnance n° 2012-303 du 4 avril 2012 (en vigueur le 1er janvier 2012) réorganise les régimes
+      de pensions gérés par la CGRAE et renvoie au décret la retenue sur traitement indiciaire et la
+      contribution de l'État employeur (art. 55). Le décret n° 2012-365 du 18 avril 2012 les fixe à
+      8,33 % (agent) et 16,67 % (État) pour les fonctionnaires civils (art. 18), soit 25 % au total ; mêmes
+      taux pour les militaires (art. 37), les agents non titulaires (art. 44) et les ambassadeurs
+      (art. 61). Traitement annuel soumis à retenue afférent à l'indice 100 : 280 148 FCFA (art. 19).
+    date_effet: "2012-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Ordonnance n° 2012-303 du 4 avril 2012 portant organisation des régimes de pensions gérés par la CGRAE
+        article: art. 55 (p. 13 du PDF), art. 214 (entrée en vigueur au 1er janvier 2012, p. 43)
+        url: https://web.sgg.gouv.ci/uploads/publications/1373647429Decret%20N_2012-303.pdf
+      - titre: Décret n° 2012-365 du 18 avril 2012 fixant les modalités d'application de l'ordonnance n° 2012-303
+        article: art. 18-19 (p. 5 du PDF), art. 37 (p. 9), art. 44 (p. 10), art. 61 (p. 13)
+        url: https://web.sgg.gouv.ci/uploads/publications/1373647016Decret%20N_2012-365.pdf

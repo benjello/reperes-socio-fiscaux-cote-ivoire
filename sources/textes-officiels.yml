@@ -80,6 +80,8 @@ textes:
     url_pdf: https://www.dgbf.ci/wp-content/uploads/2022/03/LDFI_2014.pdf
     url_page: https://www.dgbf.ci/loi-de-finances-initiale/
     source: DGBF
+  # ATTENTION (2026-12-03) : le PDF SGG ci-dessous contient le décret n° 2013-711 (téléphone au
+  # volant), pas le décret SMIG ; le décret 2013-791 est l'entrée decret-2013-791-sgg (fin de fichier).
   - id: decret-2013-791
     titre: Décret n° 2013-791 du 20 novembre 2013 portant revalorisation du salaire minimum interprofessionnel garanti (SMIG)
     nature: décret
@@ -328,3 +330,45 @@ textes:
     url_pdf: https://finances.gouv.ci/lois-des-finances/category/176-2002?download=15
     url_page: https://finances.gouv.ci/lois-des-finances/category/176-2002
     source: Ministère de l'Économie et des Finances (finances.gouv.ci)
+
+  # --- ajouts du dépouillement CNPS / SMIG (2026-12-03) ; rang = fin d'année ----------------
+  - id: ord-2012-03
+    titre: Ordonnance n° 2012-03 du 11 janvier 2012 modifiant les articles 22, 50, 95, 149 à 163 ter et complétant l'article 168 de la loi n° 99-477 (Code de prévoyance sociale ; réforme des retraites CNPS)
+    nature: ordonnance
+    date: "2012-01-11"
+    annee: 2012
+    url_pdf: https://cotedivoire.eregulations.org/media/ordonnance_code_prevoyance_sociale_225.pdf
+    url_page: https://cotedivoire.eregulations.org/
+    source: Portail eRegulations Côte d'Ivoire (CEPICI) — copie non officielle, aucun site CNPS/SGG ne la publie
+  - id: ccm-2012-01-11
+    titre: Communiqué du Conseil des ministres du 11 janvier 2012 (réforme des retraites CNPS et CGRAE)
+    nature: communiqué
+    date: "2012-01-11"
+    annee: 2012
+    url_pdf: https://www.gouv.ci/uploads/publications/1372331568CCM_11_01_2012.pdf
+    url_page: https://www.gouv.ci/
+    source: Portail officiel du Gouvernement (gouv.ci)
+  - id: decret-2013-791-sgg
+    titre: Décret n° 2013-791 du 20 novembre 2013 portant revalorisation du SMIG (fichier SGG nommé par erreur « Decret_N_2013_711 » ; l'entrée decret-2013-791 ci-dessus pointe en fait vers le décret n° 2013-711)
+    nature: décret
+    date: "2013-11-20"
+    annee: 2013
+    url_pdf: https://web.sgg.gouv.ci/uploads/publications/1399281753Decret_N_2013_711_du_18_octobre_2013.pdf
+    url_page: https://web.sgg.gouv.ci/publications/sous-categorie/2
+    source: SGG
+  - id: arrete-rsti-2020
+    titre: Arrêté n° 2020-065/MEPS/CAB du 16 juillet 2020 (ministre de l'Emploi et de la Protection sociale) fixant le revenu plancher par catégorie socioprofessionnelle et le revenu plafond du régime social des travailleurs indépendants
+    nature: arrêté
+    date: "2020-07-16"
+    annee: 2020
+    url_pdf: https://www.cnps.ci/wp-content/uploads/2020/08/Arr%C3%AAt%C3%A9-revenu-plancher-RSTI.pdf
+    url_page: https://www.cnps.ci/services-en-ligne/textes-legaux-et-reglementaires/
+    source: CNPS
+  - id: cnps-guide-assure
+    titre: CNPS — Guide de l'assuré social (taux de cotisation, plafonds)
+    nature: document administratif
+    date: "2021 (mise en ligne)"
+    annee: 2021
+    url_pdf: https://www.cnps.ci/wp-content/uploads/2021/04/GUIDE-ASSURE-SOCIAL.pdf
+    url_page: https://www.cnps.ci/
+    source: CNPS

@@ -107,3 +107,19 @@ officiels gratuits : DGBF, budget.gouv.ci, Trésor, DGI, Douanes, CNPS, SGG), co
   ordonnance 2019-636, CGRAE 2012 (statut `indexe_sommaire`).
 - Socle (à remonter) : option `--no-verify-tls` pour la CLI ; `verifier` aveugle aux
   numéros de circulaire ; détection des couches texte non décodables à l'indexation.
+
+## Dépouillement CNPS / CGRAE / SMIG (2026-12-03)
+
+Fait : `dispositifs/cotisations-sociales.yml`, `dispositifs/smig.yml`, `data/smig.csv`, 14 citations
+(`sources/citations-jo.yml`), note `docs/notes/depouillement-cnps-smig.md` ; 5 textes ajoutés au
+corpus (2012-04, 2012-05, 2013-03, 2020-04, 2021-03), OCR complet de 5 scans.
+
+Reports :
+- Manifeste : l'entrée `decret-2013-791` (clé 2013-02) contient le décret 2013-711 (fichier SGG
+  interverti) ; à requalifier ou retirer lors d'un nettoyage du cache (le vrai décret = 2013-03).
+- Décret n° 2022-986 (SMIG 75 000) : réessayer `dcf.ci` (injoignable le 2026-12-03).
+- JO (abonnés) : taux retraite CNPS avant 2012 et sa répartition, plafond retraite 2 700 000 FCFA
+  (texte et date), décret SMIG 36 607 FCFA et SMIG antérieurs, texte officiel de l'ordonnance
+  2012-03 (seule une copie ressaisie est libre), textes CGRAE d'avant 2012 (6 % / 12 %, `annonce`).
+- Non traités : CMU (CNAM), SMAG, SMIG horaire, minima catégoriels.
+- `docs/notes/corpus-textes-gratuits.md` compte encore 35 textes (40 désormais).
