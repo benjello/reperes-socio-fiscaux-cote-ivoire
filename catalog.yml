@@ -34,9 +34,13 @@
     - nom: Contrôle croisé, miroir DBnomics de l'export EDEN (millésime 2025-03-19)
       url: https://git.nomics.world/dbnomics-source-data/bceao-source-data/-/blob/933c2f8b/A_2_TABLEAU_DES_OPERATIONS_FINANCIERES_DE_L%27ETAT.csv
       consulte_le: 2026-12-04
+    - nom: Contrôle croisé, DGE/DPPSE, TOFE annuel 2018-2023 (notice gdqrg-vrf73, actualisé le 12/06/2023)
+      url: https://documents.economie-ivoirienne.ci/api/records?q=TOFE
+      consulte_le: 2026-12-05
   caveats:
     - 'Snapshot : data/seriescache/ci-tofe-recettes.csv (2018-2022) ; valeurs identiques au miroir DBnomics (vérifié le 2026-12-04).'
     - 'Inclut les dons : ne pas l''utiliser comme numérateur d''une pression fiscale (voir ci.recettes_fiscales).'
+    - 'Périmètre plus large que la GFS budgétaire du FMI (2018 : 4 764 contre 4 136, +15 %). Écart expliqué par le TOFE détaillé de la DGE/DPPSE : les recettes non fiscales EDEN (636) comprennent les cotisations sociales CNPS/CGRAE (479,20), et les « recettes en capital » EDEN (231) sont les recettes affectées et la parafiscalité (recettes fiscales DGE « y c. recettes affectées et parafiscalité » 3 882,35 − EDEN 3 651,1). Détail : sources-afrique-ouest/docs/notes/fmi-acces.md.'
 
 - id: ci.recettes_fiscales
   titre: Recettes fiscales de l'État (TOFE)
@@ -50,8 +54,12 @@
     - nom: Contrôle croisé, miroir DBnomics de l'export EDEN (millésime 2025-03-19)
       url: https://git.nomics.world/dbnomics-source-data/bceao-source-data/-/blob/933c2f8b/A_2_TABLEAU_DES_OPERATIONS_FINANCIERES_DE_L%27ETAT.csv
       consulte_le: 2026-12-04
+    - nom: Contrôle croisé, DGE/DPPSE, TOFE annuel 2018-2023 (notice gdqrg-vrf73, actualisé le 12/06/2023)
+      url: https://documents.economie-ivoirienne.ci/api/records?q=TOFE
+      consulte_le: 2026-12-05
   caveats:
     - 'Snapshot : data/seriescache/ci-recettes-fiscales.csv (2018-2022) ; valeurs identiques au miroir DBnomics (vérifié le 2026-12-04).'
+    - 'Hors recettes affectées et parafiscalité (231 Md en 2018, rangées par EDEN en « recettes en capital ») : le TOFE de la DGE/DPPSE, qui les inclut, donne 3 882,35 en 2018 contre 3 651,1 ici.'
     - 'Agrégat seul : la TVA n''y est pas isolée. Les recettes fiscales de l''OCDE (Statistiques des recettes publiques en Afrique, S1311) sont proches mais pas identiques (2018 : 3 715 contre 3 651) : concepts à réconcilier avant de mêler les deux sources.'
 
 - id: ci.commerce_exterieur
@@ -66,10 +74,13 @@
     - nom: Contrôle croisé, miroir DBnomics de l'export EDEN (millésime 2025-03-19)
       url: https://git.nomics.world/dbnomics-source-data/bceao-source-data/-/blob/933c2f8b/A_2_TABLEAU_DES_OPERATIONS_FINANCIERES_DE_L%27ETAT.csv
       consulte_le: 2026-12-04
+    - nom: Contrôle croisé, DGE/DPPSE, TOFE annuel 2018-2023 (notice gdqrg-vrf73, actualisé le 12/06/2023)
+      url: https://documents.economie-ivoirienne.ci/api/records?q=TOFE
+      consulte_le: 2026-12-05
   caveats:
     - 'Snapshot : data/seriescache/ci-commerce-exterieur.csv (2018-2022) ; valeurs identiques au miroir DBnomics (vérifié le 2026-12-04).'
     - 'Il s''agit d''un rendement fiscal (droits et taxes à l''importation et à l''exportation), pas des flux d''échanges malgré le nom du fichier.'
-    - 'Ventilation EDEN par administration de recouvrement (douane), pas par nature : 1 602 Md en 2018 contre 1 018 pour les impôts sur le commerce extérieur de la GFS du FMI (G115) ; la TVA à l''import y est vraisemblablement comprise. La ligne voisine « Impôts directs » (1 954 en 2018 dans DBnomics, 0 = non renseigné dans la capture directe) est le complément intérieur, pas les impôts directs au sens économique (sources-afrique-ouest/docs/notes/fmi-acces.md).'
+    - 'Ventilation EDEN par administration de recouvrement (douane), pas par nature : 1 602 Md en 2018 contre 1 018 pour les impôts sur le commerce extérieur de la GFS du FMI (G115) ; la TVA à l''import y est vraisemblablement comprise. Confirmé par le TOFE détaillé de la DGE/DPPSE (2018) : 1 602 = importations 1 207,29 + exportations 394,80. La ligne voisine « Impôts directs » (1 954 en 2018 dans DBnomics, 0 = non renseigné dans la capture directe) est le complément intérieur, pas les impôts directs au sens économique : DGE, impôts directs 1 093,89 + impôts sur les biens et services 860,59 (sources-afrique-ouest/docs/notes/fmi-acces.md).'
 
 - id: ci.ipc
   titre: Indice des prix à la consommation (IHPC harmonisé UEMOA, ensemble)
