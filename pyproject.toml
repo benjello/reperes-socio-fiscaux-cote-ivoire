@@ -8,6 +8,7 @@ license = { text = "MIT" }
 authors = [{ name = "Mahdi Ben Jelloul" }]
 dependencies = [
     "socle-socio-fiscal",
+    "socle-uemoa",
 ]
 
 [project.optional-dependencies]
@@ -28,6 +29,7 @@ packages = ["src/reperes_cote_ivoire"]
 # Le cœur est un dépôt privé : on le tire par git (SSH). Pour un dev hors-ligne, remplacer par
 # { path = "../socle-socio-fiscal", editable = true }.
 socle-socio-fiscal = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
+socle-uemoa = { git = "ssh://git@github.com/benjello/socle-uemoa.git", branch = "main" }
 # Modèle OpenFisca Côte d'Ivoire : ABSENT pour l'instant. Quand un dépôt voisin existera :
 #   openfisca-cote-divoire = { path = "../openfisca-cote-divoire", editable = true }
 

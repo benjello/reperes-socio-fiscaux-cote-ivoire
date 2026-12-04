@@ -1,7 +1,6 @@
 {
  "_annexe_comptes_nation.qmd": {
-  "catalog.yml": "2eeb96c3407cdc94bfb4ee3c796a684b2e3be13f",
-  "data/seriescache/ci-pib-nominal.csv": "f74fc67c18711905b623fe02ddd782c0408e1603",
+  "data/seriescache/ci-pib-nominal.csv": "5378161da7d63f7917a79a3d739dedbbf1977354",
   "data/seriescache/ci-recettes-fiscales.csv": "329528c7dc562cca90cf3967de8c1a405b6a573d",
   "data/seriescache/ci-tofe-recettes.csv": "98073c0d0126102f1f4f7faaf2caf3818df63c47",
   "dispositifs/pib.yml": "39a116e2af143f73a0f10ed1170086aa7f0c1b28"
