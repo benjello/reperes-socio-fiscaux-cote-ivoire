@@ -19,3 +19,6 @@ site/_site/
 
 # figures générées au rendu
 site/figures/
+
+# script des infobulles injecté par socle-assembler
+**/_socle_infobulles.html
