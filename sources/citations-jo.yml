@@ -16,11 +16,14 @@ citations:
   url: https://dgi.gouv.ci/assets/documents/DOCTRINE%20FISCALE%202024/IMPOTS%20DIRECTS/IMPOT%20SUR%20LES%20TRAITEMENTS,%20SALAIRES,%20PENSIONS%20ET%20RENTES%20VIAGERES/N%C2%B0%2000026%20MFB%20DGI%20DLCD%20DU%2003%20JAN%202024%20Pr%C3%A9cisions%20relatives%20aux%20am%C3%A9nagements%20...%20des%20salari%C3%A9s.pdf
   fichiers:
   - dispositifs/impot-revenu.yml
+  - site/fr/fiscalite/_impot_revenu.qmd
   fichier_local: /home/benjello/projets/jo-cote-ivoire/2024/N%C2%B0%2000026%20MFB%20DGI%20DLCD%20DU%2003%20JAN%202024%20Pr%C3%A9cisions%20relatives%20aux%20am%C3%A9nagements%20...%20des%20salari%C3%A9s.pdf
   statut: verifie
-  page_constatee: 1-3
+  page_constatee: 1-3 ; 5
   verifie_le: '2026-12-03'
   note: >
+    P. 5 (relu par OCR tesseract le 2026-12-03 pour le chapitre IR) : suppression par l'ordonnance
+    2023-719 de l'abattement de 20 % de l'art. 119 du CGI.
     Couche texte du producteur très dégradée (scan OCR) : barème (p. 2 : tranches 0-75 000 0 %,
     75 001-240 000 16 %, 240 001-800 000 21 %, 800 001-2 400 000 24 %, 2 400 001-8 000 000 28 %,
     au-delà 32 % ; RICF 0 à 44 000 F/mois pour 1 à 5 parts), 300 000 → 320 000 (p. 1, p. 3 : il
@@ -118,6 +121,7 @@ citations:
   url: https://www.douanes.ci/sites/default/files/tec/circulaires/2488.pdf
   fichiers:
   - dispositifs/droits-douane.yml
+  - site/fr/fiscalite/_impots_indirects.qmd
   fichier_local: /home/benjello/projets/jo-cote-ivoire/2014/2488.pdf
   statut: verifie
   page_constatee: 1-2
@@ -127,8 +131,11 @@ citations:
   texte_cite: Circulaire n° 1883 du 12 décembre 2017 — TEC CEDEAO base SH 2017 au 1er janvier 2018 ; RS 1 %,
     PCC 0,5 %, PCS 0,8 %, PUA 0,2 %
   url: https://www.douanes.ci/sites/default/files/base_documentaire/3786.pdf
+  # n° 1883 illisible à l'OCR (tampon : « N° _* © 8 3 7SEPMBPE/DGD ») : phrase de l'objet (p. 1).
+  cherche: CEDEAO basé sur la version 2017 du Système Harmonisé
   fichiers:
   - dispositifs/droits-douane.yml
+  - site/fr/fiscalite/_impots_indirects.qmd
   fichier_local: /home/benjello/projets/jo-cote-ivoire/2017/3786.pdf
   statut: verifie
   page_constatee: 1-2
@@ -138,8 +145,11 @@ citations:
   texte_cite: Circulaire n° 2258/MBPE/DGD du 31 juillet 2023 — TEC CEDEAO base SH 2022 au 8 août 2023 ; DD
     0/5/10/20/35 % ; RS 1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %
   url: https://www.douanes.ci/sites/default/files/base_documentaire/c_2258.pdf
+  # n° 2258 illisible à l'OCR (tampon : « N° _? 2 5 8 #8PE/DGD ») : phrase de l'objet (p. 1).
+  cherche: CEDEAO basé sur la version 2022 du Système Harmonisé
   fichiers:
   - dispositifs/droits-douane.yml
+  - site/fr/fiscalite/_impots_indirects.qmd
   fichier_local: /home/benjello/projets/jo-cote-ivoire/2023/c_2258.pdf
   statut: verifie
   page_constatee: 1-2
@@ -317,7 +327,7 @@ citations:
   note: >
     Couche texte native. Le SGG a interverti les fichiers — celui nommé « Decret_N_2013_711 » contient le
     décret SMIG n° 2013-791, et celui nommé « Decret_N_2013_791 » (clé cote_ivoire-2013-02, entrée
-    decret-2013-791 du manifeste) contient le décret n° 2013-711 sur le téléphone au volant.
+    decret-2013-711 du manifeste, ex-decret-2013-791) contient le décret n° 2013-711 sur le téléphone au volant.
 - jo: Copie officielle DGBF (dgbf.ci) — hors JO
   texte_cite: Annexe fiscale pour 2017, art. 3 (art. 111 CGI) — cite le décret n° 2013-791 du 20 novembre 2013
     portant revalorisation du SMIG

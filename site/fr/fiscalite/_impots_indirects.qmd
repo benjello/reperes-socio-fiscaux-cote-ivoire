@@ -115,7 +115,7 @@ dans l'agrégat **« Recettes fiscales »**.
 Le TOFE détaillé de la BCEAO (base EDEN) 2018-2022 n'isole **aucune ligne TVA** : seul l'agrégat
 « Recettes fiscales » est disponible (non spécifique à la TVA)
 [@bceaoeden]. Le rendement propre de la TVA reste **à reconstituer** depuis une autre source
-(annuaires DGI, lois de règlement), portée au backlog du dépôt.
+(annuaires DGI, lois de règlement).
 :::
 
 ## Les droits de douane
@@ -162,7 +162,8 @@ fr.figure_tabs(
 ```
 
 S'ajoutent au droit de douane les **prélèvements communautaires** assis sur la valeur CAF, dont les
-taux sont fixés par le TEC et les textes des Douanes ivoiriennes [@cidouanes2017tec] :
+taux en vigueur sont rappelés par les circulaires des Douanes ivoiriennes de 2017 et de 2023
+[@cidouanes2017tec; @cidouanes2023tec] :
 
 ```{python}
 #| output: asis
@@ -180,7 +181,14 @@ Markdown("\n".join(lignes))
 
 Avant 2015, la Côte d'Ivoire appliquait le tarif extérieur commun de l'**UEMOA**, à quatre bandes
 (0 %, 5 %, 10 %, 20 %). Le TEC CEDEAO y a ajouté une cinquième bande à 35 % (catégorie 4), instituée
-par l'Acte additionnel A/SA.1/06/09 du 22 juin 2009 [@cicedeao2006tec]. Le prélèvement communautaire de solidarité de l'UEMOA était de 1 % à l'entrée en vigueur du TEC CEDEAO en 2015 ; il a été ramené à 0,8 %, complété par le prélèvement de 0,2 % de l'Union africaine [@cidouanes2017tec].
+par l'Acte additionnel A/SA.1/06/09 du 22 juin 2009 [@cicedeao2006tec]. 
+À l'entrée en vigueur du TEC CEDEAO, le 1er janvier 2015, la redevance statistique est de 1 %, le
+prélèvement communautaire de la CEDEAO de 0,5 % et le prélèvement communautaire de solidarité de
+l'UEMOA de **1 %**, maintenu à titre transitoire sur les produits importés hors UEMOA
+[@cidouanes2014tec]. Les circulaires n° 1883 du 12 décembre 2017 et n° 2258 du 31 juillet 2023
+attestent ensuite un PCS de **0,8 %**, complété par le prélèvement de **0,2 %** de l'Union
+africaine [@cidouanes2017tec; @cidouanes2023tec]. Le texte qui a opéré ce passage, et sa date,
+restent à établir.
 
 ### Continuités et ruptures
 

@@ -144,7 +144,7 @@
         ]
       },
       "jurisdiction": "Côte d'Ivoire",
-      "URL": "https://www.douanes.ci/node/40613"
+      "URL": "https://www.douanes.ci/sites/default/files/base_documentaire/3786.pdf"
     },
     {
       "id": "cicedeao2006tec",
@@ -246,6 +246,220 @@
         ]
       },
       "URL": "https://www.agenceecofin.com/economie/1203-74730-cote-d-ivoire-le-pib-a-bondi-de-38-suite-a-une-revision-de-la-methodologie-de-calcul"
+    },
+    {
+      "id": "cidouanes2014tec",
+      "type": "legislation",
+      "author": [
+        {
+          "literal": "Direction générale des douanes"
+        }
+      ],
+      "title": "Circulaire n° 1687/MPMB/DGD du 29 décembre 2014 : entrée en vigueur du tarif extérieur commun de la CEDEAO au 1er janvier 2015 (RST 1 %, PCC 0,5 %, PCS 1 % à titre transitoire)",
+      "issued": {
+        "date-parts": [
+          [
+            2014,
+            12,
+            29
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://www.douanes.ci/sites/default/files/tec/circulaires/2488.pdf"
+    },
+    {
+      "id": "cidouanes2023tec",
+      "type": "legislation",
+      "author": [
+        {
+          "literal": "Direction générale des douanes"
+        }
+      ],
+      "title": "Circulaire n° 2258/MBPE/DGD du 31 juillet 2023 : application du tarif extérieur commun de la CEDEAO (version 2022 du Système harmonisé ; taux RS 1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %)",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            7,
+            31
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://www.douanes.ci/sites/default/files/base_documentaire/c_2258.pdf"
+    },
+    {
+      "id": "ci2011af2012",
+      "type": "legislation",
+      "title": "Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 portant Budget de l'État pour l'année 2012",
+      "issued": {
+        "date-parts": [
+          [
+            2011,
+            12,
+            28
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf"
+    },
+    {
+      "id": "ci2016af2017",
+      "type": "legislation",
+      "title": "Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 portant Budget de l'État pour l'année 2017",
+      "issued": {
+        "date-parts": [
+          [
+            2016,
+            12,
+            8
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf"
+    },
+    {
+      "id": "ci2018af2019",
+      "type": "legislation",
+      "title": "Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 portant Budget de l'État pour l'année 2019",
+      "issued": {
+        "date-parts": [
+          [
+            2018,
+            12,
+            28
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf"
+    },
+    {
+      "id": "ci2023af2024",
+      "type": "legislation",
+      "title": "Annexe fiscale à la loi de finances n° 2023-1000 du 18 décembre 2023 portant Budget de l'État pour l'année 2024",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            12,
+            18
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://www.dgbf.ci/wp-content/uploads/2024/03/ANNEXE-1-ANNEXE-FISCALE.pdf"
+    },
+    {
+      "id": "cigouv2015ccm",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Gouvernement de Côte d'Ivoire"
+        }
+      ],
+      "title": "Communiqué du Conseil des ministres du mercredi 22 avril 2015",
+      "issued": {
+        "date-parts": [
+          [
+            2015,
+            4,
+            22
+          ]
+        ]
+      },
+      "publisher": "Gouvernement de Côte d'Ivoire",
+      "URL": "https://www.gouv.ci/uploads/publications/1429777206CCM_220415_Vf.pdf"
+    },
+    {
+      "id": "dgi2020baremeenregistrement",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Direction générale des impôts"
+        }
+      ],
+      "title": "Barème de coûts en matière d'enregistrement (actes ou opérations)",
+      "issued": {
+        "date-parts": [
+          [
+            2020,
+            5,
+            15
+          ]
+        ]
+      },
+      "publisher": "DGI, République de Côte d'Ivoire",
+      "URL": "https://www.dgi.gouv.ci/assets/documents/muation%20immobiliere/Bareme_couts_matiere_enregistrement_actes.pdf"
+    },
+    {
+      "id": "dgi2022doctrine",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Direction générale des impôts"
+        }
+      ],
+      "title": "Doctrine fiscale 2022",
+      "issued": {
+        "date-parts": [
+          [
+            2022
+          ]
+        ]
+      },
+      "publisher": "DGI, République de Côte d'Ivoire",
+      "URL": "https://dgi.gouv.ci/assets/documents/pdf/DOCTRINE_FISCALE_2022.pdf"
+    },
+    {
+      "id": "dgi2024systemefiscal",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Direction générale des impôts"
+        }
+      ],
+      "title": "Le système fiscal ivoirien",
+      "issued": {
+        "date-parts": [
+          [
+            2024
+          ]
+        ]
+      },
+      "publisher": "DGI, République de Côte d'Ivoire",
+      "URL": "https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf"
+    },
+    {
+      "id": "cicgi2026",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Direction générale des impôts"
+        }
+      ],
+      "title": "Code général des impôts, édition 2026 (version en ligne), Livre des droits d'enregistrement",
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "publisher": "DGI, République de Côte d'Ivoire",
+      "URL": "https://dgi.cgici.com/V2026/page-177.html",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            3
+          ]
+        ]
+      }
     }
   ]
 }

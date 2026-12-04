@@ -33,7 +33,7 @@ Jusqu'aux revenus de 2023, les salaires ivoiriens supportaient **trois
 [impôts cédulaires](#g-impot-cedulaire) distincts**, codifiés au Code général des impôts : l'impôt
 sur salaire (IS), la contribution nationale (CN) et l'[impôt général sur le revenu](#g-igr) (IGR).
 L'IGR était calculé sur un système de parts, le [quotient familial](#g-quotient-familial), et la
-base salariale bénéficiait d'un abattement général de 20 % [@dgi2024doctrineits]. Cette architecture
+base salariale bénéficiait d'un abattement général de 20 % [@dgi2024doctrineits, p. 5]. Cette architecture
 cédulaire est l'héritière du modèle français, introduit dans l'empire colonial — la Côte d'Ivoire
 relevant alors de l'Afrique occidentale française.
 
@@ -118,13 +118,15 @@ Markdown("\n".join(lignes))
 ## Ce que la réforme a changé
 
 La réforme de 2024 ne s'est pas limitée à fusionner les trois cédules. Elle a aussi
-[@dgi2024doctrineits] :
+[@dgi2024doctrineits, p. 1 et 5] :
 
 - **supprimé l'abattement général de 20 %** qui réduisait la base salariale ;
 - **supprimé le [quotient familial](#g-quotient-familial)** de l'IGR, remplacé par une
   [réduction d'impôt pour charges de famille](#g-ricf) imputée sur l'impôt brut ;
-- porté à **320 000 FCFA** la fraction exonérée des **pensions et rentes viagères**, selon la note
-  de la Direction générale des impôts n° 00026 du 3 janvier 2024 [@dgi2024doctrineits].
+- **relevé de 300 000 à 320 000 FCFA** la fraction exonérée des **pensions et rentes viagères**
+  (et non un seuil propre aux bas salaires), selon la note de service de la Direction générale des
+  impôts n° 00026 du 3 janvier 2024 [@dgi2024doctrineits, p. 1 et 3] ; la même note rappelle
+  la réduction de 75 % de l'impôt des retraités de plus de 70 ans [@dgi2024doctrineits, p. 3].
 
 ## Le rendement
 
@@ -136,8 +138,7 @@ présenté dans l'[annexe comptes nationaux](_annexe_comptes_nation.html).
 ::: {.callout-note title="Rendement à reconstituer"}
 La ligne « Impôts directs » est **nulle** (0,000) dans le TOFE détaillé de la BCEAO (base EDEN)
 pour 2018-2022 : le rendement propre de l'ITS n'y est pas isolable [@bceaoeden]. Il reste **à
-reconstituer** depuis une autre source (annuaires DGI, lois de règlement), portée au backlog du
-dépôt.
+reconstituer** depuis une autre source (annuaires DGI, lois de règlement).
 :::
 
 ## Continuités et ruptures

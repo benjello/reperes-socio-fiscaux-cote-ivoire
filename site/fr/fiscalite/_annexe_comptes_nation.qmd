@@ -43,7 +43,7 @@ fr.register_provenance(
 fr.figure_tabs(
     fig, df_pib, "pib-nominal", slug="pib-nominal", nominal=False,
     caption="PIB nominal de la Côte d'Ivoire (base 2015), en milliards de FCFA",
-    note_lecture="Série EDEN capturée puis mise en cache ; exprimée en base 2015.",
+    note_lecture="Extraction datée de la base EDEN (BCEAO) ; série exprimée en base 2015.",
     generated="{{< meta date >}}")
 ```
 
@@ -182,13 +182,12 @@ vaut qu'**à l'intérieur d'une base** : un [changement de base](_glossaire.html
 le dénominateur et donc le niveau du ratio — voir ci-dessus les bases successives du PIB ivoirien.
 :::
 
-## Ce qui manque {.unnumbered}
+## Limites des séries {.unnumbered}
 
-- **Désagrégation de l'agrégat « Recettes fiscales »** par impôt (IR, TVA, autres impôts
-  indirects), source à l'appui, pour une structure des recettes complète. Les rendements propres de
-  l'ITS et de la TVA ne sont pas isolables dans le TOFE BCEAO EDEN 2018-2022 (voir les encarts
-  « Le rendement » des chapitres concernés) ; ils restent à reconstituer depuis une autre source
-  (annuaires DGI/DGD, lois de règlement).
+- **Agrégat « Recettes fiscales » non désagrégé** : les rendements propres de l'ITS et de la TVA
+  (et des autres impôts indirects) ne sont pas isolables dans le TOFE BCEAO EDEN 2018-2022 (voir
+  les encarts « Le rendement » des chapitres concernés) ; la structure des recettes par impôt
+  demanderait une autre source (annuaires DGI/DGD, lois de règlement).
 
 ## Base documentaire {.unnumbered}
 

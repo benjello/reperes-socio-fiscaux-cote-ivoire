@@ -17,7 +17,8 @@
 - **Fiscalité coloniale (AOF)** : capitation et cédules des années 1930-1940 ; textes précis à
   reconstituer dans les JO de l'AOF et de la colonie de Côte d'Ivoire.
 - **Détail du RICF** (barème de réduction pour charges de famille) et des seuils (fraction exonérée
-  portée à 320 000 FCFA) : à sourcer article par article sur l'ordonnance 2023-719 et la doctrine
+  portée à 320 000 FCFA, qui est celle des pensions et rentes viagères : sourcée sur la note DGI
+  00026 le 2026-12-03) : à sourcer article par article sur l'ordonnance 2023-719 et la doctrine
   DGI (les PDF n'ont pas été ouverts en entier, seulement les synthèses).
 - **Revenus non salariaux** (BIC, fonciers, etc.) : hors périmètre de cette première page.
 
@@ -92,7 +93,8 @@ Détail : `docs/notes/corpus-textes-gratuits.md`. Corpus `~/projets/jo-cote-ivoi
 officiels gratuits : DGBF, budget.gouv.ci, Trésor, DGI, Douanes, CNPS, SGG), connecteur
 `reperes_cote_ivoire.jo_corpus`, manifeste `corpus.yml`. Dispositifs ITS, TVA, douane revus
 (citations dans `sources/citations-jo.yml`). Reports :
-- **Chapitres à corriger (qmd non touchés)** : `_impot_revenu.qmd` l. 126 — le relèvement
+- ~~**Chapitres à corriger**~~ — FAIT (voir « Remise en ordre des chapitres » ci-dessous) :
+  `_impot_revenu.qmd` l. 126 — le relèvement
   300 000 → 320 000 F porte sur la fraction exonérée des pensions et rentes viagères (note DGI
   n° 00026, p. 1 et 3), pas sur « les plus bas salaires » ; `_impots_indirects.qmd` l. 154-172 —
   en 2015 le PCS est à 1 % (circ. 1687), les taux PCS 0,8 % + PUA 0,2 % sont attestés par les
@@ -115,14 +117,15 @@ Fait : `dispositifs/cotisations-sociales.yml`, `dispositifs/smig.yml`, `data/smi
 corpus (2012-04, 2012-05, 2013-03, 2020-04, 2021-03), OCR complet de 5 scans.
 
 Reports :
-- Manifeste : l'entrée `decret-2013-791` (clé 2013-02) contient le décret 2013-711 (fichier SGG
-  interverti) ; à requalifier ou retirer lors d'un nettoyage du cache (le vrai décret = 2013-03).
+- ~~Manifeste : l'entrée `decret-2013-791` (clé 2013-02) contient le décret 2013-711 (fichier SGG
+  interverti) ; à requalifier ou retirer lors d'un nettoyage du cache (le vrai décret = 2013-03).~~ — fait
+  (2026-12-04 : requalifiée, voir « Finitions » en fin de fichier).
 - Décret n° 2022-986 (SMIG 75 000) : réessayer `dcf.ci` (injoignable le 2026-12-03).
 - JO (abonnés) : taux retraite CNPS avant 2012 et sa répartition, plafond retraite 2 700 000 FCFA
   (texte et date), décret SMIG 36 607 FCFA et SMIG antérieurs, texte officiel de l'ordonnance
   2012-03 (seule une copie ressaisie est libre), textes CGRAE d'avant 2012 (6 % / 12 %, `annonce`).
 - Non traités : CMU (CNAM), SMAG, SMIG horaire, minima catégoriels.
-- `docs/notes/corpus-textes-gratuits.md` compte encore 35 textes (40 désormais).
+- ~~`docs/notes/corpus-textes-gratuits.md` compte encore 35 textes~~ — fait (49, 2026-12-03).
 
 ## Dépouillement prestations familiales / enregistrement / impôt foncier (2026-12-03)
 
@@ -132,7 +135,7 @@ Fait : `dispositifs/prestations-familiales.yml` (5 étapes), `dispositifs/droits
 2017-03, 2018-02, 2020-05, 2022-03, 2022-04, 2024-05 ; corpus : 47 fascicules).
 
 Reports :
-- Aucune page `site/` ni golden pour ces trois dispositifs (non demandé) ; à ouvrir si besoin.
+- Aucune page `site/` ni golden pour ces trois dispositifs (non demandé) ; à ouvrir si besoin. — droits d'enregistrement : FAIT (chapitre pilote, 2026-12-04, voir plus bas).
 - JO / textes non libres : décrets de montants PF avant 2015 et date d'effet des montants
   prénatales / maternité / foyer ; décret n° 2017-486 ; ordonnances 2013-280, 2014-163, 2015-206
   (dates exactes 10 → 7 → 6 → 4 %, aujourd'hui `annonce`) ; AF 2014 art. 9-11 (taux fonciers
@@ -140,11 +143,11 @@ Reports :
 - À réconcilier : seuil art. 754 (10 M selon DGI vs 0 selon CGI 2026) ; « 3 % si vendeur non BIC »
   (barème DGI 2020) ; plus-value art. 762 (15 % vs 17 % × 20 %, relire AF 2025 art. 37) ;
   AF 2026 13 % vs 0,5 % sur la valeur marchande ; numérotation art. 28/29 de l'AF 2025.
-- Erreur DGI à signaler dans les pages : « Système fiscal ivoirien » 2024 p. 60 (échanges 4 % / 10 %,
-  périmés depuis l'AF 2019 : 3 % / 2 %).
+- ~~Erreur DGI à signaler dans les pages : « Système fiscal ivoirien » 2024 p. 60 (échanges 4 % / 10 %,
+  périmés depuis l'AF 2019 : 3 % / 2 %)~~ — déjà signalée (NB du dispositif, rendu).
 - Le CGI HTML (dgi.cgici.com/V2026) n'est pas archivé dans le corpus : envisager une capture datée
   des pages 40-43 et 177 si on veut le citer avec `verifier`.
-- `sources/textes-officiels.yml` : l'en-tête annonce toujours « 35 textes » (47 désormais).
+- ~~`sources/textes-officiels.yml` : l'en-tête annonce toujours « 35 textes »~~ — fait (49).
 
 ## Dépouillement retraites / droits d'accises (2026-12-03)
 
@@ -162,6 +165,131 @@ Reports :
   à remonter au socle (détection à l'indexation, ou OCR forcé de ces deux fichiers).
 - Divergences à suivre : base minimale tabac AF 2025 (40 000 F dans le PDF DGBF vs 20 000 F au CGI) ;
   brochure DGI 2025 (solidarité 2 % au lieu de 6 %) ; brochure 2024 (tarifs TSU périmés).
-- Coquille de la loi 99-477 art. 150 (« minimum » pour « maximum ») à signaler dans les pages.
-- Pas de `site/` ni golden pour ces deux dispositifs (non demandé) ; `docs/notes/corpus-textes-gratuits.md`
-  et l'en-tête du manifeste ne comptent pas les 49 textes.
+- ~~Coquille de la loi 99-477 art. 150 à signaler dans les pages~~ — déjà fait : signalée (« sic »)
+  dans `dispositifs/retraites.yml`, rendue dans le chapitre « salariés du secteur privé ».
+- ~~Pas de `site/` ni golden~~ (chapitres ouverts depuis) ; ~~compte de 49 textes~~ — fait (cf. ci-dessous).
+
+## Remise en ordre des chapitres et du décompte du corpus (2026-12-03)
+
+Constat : le commit 7b939e1 avait déjà appliqué l'essentiel des corrections (pensions 320 000,
+PCS 1 % en 2015, Deloitte retiré de tous les qmd) sans mettre ce backlog à jour. Complété et
+revérifié sur les PDF du corpus (OCR tesseract + image) :
+- `site/fr/fiscalite/_impot_revenu.qmd` : « relevé de 300 000 à 320 000 FCFA » la fraction exonérée
+  des pensions et rentes viagères, note DGI 00026 avec pages (p. 1 et 3 ; abattement de 20 %
+  supprimé : p. 5) ; réduction de 75 % pour les retraités de plus de 70 ans (p. 3).
+- `site/fr/fiscalite/_impots_indirects.qmd` : 2015 = RST 1 %, PCC 0,5 %, PCS 1 % transitoire
+  (circ. 1687, nouvelle réf. `cidouanes2014tec`) ; PCS 0,8 % + PUA 0,2 % attestés par les circ. 1883
+  et 2258 (nouvelle réf. `cidouanes2023tec`) ; ajoutées à `site/fr/fiscalite/references.json`.
+- `sources/citations-jo.yml` : qmd ajoutés aux `fichiers` des quatre citations ; p. 5 de la note 00026.
+- Décompte : 49 textes (49 entrées du manifeste, 49 PDF, cache : 35 `indexe`, 13 `indexe_ocr`,
+  1 `indexe_sommaire`) dans `sources/textes-officiels.yml`, `corpus-textes-gratuits.md`, `corpus-jo.md`.
+- Erreur DGI « Système fiscal ivoirien » 2024 p. 60 : déjà signalée (NB) dans
+  `dispositifs/droits-enregistrement.yml`, rendue dans le chapitre droits d'enregistrement.
+- Build : `socle-structurer`, `socle-assembler --optimiser`, golden recapturé (inchangé : il ne
+  suit pas le texte courant), `socle-recette` OK, `socle-deployer verifier --rendu` OK, pytest 5/5.
+
+Reports :
+- Texte (et date) qui a fait passer le PCS de 1 % à 0,8 % + PUA 0,2 % : non trouvé dans le corpus
+  (la circ. 1883 dit déjà « demeurent en vigueur ») ; le chapitre le dit « à établir ».
+- ~~Réf. `cidouanes2017tec` de `references.json` pointe `douanes.ci/node/40613`, la citation JO
+  le PDF `base_documentaire/3786.pdf` : à harmoniser.~~ — fait (2026-12-04).
+- `deloitte2024ci` reste dans `references.json` : conservé (2026-12-04), car encore référencé par
+  `glossaire.yml` (entrées `its` et `ricf`, champ `references`) ; à remplacer là par une source
+  primaire (note DGI 00026) avant de le retirer des quatre `references.json`.
+- `socle-recette` échoue (tiers unpkg, site_libs dupliqués) si l'on assemble sans `--optimiser` :
+  toujours suivre la commande du workflow.
+- Le golden ne détecte pas une correction de texte courant (contenu identique après réécriture) :
+  limite à noter côté socle.
+
+## Finitions (2026-12-04)
+
+Fait :
+- `sources/citations-jo.yml` : champ `cherche` (phrase de l'objet, p. 1) sur les circulaires 1883
+  (« CEDEAO basé sur la version 2017 du Système Harmonisé ») et 2258 (« … version 2022 … ») : les deux
+  numéros sont illisibles à l'OCR (tampons « N° _* © 8 3 7SEPMBPE », « N° _? 2 5 8 #8PE »). `verifier`
+  (socle local, `uv run --with-editable ../socle-socio-fiscal`, mode constat) : les deux `retrouve`,
+  p. 1, correspondance `cherche`. Constat dans `sources/citations-jo.constat.yml` (fichier engendré,
+  nouveau ; `--appliquer` non utilisé).
+- `cidouanes2017tec` : URL = PDF archivé au corpus (`base_documentaire/3786.pdf`, cf. `provenance.csv`)
+  dans les quatre `site/fr/*/references.json` ; `url_page` node/40613 conservée au manifeste.
+- Manifeste : `decret-2013-791` requalifié en `decret-2013-711` (titre, date 2013-10-18, champ `note`),
+  même rang (clé cote_ivoire-2013-02 inchangée, aucun fichier supprimé) ; titre de
+  `decret-2013-791-sgg` et note de la citation SMIG mis à jour.
+
+Reports :
+- Le dépôt doit tirer la version du socle qui gère `cherche` / `.constat.yml` (sinon `verifier` du
+  socle épinglé ignore `cherche`) ; décider si `citations-jo.constat.yml` est versionné ou ignoré.
+- Constat (65 citations) : 39 `retrouve`, 20 `sans_reference` (fiches CNPS, brochures DGI,
+  communiqués) et 6 `absent_corpus` (ordonnance 2012-03 ×2, arrêté 2020-065, AF 2017 art. 3, AF 2018
+  note, AF 2023 art. 4) :
+  ajouter des `cherche` ou les textes au corpus.
+- Le rendu (`references.json` modifié) n'a pas été relancé ici (build fait par un autre agent).
+- `docs/notes/depouillement-cnps-smig.md` cite encore l'ancien id `decret-2013-791` (note historique).
+
+## Retiré des pages publiées (2026-12-04, garde-fou anti-jargon du socle)
+« Ce qui manque » de `site/fr/fiscalite/_annexe_comptes_nation.qmd` → « Limites des séries » ;
+renvois « portée au backlog du dépôt » retirés de `_impot_revenu.qmd` et `_impots_indirects.qmd` ;
+« en cache » reformulé (`index.qmd`, `fiscalite/index.qmd`, note de lecture PIB) ; « voir
+cotisations-sociales.yml » → « voir le volume Cotisations sociales » (`dispositifs/retraites.yml`).
+Reports :
+- désagréger l'agrégat « Recettes fiscales » par impôt (ITS, TVA, autres indirects) depuis une
+  autre source (annuaires DGI/DGD, lois de règlement) → structure des recettes complète ;
+- reconstituer le rendement propre de l'ITS (ligne « Impôts directs » nulle dans le TOFE EDEN
+  2018-2022) et de la TVA (aucune ligne TVA isolée).
+
+## Chapitre pilote droits d'enregistrement (2026-12-04)
+
+Fait : fiche de plan `docs/notes/fiscalite-droits-enregistrement-plan.md` (architecte) ;
+`site/fr/fiscalite/_droits_enregistrement.qmd` réécrit selon `rediger-un-chapitre.md` du socle
+(~100 → ~7 150 mots de source ; cinq ruptures : 2012 crédit-bail, 2013-2015 droit de vente
+10 → 4 %, 2016 droits sociaux, 2017 successions, 2024 cessions hors notaire ; blocs
+`.chronologie-repliable` avec colonne « Portée ») ; 9 clés ajoutées à `site/fr/fiscalite/references.json`
+(`ci2011af2012`, `ci2016af2017`, `ci2018af2019`, `ci2023af2024`, `cigouv2015ccm`,
+`dgi2020baremeenregistrement`, `dgi2022doctrine`, `dgi2024systemefiscal`, `cicgi2026`) ; 4 entrées
+de glossaire (`droits-enregistrement`, `droit-mutation`, `droit-fixe`, `credit-bail`) ; golden
+recapturé (seul ce chapitre change). Les quatre réconciliations ouvertes (art. 754, « 3 % vendeur
+non BIC », art. 762, DGI 2024 p. 60) sont dites dans le texte comme divergences de sources ; elles
+restent ouvertes ci-dessous. La divergence AF 2026 13 % / 0,5 % relève de la taxe foncière (domicile
+unique) : non traitée dans ce chapitre.
+
+Reports (documentaliste) — ancres `<!-- RECHERCHE … -->` du chapitre :
+- Ordonnances n° 2013-280 (24-4-2013), 2014-163 (2-4-2014), 2015-206 (24-3-2015), 2015-771 : texte,
+  taux fixé par chacune, date d'effet (JO abonnés ; SGG ne les publie pas ; communiqués CCM du
+  24-4-2013 et du 22-4-2015 sans taux) ; source d'époque disant l'objectif (l'objectif « Doing
+  Business » n'est connu que par un communiqué non lu → non publié).
+- Art. 754 : régime des capitaux < 10 M (ord. n° 2013-281 ; AF 2013 art. 14) ; « 3 % si vendeur non
+  soumis aux BIC » (barème DGI 2020) : quel texte ? ; AF 2025 art. 37 (art. 762) à relire, et date de
+  création du prélèvement sur plus-value (section sans tableau replié faute d'évolution).
+- Mise en place : texte fondateur et régime colonial (enregistrement en AOF) ; date du droit fixe de
+  18 000 F ; barème des successions d'avant 2017 ; tarif de l'art. 754 avant 2013 ; AF 2016 art. 12.
+- Contexte de chaque réforme dans les sources de l'époque (CCM, FMI, presse) : rien d'écrit au-delà
+  des exposés des motifs.
+- Rendement : relever les lignes « 716 Droits de timbre et d'enregistrement » / « 7162 Droits
+  d'enregistrement » des lois de finances au corpus (LF 2012 : 126,3 Md
+  prévus contre 82,8 ; LDFI 2014 : 66,0 Md, avec une ligne 71623 café-cacao ; LF 2024 : 215,1 Md dont 7162 =
+  173,1 Md) — chiffres repérés, non vérifiés ni publiés ; compléter par lois de règlement / DGI ;
+  puis figure budgétaire, part du PIB base 2015.
+- Population couverte : nombre d'actes enregistrés par catégorie (statistiques DGI).
+- Indice des prix à la consommation (INS / ANStat) pour les montants en FCFA constants (droit fixe,
+  abattement successoral, seuils du barème) : aucun indice dans le dépôt (TODO dans le chapitre).
+
+Reports (bibliographe / dépôt) :
+- `dgi2024impotstaxes` : la clé dit 2024, le document à l'URL est l'édition 2025 (Word du
+  04-06-2025) et n'a pas de date → citations rendues « Direction générale des impôts, p. 70 »,
+  ambiguës à côté des autres publications DGI. Décider d'une date et l'appliquer dans les quatre
+  `references.json`.
+- Les annexes fiscales (`type: legislation`, sans auteur) se rendent par leur titre complet dans
+  l'appel de citation : lourd ; envisager un auteur institutionnel ou un titre court.
+- `dispositifs/droits-enregistrement.yml` : champs `article` en « p. 75 du PDF » (règle 13 : « p. 75 »),
+  repris tels quels dans la « Base législative » engendrée ; la base liste aussi la transcription
+  notariale non officielle de l'ord. 2014-163. À corriger par le documentaliste.
+- `uv run pytest` prend un pytest hors environnement (ModuleNotFoundError) ; la commande qui passe :
+  `uv run --extra site --with-editable ../socle-socio-fiscal --with pytest python -m pytest` (5 tests).
+
+Besoins socle (à remonter, non modifié ici) :
+- `socle.dispositif` : un champ `portee` (rupture / étape de… / ajustement) par étape, et un rendu
+  « registre replié » (texte, article, page, portée) qui remplace la table manuelle ; `chronologie_md`
+  n'a ni colonne Portée ni classement.
+- `base_legislative_md` : normaliser « p. N du PDF » → « p. N » ou le signaler en recette.
+- `socle-recette` : contrôle des TODO/RECHERCHE oubliés visibles et des clés de glossaire `#g-` sans
+  entrée.

@@ -67,7 +67,7 @@
    ]
   },
   "fr/fiscalite/_annexe_comptes_nation.html": {
-   "empreinte": "37e28df2c87dda3387cd0aa7d59fceddb99a38d0",
+   "empreinte": "9e84c05248e6a0a5e32d5d319b85773ade708e07",
    "figures": 3,
    "n_cellules": 73,
    "titres": [
@@ -77,7 +77,7 @@
     "A.2 Les bases successives",
     "A.3 Les recettes de l’État rapportées au PIB",
     "Recettes totales et dons (majorant)",
-    "Ce qui manque",
+    "Limites des séries",
     "Base documentaire"
    ]
   },
@@ -93,18 +93,32 @@
    ]
   },
   "fr/fiscalite/_droits_enregistrement.html": {
-   "empreinte": "40ec9d13846f6e1b8c338779f29cec470969d24f",
+   "empreinte": "2ec461b2f12d8522af1c090d346ccedf1e5d444a",
    "figures": 0,
-   "n_cellules": 27,
+   "n_cellules": 358,
    "titres": [
     "Table des matières",
     "3 Les droits d’enregistrement",
-    "3.1 Continuités et ruptures",
+    "3.1 En bref",
+    "3.2 La mise en place",
+    "3.3 Comment se calcule le droit",
+    "3.4 Les grandes réformes",
+    "3.4.1 2013-2015 : le droit de vente ramené de 10 % à 4 %",
+    "3.4.2 2019 : les échanges alignés sur les ventes",
+    "3.4.3 2024 : les cessions de terrains hors notaire entrent dans l’impôt",
+    "3.5 L’état du droit au 1 er janvier 2026",
+    "3.5.1 Où les sources divergent",
+    "3.6 Les régimes particuliers",
+    "3.6.1 Le crédit-bail immobilier",
+    "3.6.2 Les actes de sociétés : constitution et cessions de droits sociaux",
+    "3.6.3 Les successions et les donations",
+    "3.6.4 Le prélèvement sur les plus-values immobilières",
+    "3.7 Ce que rapportent les droits d’enregistrement",
     "Base législative"
    ]
   },
   "fr/fiscalite/_glossaire.html": {
-   "empreinte": "2dbcb2c922a0b89291a822a695b2f3db9859faac",
+   "empreinte": "a9a14de6524ac65ca9897db19161458c2f0e421c",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
@@ -112,6 +126,10 @@
     "Glossaire",
     "Année de base",
     "Changement de base",
+    "Crédit-bail immobilier",
+    "Droit de mutation",
+    "Droit fixe d’enregistrement",
+    "Droits d’enregistrement",
     "Impôt cédulaire",
     "Impôt général sur le revenu (IGR)",
     "Impôt sur les traitements, salaires, pensions et rentes viagères (ITS)",
@@ -215,7 +233,7 @@
    ]
   },
   "fr/retraites/_retraites_agents_publics.html": {
-   "empreinte": "f430abe60d1d0cc43e3ab8a6fe064c869a507b12",
+   "empreinte": "0b18f41b8c14d88e6dd88c50739b40e3200bca40",
    "figures": 0,
    "n_cellules": 12,
    "titres": [

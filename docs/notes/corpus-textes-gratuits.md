@@ -5,11 +5,12 @@ mieux avec le gratuit ». On a donc constitué un corpus de **textes** officiels
 décrets, annexes fiscales, circulaires, notes DGI, documents CNPS) publiés gratuitement par des
 **institutions ivoiriennes**, indexé avec le moteur générique `socle.corpus`.
 
-- Manifeste des textes : `sources/textes-officiels.yml` (35 textes, champs id, titre, nature,
+- Manifeste des textes : `sources/textes-officiels.yml` (49 textes au 2026-12-03 après les
+  dépouillements thématiques ; 35 au premier repérage ; champs id, titre, nature,
   date, annee, url_pdf, url_page, source).
 - Connecteur : `src/reperes_cote_ivoire/jo_corpus.py` (lit le manifeste, aucune requête réseau ;
   numéro = rang du texte dans son année). Manifeste moteur : `corpus.yml`.
-- Destination : `~/projets/jo-cote-ivoire` (hors git) — 35 PDF, 86 Mo, `corpus_cache.db`,
+- Destination : `~/projets/jo-cote-ivoire` (hors git) — 49 PDF, 92 Mio, `corpus_cache.db`,
   `provenance.csv`, `ocr/`.
 - Politesse : ~60 requêtes au total (repérage + HEAD + GET), 3 s entre requêtes, User-Agent du
   socle. Pas d'aspiration : seuls les textes fiscaux et sociaux utiles.
@@ -43,7 +44,13 @@ Repéré mais non retenu : DGI ebooks « Flip PDF » (annexes fiscales 2025-2026
 
 ## Bilan de l'indexation
 
-35 textes : 23 `indexe` (couche texte native), 7 `indexe_ocr` (OCR complet), 5
+**État recompté (cache `corpus_cache.db`, 2026-12-03)** : 49 textes — 35 `indexe`, 13
+`indexe_ocr`, 1 `indexe_sommaire` (note DGI 053). Les 14 textes ajoutés après le premier repérage
+sont décrits dans `depouillement-cnps-smig.md`, `depouillement-pf-enregistrement-foncier.md` et
+`depouillement-retraites-accises.md` ; le tableau des organismes ci-dessus décrit le premier
+repérage seulement.
+
+Premier repérage, 35 textes : 23 `indexe` (couche texte native), 7 `indexe_ocr` (OCR complet), 5
 `indexe_sommaire` (OCR des 2 premières pages : loi 99-477, CGRAE 2012-303/365, ordonnance
 2019-636, note DGI 053). Interventions manuelles sur le cache, à connaître :
 

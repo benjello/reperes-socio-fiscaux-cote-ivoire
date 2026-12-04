@@ -1,0 +1,26 @@
+{
+ "_annexe_comptes_nation.qmd": {
+  "data/seriescache/ci-pib-nominal.csv": "d9172f2ee001159e00557046d1fdd9f3e4890aa9",
+  "data/seriescache/ci-recettes-fiscales.csv": "329528c7dc562cca90cf3967de8c1a405b6a573d",
+  "data/seriescache/ci-tofe-recettes.csv": "98073c0d0126102f1f4f7faaf2caf3818df63c47",
+  "dispositifs/pib.yml": "39a116e2af143f73a0f10ed1170086aa7f0c1b28"
+ },
+ "_droits_accises.qmd": {
+  "dispositifs/droits-accises.yml": "639803b594444193d15fde50e8ba53186b850c28"
+ },
+ "_droits_enregistrement.qmd": {
+  "dispositifs/droits-enregistrement.yml": "be2fe6a91442b044d610ec38ffaf27b91b7e0c0e"
+ },
+ "_impot_revenu.qmd": {
+  "dispositifs/impot-revenu.yml": "c82164e5cb51478030187b44f233347c2feb663b"
+ },
+ "_impots_indirects.qmd": {
+  "data/seriescache/ci-commerce-exterieur.csv": "d2b2e5130c9d8737b47c50689ccbb8dd921756b7",
+  "data/seriescache/ci-recettes-fiscales.csv": "329528c7dc562cca90cf3967de8c1a405b6a573d",
+  "dispositifs/droits-douane.yml": "8988e819139e47dc26a460c1fae960cbf0f0b92d",
+  "dispositifs/tva.yml": "0e8d31e5b5406df62a5a50a1506142762c45d104"
+ },
+ "_taxe_fonciere.qmd": {
+  "dispositifs/taxe-fonciere.yml": "e84dd6f6a2c5a78f000557eedd969ba7e83fa177"
+ }
+}

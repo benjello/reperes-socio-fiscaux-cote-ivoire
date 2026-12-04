@@ -10,7 +10,7 @@ traitements et salaires (ITS), issu de la réforme de 2024 qui a fusionné trois
 cédulaires, et son héritage. Les [impôts indirects](_impots_indirects.html) suivent, avec la taxe sur
 la valeur ajoutée et les droits de douane encadrés par le tarif extérieur commun de la CEDEAO.
 Chaque chapitre indique, dans un encart « Le rendement », le rattachement du dispositif au Tableau
-des opérations financières de l'État et son rendement quand une série est en cache. Une
+des opérations financières de l'État et son rendement quand une série chiffrée est disponible. Une
 [annexe comptes nationaux](_annexe_comptes_nation.html) replace ces recettes dans le cadre
 macro-économique — pression fiscale et produit intérieur brut avec ses bases successives — et un
 [glossaire](_glossaire.html) réunit les notions employées.

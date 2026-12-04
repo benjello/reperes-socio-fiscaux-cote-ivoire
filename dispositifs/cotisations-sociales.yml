@@ -10,6 +10,7 @@ titre: Cotisations sociales (CNPS — salariés et indépendants ; CGRAE — age
 etapes:
   # ------------------------------------------------------------------ CNPS, salariés du privé
   - periode: CNPS — avant 1999
+    regime: salariés du secteur privé
     nature: >
       Code de prévoyance sociale antérieur à la loi n° 99-477 (régime géré par la CNPS : prestations
       familiales, accidents du travail, retraite). Taux, plafonds et textes successifs non disponibles
@@ -19,6 +20,7 @@ etapes:
       - titre: Code de prévoyance sociale antérieur à 1999 et décrets de taux (JO, non libre d'accès)
 
   - periode: CNPS — 1999-2011
+    regime: salariés du secteur privé
     nature: >
       La loi n° 99-477 du 2 août 1999 refond le Code de prévoyance sociale (trois branches gérées par
       la CNPS). Prestations familiales : 5,75 % des rémunérations mensuelles soumises à cotisation,
@@ -42,6 +44,7 @@ etapes:
         url: https://www.gouv.ci/uploads/publications/1372331568CCM_11_01_2012.pdf
 
   - periode: CNPS — 2012
+    regime: salariés du secteur privé
     nature: >
       Réforme de la branche retraite (déficitaire depuis 2004) : l'ordonnance n° 2012-03 du 11 janvier
       2012 réécrit l'art. 22 du Code. Le taux de cotisation retraite est fixé à 14 % des salaires
@@ -60,6 +63,7 @@ etapes:
         url: https://www.gouv.ci/uploads/publications/1372331568CCM_11_01_2012.pdf
 
   - periode: CNPS — 2013-2022
+    regime: salariés du secteur privé
     nature: >
       Taux en vigueur : prestations familiales 5 % et assurance maternité 0,75 % (5,75 % au total),
       accidents du travail 2 % à 5 %, tous à la charge de l'employeur ; retraite 14 %, dont 7,7 %
@@ -85,6 +89,7 @@ etapes:
         url: https://www.cnps.ci/wp-content/uploads/2020/08/Recouvrement.pdf
 
   - periode: CNPS — à partir de 2023
+    regime: salariés du secteur privé
     nature: >
       Conséquence de la revalorisation du SMIG à 75 000 FCFA (décret n° 2022-986 du 21 décembre
       2022), à compter du 1er janvier 2023 : salaire mensuel plancher de cotisation (toutes branches)
@@ -100,6 +105,7 @@ etapes:
 
   # ------------------------------------------------------------------ CNPS, travailleurs indépendants
   - periode: CNPS — travailleurs indépendants, à partir de 2020
+    regime: non-salariés et régimes universels
     nature: >
       L'ordonnance n° 2019-636 du 17 juillet 2019 institue le régime social des travailleurs
       indépendants (RSTI : maladie, accident, maternité, vieillesse) et une retraite complémentaire
@@ -128,6 +134,7 @@ etapes:
 
   # ------------------------------------------------------------------ CGRAE, agents de l'État
   - periode: CGRAE — jusqu'en 2011
+    regime: agents publics
     nature: >
       Pensions des fonctionnaires : cotisation de 18 % du traitement indiciaire, dont 6 % retenus sur
       le fonctionnaire et 12 % de part patronale de l'État, « aux lendemains de l'indépendance jusqu'à
@@ -139,6 +146,7 @@ etapes:
         url: https://www.fonctionpublique.gouv.ci/index.php/front-page/navigator/viewpage/_alaune/223
 
   - periode: CGRAE — à partir de 2012
+    regime: agents publics
     nature: >
       L'ordonnance n° 2012-303 du 4 avril 2012 (en vigueur le 1er janvier 2012) réorganise les régimes
       de pensions gérés par la CGRAE et renvoie au décret la retenue sur traitement indiciaire et la

@@ -12,8 +12,10 @@
 # année déjà sondée (le cache corpus_cache.db est indexé par (année, numéro)) : ajouter en fin.
 #
 # Champs : id, titre, nature, date (signature du texte, ou édition du document), annee (année de
-# rangement, = année de signature), url_pdf, url_page, source (organisme émetteur / diffuseur).
-# Repérage du 2026-12-03 (requêtes espacées de 3 s, User-Agent du socle). 35 textes.
+# rangement, = année de signature), url_pdf, url_page, source (organisme émetteur / diffuseur),
+# note (facultatif : constat sur le contenu du fichier).
+# Repérage du 2026-12-03 (requêtes espacées de 3 s, User-Agent du socle). 35 textes au premier
+# repérage, 49 après les dépouillements thématiques du même jour (recompté : 49 entrées `- id:`).
 # Bilan et trous : docs/notes/corpus-textes-gratuits.md.
 
 textes:
@@ -80,16 +82,19 @@ textes:
     url_pdf: https://www.dgbf.ci/wp-content/uploads/2022/03/LDFI_2014.pdf
     url_page: https://www.dgbf.ci/loi-de-finances-initiale/
     source: DGBF
-  # ATTENTION (2026-12-03) : le PDF SGG ci-dessous contient le décret n° 2013-711 (téléphone au
-  # volant), pas le décret SMIG ; le décret 2013-791 est l'entrée decret-2013-791-sgg (fin de fichier).
-  - id: decret-2013-791
-    titre: Décret n° 2013-791 du 20 novembre 2013 portant revalorisation du salaire minimum interprofessionnel garanti (SMIG)
+  # Requalifiée le 2026-12-03 (ex-id `decret-2013-791`, clé cote_ivoire-2013-02) : le SGG a interverti
+  # deux fichiers ; celui nommé « Decret_N_2013_791 » contient le décret n° 2013-711 (téléphone au
+  # volant), hors sujet pour les repères mais conservé (le rang 2013-02 ne doit pas bouger). Le décret
+  # SMIG n° 2013-791 est l'entrée decret-2013-791-sgg (clé cote_ivoire-2013-03, fin de fichier).
+  - id: decret-2013-711
+    titre: Décret n° 2013-711 du 18 octobre 2013 portant interdiction de l'usage du téléphone portable et de tout autre moyen de communication en situation de conduite automobile (fichier SGG nommé par erreur « Decret_N_2013_791 » ; hors sujet, conservé pour la stabilité des clés)
     nature: décret
-    date: "2013-11-20"
+    date: "2013-10-18"
     annee: 2013
     url_pdf: https://web.sgg.gouv.ci/uploads/publications/1399281886Decret_N_2013_791_du_20_novembre_2013%20.pdf
     url_page: https://web.sgg.gouv.ci/publications/sous-categorie/2
     source: SGG
+    note: Contenu constaté le 2026-12-03 (couche texte, p. 1 « Décret n° 2013-711 du 18 octobre 2013 »). Ne pas citer comme décret SMIG.
 
   # --- 2014 -------------------------------------------------------------------------------
   - id: lf-2015
@@ -349,7 +354,7 @@ textes:
     url_page: https://www.gouv.ci/
     source: Portail officiel du Gouvernement (gouv.ci)
   - id: decret-2013-791-sgg
-    titre: Décret n° 2013-791 du 20 novembre 2013 portant revalorisation du SMIG (fichier SGG nommé par erreur « Decret_N_2013_711 » ; l'entrée decret-2013-791 ci-dessus pointe en fait vers le décret n° 2013-711)
+    titre: Décret n° 2013-791 du 20 novembre 2013 portant revalorisation du SMIG (fichier SGG nommé par erreur « Decret_N_2013_711 » ; l'entrée decret-2013-711 ci-dessus, ex-decret-2013-791, contient le décret n° 2013-711)
     nature: décret
     date: "2013-11-20"
     annee: 2013

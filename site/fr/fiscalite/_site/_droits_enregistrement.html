@@ -20,7 +20,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -69,6 +88,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -175,7 +223,27 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Table des matières</h2>
    
   <ul>
-  <li><a href="#continuités-et-ruptures" id="toc-continuités-et-ruptures" class="nav-link active" data-scroll-target="#continuités-et-ruptures"><span class="header-section-number">3.1</span> Continuités et ruptures</a></li>
+  <li><a href="#sec-enr-en-bref" id="toc-sec-enr-en-bref" class="nav-link active" data-scroll-target="#sec-enr-en-bref"><span class="header-section-number">3.1</span> En bref</a></li>
+  <li><a href="#sec-enr-mise-en-place" id="toc-sec-enr-mise-en-place" class="nav-link" data-scroll-target="#sec-enr-mise-en-place"><span class="header-section-number">3.2</span> La mise en place</a></li>
+  <li><a href="#sec-enr-calcul" id="toc-sec-enr-calcul" class="nav-link" data-scroll-target="#sec-enr-calcul"><span class="header-section-number">3.3</span> Comment se calcule le droit</a></li>
+  <li><a href="#sec-enr-reformes" id="toc-sec-enr-reformes" class="nav-link" data-scroll-target="#sec-enr-reformes"><span class="header-section-number">3.4</span> Les grandes réformes</a>
+  <ul>
+  <li><a href="#sec-enr-reforme-2013" id="toc-sec-enr-reforme-2013" class="nav-link" data-scroll-target="#sec-enr-reforme-2013"><span class="header-section-number">3.4.1</span> 2013-2015 : le droit de vente ramené de 10 % à 4 %</a></li>
+  <li><a href="#sec-enr-reforme-2019" id="toc-sec-enr-reforme-2019" class="nav-link" data-scroll-target="#sec-enr-reforme-2019"><span class="header-section-number">3.4.2</span> 2019 : les échanges alignés sur les ventes</a></li>
+  <li><a href="#sec-enr-reforme-2024" id="toc-sec-enr-reforme-2024" class="nav-link" data-scroll-target="#sec-enr-reforme-2024"><span class="header-section-number">3.4.3</span> 2024 : les cessions de terrains hors notaire entrent dans l’impôt</a></li>
+  </ul></li>
+  <li><a href="#sec-enr-etat-du-droit" id="toc-sec-enr-etat-du-droit" class="nav-link" data-scroll-target="#sec-enr-etat-du-droit"><span class="header-section-number">3.5</span> L’état du droit au 1<sup>er</sup> janvier 2026</a>
+  <ul>
+  <li><a href="#sec-enr-divergences" id="toc-sec-enr-divergences" class="nav-link" data-scroll-target="#sec-enr-divergences"><span class="header-section-number">3.5.1</span> Où les sources divergent</a></li>
+  </ul></li>
+  <li><a href="#sec-enr-dispositifs" id="toc-sec-enr-dispositifs" class="nav-link" data-scroll-target="#sec-enr-dispositifs"><span class="header-section-number">3.6</span> Les régimes particuliers</a>
+  <ul>
+  <li><a href="#sec-enr-credit-bail" id="toc-sec-enr-credit-bail" class="nav-link" data-scroll-target="#sec-enr-credit-bail"><span class="header-section-number">3.6.1</span> Le crédit-bail immobilier</a></li>
+  <li><a href="#sec-enr-societes" id="toc-sec-enr-societes" class="nav-link" data-scroll-target="#sec-enr-societes"><span class="header-section-number">3.6.2</span> Les actes de sociétés : constitution et cessions de droits sociaux</a></li>
+  <li><a href="#sec-enr-successions" id="toc-sec-enr-successions" class="nav-link" data-scroll-target="#sec-enr-successions"><span class="header-section-number">3.6.3</span> Les successions et les donations</a></li>
+  <li><a href="#sec-enr-plus-value" id="toc-sec-enr-plus-value" class="nav-link" data-scroll-target="#sec-enr-plus-value"><span class="header-section-number">3.6.4</span> Le prélèvement sur les plus-values immobilières</a></li>
+  </ul></li>
+  <li><a href="#sec-enr-rendement" id="toc-sec-enr-rendement" class="nav-link" data-scroll-target="#sec-enr-rendement"><span class="header-section-number">3.7</span> Ce que rapportent les droits d’enregistrement</a></li>
   <li><a href="#base-législative" id="toc-base-législative" class="nav-link" data-scroll-target="#base-législative">Base législative</a></li>
   </ul>
 </nav>
@@ -202,61 +270,960 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Les <strong>droits d’enregistrement</strong> frappent les actes et mutations : ventes d’immeubles, baux, actes de sociétés. Leurs taux sont rattachés aux textes qui les fixent.</p>
-<section id="continuités-et-ruptures" class="level2" data-number="3.1">
-<h2 data-number="3.1" class="anchored" data-anchor-id="continuités-et-ruptures"><span class="header-section-number">3.1</span> Continuités et ruptures</h2>
-<p>Les étapes sont datées et rattachées à leur texte ; celles qui n’ont pas pu être établies sur le texte même sont signalées comme restant à reconstituer.</p>
+<section id="sec-enr-en-bref" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="sec-enr-en-bref"><span class="header-section-number">3.1</span> En bref</h2>
+<p>Les <a href="_glossaire.html#g-droits-enregistrement">droits d’enregistrement</a> sont l’impôt que l’État perçoit lorsqu’un acte ou une opération passe à la formalité de l’enregistrement : la vente ou l’échange d’un immeuble, un bail, la cession d’un fonds de commerce, la constitution d’une société ou la cession de ses parts, une succession ou une donation. Ils sont dus par les parties à l’acte — l’acquéreur, le preneur, le cédant ou l’héritier selon l’opération — et sont codifiés au Livre des droits d’enregistrement du Code général des impôts <span class="citation" data-cites="cicgi2026">(<a href="#ref-cicgi2026" role="doc-biblioref">Direction générale des impôts 2026</a>)</span>. Selon la nature de l’acte, le droit est un pourcentage d’une base (le prix, la valeur, les loyers, la part recueillie), un barème progressif ou un montant forfaitaire.</p>
+<p>Depuis 2012, l’État a abaissé l’essentiel de ce tarif. Le droit de vente des immeubles, le plus lourd et celui sur lequel tous les autres se règlent, passe de 10 % à 4 % entre 2013 et 2015 ; les échanges d’immeubles sont alignés sur lui en 2019 ; le barème des successions, dont le taux pouvait atteindre 45 %, est ramené à une fourchette de 1 % à 12 % en 2017. Le tableau suivant résume ces trajectoires (<a href="#tbl-enr-trajectoires" class="quarto-xref">tableau&nbsp;<span>3.1</span></a>).</p>
+<div id="tbl-enr-trajectoires" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-enr-trajectoires-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tableau&nbsp;3.1&nbsp;— Les principaux tarifs des droits d’enregistrement, avant 2012 et au 1<sup>er</sup> janvier 2026
+</figcaption>
+<div aria-describedby="tbl-enr-trajectoires-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
 <thead>
 <tr class="header">
-<th>Période</th>
-<th>Régime</th>
-<th>Texte(s)</th>
+<th>Acte</th>
+<th>Avant les réformes</th>
+<th>Au 1<sup>er</sup> janvier 2026</th>
+<th>Réforme</th>
+<th>Section</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Vente d’immeubles</td>
+<td>10 % du prix</td>
+<td>4 %</td>
+<td>2013-2015</td>
+<td><a href="#sec-enr-reforme-2013" class="quarto-xref"><span>Section 3.4.1</span></a></td>
+</tr>
+<tr class="even">
+<td>Échange d’immeubles, sans retour / avec retour</td>
+<td>6 % / 5 %</td>
+<td>3 % / 2 %</td>
+<td>2019</td>
+<td><a href="#sec-enr-reforme-2019" class="quarto-xref"><span>Section 3.4.2</span></a></td>
+</tr>
+<tr class="odd">
+<td>Acquisition par un crédit-bailleur / levée d’option par le preneur</td>
+<td>10 % / 10 %</td>
+<td>2 % / 1 %</td>
+<td>2012, 2015</td>
+<td><a href="#sec-enr-credit-bail" class="quarto-xref"><span>Section 3.6.1</span></a></td>
+</tr>
+<tr class="even">
+<td>Bail d’immeuble à durée limitée / à vie ou illimitée</td>
+<td>2,5 % / 10 %</td>
+<td>2,5 % / 10 %</td>
+<td>—</td>
+<td><a href="#sec-enr-calcul" class="quarto-xref"><span>Section 3.3</span></a></td>
+</tr>
+<tr class="odd">
+<td>Cession de fonds de commerce</td>
+<td>10 %</td>
+<td>10 %</td>
+<td>—</td>
+<td><a href="#sec-enr-calcul" class="quarto-xref"><span>Section 3.3</span></a></td>
+</tr>
+<tr class="even">
+<td>Cession de parts ou d’actions de sociétés</td>
+<td>droit fixe</td>
+<td>1 %</td>
+<td>2016</td>
+<td><a href="#sec-enr-societes" class="quarto-xref"><span>Section 3.6.2</span></a></td>
+</tr>
+<tr class="odd">
+<td>Successions, ligne directe</td>
+<td>barème pouvant atteindre 45 % (tous liens de parenté)</td>
+<td>1 % à 5 %</td>
+<td>2017</td>
+<td><a href="#sec-enr-successions" class="quarto-xref"><span>Section 3.6.3</span></a></td>
+</tr>
+<tr class="even">
+<td>Droit fixe (ventes de meubles, actes non tarifés autrement)</td>
+<td>18 000 F (tarif attesté de 2020 à 2023)</td>
+<td>25 000 F</td>
+<td>2024</td>
+<td><a href="#sec-enr-reforme-2024" class="quarto-xref"><span>Section 3.4.3</span></a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Note de lecture : « avant les réformes » désigne le tarif antérieur à 2012, sauf pour le droit fixe (tarif en vigueur jusqu’en 2023). Taux en pourcentage de la base de l’acte (prix, valeur ou loyers) ; montants en francs CFA courants. Les sources de chaque ligne sont données dans les sections indiquées.</p>
+<!-- TODO (documentaliste) : droit fixe et abattement successoral en francs CFA constants — aucun indice des prix à la consommation n'est encore réuni dans le dépôt (règle 9) ; la date d'entrée du droit fixe de 18 000 F n'est pas établie. -->
+<ul>
+<li><strong>Un impôt sur les transactions, centré sur l’immeuble.</strong> Le droit de vente des immeubles est le tarif de référence : en 2012 le crédit-bail se définit par rapport à lui, en 2019 l’échange lui est aligné, en 2024 les cessions de terrains conclues sans notaire y sont soumises.</li>
+<li><strong>Une baisse continue des taux depuis 2012</strong>, que les lois justifient par la charge qui pèse sur les opérations (crédit-bail en 2012, successions en 2017) et par l’égalité entre opérations (échanges en 2019, cessions hors notaire en 2024) (<a href="#sec-enr-reformes" class="quarto-xref"><span>Section 3.4</span></a>).</li>
+<li><strong>Une extension du champ en 2024</strong> : les cessions de terrains hors notaire, jusque-là sans droit payé, entrent dans l’impôt, et leur enregistrement devient la condition de l’accès au titre foncier (<a href="#sec-enr-reforme-2024" class="quarto-xref"><span>Section 3.4.3</span></a>).</li>
+</ul>
+<p>Plusieurs prélèvements voisins ont leur domicile ailleurs (<a href="#tbl-enr-voisinage" class="quarto-xref">tableau&nbsp;<span>3.2</span></a>).</p>
+<div id="tbl-enr-voisinage" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-enr-voisinage-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tableau&nbsp;3.2&nbsp;— Sujets voisins et chapitre où ils sont traités
+</figcaption>
+<div aria-describedby="tbl-enr-voisinage-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Sujet voisin</th>
+<th>Où le lire</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Impôt foncier sur les propriétés bâties et non bâties, y compris la réforme de la valeur marchande (2024-2026)</td>
+<td>chapitre sur la taxe foncière (<a href="_taxe_fonciere.html" class="quarto-xref"><span>Chapitre 4</span></a>)</td>
+</tr>
+<tr class="even">
+<td>Impôt sur le revenu des valeurs mobilières, impôt sur les bénéfices</td>
+<td>non traités dans ce volume</td>
+</tr>
+<tr class="odd">
+<td>Taxe de publicité foncière (inscription au Livre foncier)</td>
+<td>ce chapitre, pour sa seule baisse de 2024 (<a href="#sec-enr-reforme-2024" class="quarto-xref"><span>Section 3.4.3</span></a>)</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="sec-enr-mise-en-place" class="level2" data-number="3.2">
+<h2 data-number="3.2" class="anchored" data-anchor-id="sec-enr-mise-en-place"><span class="header-section-number">3.2</span> La mise en place</h2>
+<p>Avant 2012, les droits d’enregistrement de la Côte d’Ivoire forment un tarif lourd, codifié au Code général des impôts, que l’on connaît par ce que les lois de 2012 à 2024 disent du régime qu’elles modifient.</p>
+<!-- TODO (documentaliste) : texte fondateur des droits d'enregistrement en Côte d'Ivoire et régime de la période coloniale (enregistrement en Afrique occidentale française) ; aucun texte de cette période n'est identifié dans le matériau : la mise en place reste à écrire (plan, question 2). -->
+<p>Ce tarif repose sur un droit de mutation proportionnel de 10 % sur l’acquisition d’un immeuble et sur un droit de bail de 2,5 %, que rappelle l’exposé des motifs de l’annexe fiscale pour 2012 <span class="citation" data-cites="ci2011af2012">(<a href="#ref-ci2011af2012" role="doc-biblioref">Annexe fiscale à l’ordonnance n° 2011-480 du 28 décembre 2011 portant Budget de l’État pour l’année 2012</a>, art. 21, p.&nbsp;75)</span>. Les baux à vie ou à durée illimitée et les cessions de fonds de commerce sont taxés à 10 % ; les notes d’historique du code rattachent ces deux taux à la loi n° 91-270 du 29 avril 1991 <span class="citation" data-cites="cicgi2026">(<a href="#ref-cicgi2026" role="doc-biblioref">Direction générale des impôts 2026</a>, art. 715 et 721)</span>. L’échange d’immeubles paie 6 % sur la valeur d’une des parts, et 5 % sur la moindre portion lorsque l’un des échangistes verse une soulte, appelée « retour » <span class="citation" data-cites="ci2018af2019">(<a href="#ref-ci2018af2019" role="doc-biblioref">Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 portant Budget de l’État pour l’année 2019</a>, art. 4, p.&nbsp;30)</span>. La constitution des sociétés supporte un tarif dégressif selon le capital <span class="citation" data-cites="cicgi2026">(<a href="#ref-cicgi2026" role="doc-biblioref">Direction générale des impôts 2026</a>, art. 754)</span> ; les cessions de parts sociales, un droit fixe <span class="citation" data-cites="ci2016af2017">(<a href="#ref-ci2016af2017" role="doc-biblioref">Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 portant Budget de l’État pour l’année 2017</a>, art. 6, p.&nbsp;34)</span>. Les successions sont soumises à un barème progressif dont les taux, selon l’exposé de 2017, « dans certains cas, peuvent atteindre 45 % », après un abattement de 20 000 000 F <span class="citation" data-cites="ci2016af2017">(<a href="#ref-ci2016af2017" role="doc-biblioref">Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 portant Budget de l’État pour l’année 2017</a>, art. 3, p.&nbsp;26)</span>.</p>
+<ul>
+<li><strong>Le centre de gravité est l’immeuble</strong> : vente, bail de longue durée, fonds de commerce sont tous au même taux de 10 %.</li>
+<li><strong>Les opérations d’entreprise ne sont pas distinguées</strong> : en 2012 encore, une acquisition financée par crédit-bail paie deux fois le droit de vente (<a href="#sec-enr-credit-bail" class="quarto-xref"><span>Section 3.6.1</span></a>).</li>
+<li><strong>Les successions sont lourdement taxées</strong>, avec un abattement unique que la loi de 2017 jugera « pas significatif ».</li>
+</ul>
+<div class="chronologie-repliable" data-titre="Tarifs des droits d'enregistrement avant 2012 : ce que les textes ultérieurs en disent">
+<div id="tbl-enr-avant-2012" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-enr-avant-2012-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tableau&nbsp;3.3&nbsp;— Les tarifs antérieurs à 2012, tels que les rappellent les textes de 2012 à 2024
+</figcaption>
+<div aria-describedby="tbl-enr-avant-2012-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Acte</th>
+<th>Tarif</th>
+<th>Portée</th>
+<th>Source qui l’atteste</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span id="r-enr-1991"></span>Bail à vie ou à durée illimitée ; cession de fonds de commerce</td>
+<td>10 %</td>
+<td>état d’origine connu (loi n° 91-270 du 29 avril 1991)</td>
+<td>notes d’historique du code <span class="citation" data-cites="cicgi2026">(<a href="#ref-cicgi2026" role="doc-biblioref">Direction générale des impôts 2026</a>, art. 715 et 721)</span></td>
+</tr>
+<tr class="even">
+<td>Vente d’immeubles</td>
+<td>10 %</td>
+<td>état d’origine connu</td>
+<td>exposé des motifs de 2012 <span class="citation" data-cites="ci2011af2012">(<a href="#ref-ci2011af2012" role="doc-biblioref">Annexe fiscale à l’ordonnance n° 2011-480 du 28 décembre 2011 portant Budget de l’État pour l’année 2012</a>, art. 21, p.&nbsp;75)</span></td>
+</tr>
+<tr class="odd">
+<td>Bail d’immeuble à durée limitée</td>
+<td>2,5 %</td>
+<td>état d’origine connu</td>
+<td>même exposé <span class="citation" data-cites="ci2011af2012">(<a href="#ref-ci2011af2012" role="doc-biblioref">Annexe fiscale à l’ordonnance n° 2011-480 du 28 décembre 2011 portant Budget de l’État pour l’année 2012</a>, art. 21, p.&nbsp;75)</span></td>
+</tr>
+<tr class="even">
+<td>Échange d’immeubles, sans retour / avec retour</td>
+<td>6 % / 5 %</td>
+<td>état d’origine connu</td>
+<td>exposé des motifs de 2019 <span class="citation" data-cites="ci2018af2019">(<a href="#ref-ci2018af2019" role="doc-biblioref">Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 portant Budget de l’État pour l’année 2019</a>, art. 4, p.&nbsp;30)</span></td>
+</tr>
+<tr class="odd">
+<td>Formation de sociétés</td>
+<td>tarif dégressif selon le capital</td>
+<td>état d’origine connu ; modifié en 2013</td>
+<td>notes d’historique du code <span class="citation" data-cites="cicgi2026">(<a href="#ref-cicgi2026" role="doc-biblioref">Direction générale des impôts 2026</a>, art. 754)</span></td>
+</tr>
+<tr class="even">
+<td>Cession de droits sociaux</td>
+<td>droit fixe</td>
+<td>état d’origine connu</td>
+<td>exposé des motifs de 2017 <span class="citation" data-cites="ci2016af2017">(<a href="#ref-ci2016af2017" role="doc-biblioref">Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 portant Budget de l’État pour l’année 2017</a>, art. 6, p.&nbsp;34)</span></td>
+</tr>
+<tr class="odd">
+<td>Successions</td>
+<td>barème progressif « pouvant atteindre 45 % » ; abattement de 20 000 000 F</td>
+<td>état d’origine connu</td>
+<td>exposé des motifs de 2017 <span class="citation" data-cites="ci2016af2017">(<a href="#ref-ci2016af2017" role="doc-biblioref">Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 portant Budget de l’État pour l’année 2017</a>, art. 3, p.&nbsp;26)</span></td>
+</tr>
+<tr class="even">
+<td>Droit fixe (meubles, actes divers)</td>
+<td>18 000 F, « resté inchangé depuis plusieurs années » en 2023</td>
+<td>état d’origine connu</td>
+<td>exposé des motifs de 2024 <span class="citation" data-cites="ci2023af2024">(<a href="#ref-ci2023af2024" role="doc-biblioref">Annexe fiscale à la loi de finances n° 2023-1000 du 18 décembre 2023 portant Budget de l’État pour l’année 2024</a>, art. 2, p.&nbsp;25)</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</div>
+<!-- TODO (documentaliste) : barème détaillé des successions avant 2017, tarif dégressif de l'art. 754 avant 2013 et dates d'effet antérieures à 2012 (annexes fiscales antérieures à 2012). -->
+</section>
+<section id="sec-enr-calcul" class="level2" data-number="3.3">
+<h2 data-number="3.3" class="anchored" data-anchor-id="sec-enr-calcul"><span class="header-section-number">3.3</span> Comment se calcule le droit</h2>
+<p>Le droit d’enregistrement se liquide en quatre temps : on qualifie l’acte, on en fixe la base, on applique le tarif de sa catégorie, puis on désigne celui qui paie et le délai.</p>
+<ol type="1">
+<li><strong>Qualifier l’acte.</strong> La <a href="_glossaire.html#g-droit-mutation">mutation</a> est à titre onéreux quand elle se fait moyennant un prix — vente, échange, bail — et à titre gratuit quand elle se fait sans contrepartie — succession, donation <span class="citation" data-cites="dgi2024impotstaxes">(<a href="#ref-dgi2024impotstaxes" role="doc-biblioref">Direction générale des impôts, p. 70</a>)</span>. Les actes de sociétés (constitution, augmentation de capital, prorogation, cession de parts) forment une troisième famille <span class="citation" data-cites="cicgi2026">(<a href="#ref-cicgi2026" role="doc-biblioref">Direction générale des impôts 2026</a>, art. 754 et 764 bis)</span>.</li>
+<li><strong>Fixer la base.</strong> Pour une vente d’immeuble, la base est le prix de cession (art. 760) ; pour un bail, le montant des loyers (art. 713 et 715) ; pour un échange, la valeur d’une des parts, ou la moindre portion en cas de retour (art. 720) ; pour une constitution de société, le capital (art. 754) ; pour une succession, la part nette recueillie par chaque ayant droit, diminuée de l’abattement qui lui revient (art. 735 et 737) <span class="citation" data-cites="cicgi2026">(<a href="#ref-cicgi2026" role="doc-biblioref">Direction générale des impôts 2026</a>)</span>.</li>
+<li><strong>Appliquer le tarif.</strong> Le droit est proportionnel (un taux unique appliqué à la base), progressif par fractions (successions, constitution de sociétés) ou fixe : le <a href="_glossaire.html#g-droit-fixe">droit fixe</a>, indépendant de la valeur, frappe notamment les ventes et les baux de meubles et les actes que la loi ne tarife pas autrement <span class="citation" data-cites="dgi2024impotstaxes">(<a href="#ref-dgi2024impotstaxes" role="doc-biblioref">Direction générale des impôts, p. 70</a> et 75-76)</span>.</li>
+<li><strong>Désigner le redevable et le délai.</strong> Le droit sur une cession de terrain hors notaire est à la charge de l’acquéreur depuis 2024 <span class="citation" data-cites="ci2023af2024">(<a href="#ref-ci2023af2024" role="doc-biblioref">Annexe fiscale à la loi de finances n° 2023-1000 du 18 décembre 2023 portant Budget de l’État pour l’année 2024</a>, art. 2, p.&nbsp;27)</span> ; celui sur une cession de droits sociaux, à la charge du cédant depuis 2017 (<a href="#sec-enr-societes" class="quarto-xref"><span>Section 3.6.2</span></a>). Les actes des notaires sont enregistrés dans le mois, les testaments dans les trois mois du décès <span class="citation" data-cites="dgi2024impotstaxes">(<a href="#ref-dgi2024impotstaxes" role="doc-biblioref">Direction générale des impôts, p. 66</a>)</span>.</li>
+</ol>
+<p>Pour un droit proportionnel, notons <span class="math inline">\(B\)</span> la base de l’acte et <span class="math inline">\(t\)</span> le taux de sa catégorie ; le droit <span class="math inline">\(D\)</span> vaut :</p>
+<p><span class="math display">\[D = t \times B\]</span></p>
+<p>Pour un droit de succession, notons <span class="math inline">\(P_i\)</span> la part nette recueillie par l’ayant droit <span class="math inline">\(i\)</span>, <span class="math inline">\(A_i\)</span> l’abattement qui s’applique à sa part, <span class="math inline">\(s_0 = 0 &lt; s_1 &lt; \dots &lt; s_K\)</span> les bornes des fractions du barème de son lien de parenté et <span class="math inline">\(t_k\)</span> le taux de la fraction <span class="math inline">\(k\)</span>. La part taxable est <span class="math inline">\(Q_i = \max(P_i - A_i,\, 0)\)</span> et le droit :</p>
+<p><span class="math display">\[D_i = \sum_{k=1}^{K} t_k \, \max\big(0,\ \min(Q_i, s_k) - s_{k-1}\big)\]</span></p>
+<p>Les valeurs sont datées : <span class="math inline">\(t = 4\,\%\)</span> pour la vente d’immeubles depuis 2015 (<a href="#sec-enr-reforme-2013" class="quarto-xref"><span>Section 3.4.1</span></a>) ; <span class="math inline">\(A_i = 100\,000\,000\)</span> F pour un enfant, un ascendant, le conjoint survivant, un frère ou une sœur depuis 2017 (<a href="#sec-enr-successions" class="quarto-xref"><span>Section 3.6.3</span></a>).</p>
+<div id="tbl-enr-calcul" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-enr-calcul-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tableau&nbsp;3.4&nbsp;— Le calcul par catégorie d’acte, au 1<sup>er</sup> janvier 2026
+</figcaption>
+<div aria-describedby="tbl-enr-calcul-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Acte</th>
+<th>Article du code</th>
+<th>Base</th>
+<th>Tarif</th>
+<th>Redevable désigné par le texte</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Vente d’immeubles</td>
+<td>760</td>
+<td>prix de cession</td>
+<td>4 %</td>
+<td>acquéreur (cessions de terrains hors notaire)</td>
+</tr>
+<tr class="even">
+<td>Échange d’immeubles</td>
+<td>720</td>
+<td>valeur d’une part ; moindre portion en cas de retour</td>
+<td>3 % ; 2 %</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>Bail d’immeuble à durée limitée</td>
+<td>713</td>
+<td>loyers</td>
+<td>2,5 % (1,5 % en crédit-bail)</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>Bail à vie ou à durée illimitée</td>
+<td>715</td>
+<td>loyers</td>
+<td>10 %</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>Cession de fonds de commerce</td>
+<td>721</td>
+<td>prix</td>
+<td>10 %</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>Vente et bail de meubles</td>
+<td>765, 703</td>
+<td>—</td>
+<td>25 000 F</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>Constitution ou augmentation de capital de société</td>
+<td>754</td>
+<td>capital</td>
+<td>0,3 % puis 0,1 % au-delà de 5 milliards</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>Cession de droits sociaux</td>
+<td>764 bis</td>
+<td>prix de cession</td>
+<td>1 %</td>
+<td>cédant</td>
+</tr>
+<tr class="odd">
+<td>Succession, donation</td>
+<td>735, 737</td>
+<td>part nette de chaque ayant droit, après abattement</td>
+<td>barème de 1 % à 12 %</td>
+<td>ayant droit</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Note de lecture : un tiret signifie que le matériau réuni ne désigne pas le redevable. Sources : Code général des impôts, édition 2026 <span class="citation" data-cites="cicgi2026">(<a href="#ref-cicgi2026" role="doc-biblioref">Direction générale des impôts 2026</a>)</span> ; Direction générale des impôts, <em>Impôts et taxes en Côte d’Ivoire</em> <span class="citation" data-cites="dgi2024impotstaxes">(<a href="#ref-dgi2024impotstaxes" role="doc-biblioref">Direction générale des impôts, p. 66</a> et 70-78)</span>. Le seuil du taux de 0,3 % fait l’objet d’une divergence de sources (<a href="#sec-enr-divergences" class="quarto-xref"><span>Section 3.5.1</span></a>).</p>
+<ul>
+<li><strong>La valeur de l’acte commande presque tout</strong> : hors droit fixe, le produit de l’impôt suit le prix des immeubles et le volume des transactions.</li>
+<li><strong>Un droit de succession par part</strong>, et non sur l’actif global : chaque héritier paie selon son lien de parenté et sa part, après son propre abattement.</li>
+<li><strong>L’enregistrement est aussi une condition d’accès au titre foncier</strong> : depuis 2024, il conditionne l’arrêté de concession définitive et l’inscription au Livre foncier pour les terrains cédés hors notaire (<a href="#sec-enr-reforme-2024" class="quarto-xref"><span>Section 3.4.3</span></a>).</li>
+</ul>
+</section>
+<section id="sec-enr-reformes" class="level2" data-number="3.4">
+<h2 data-number="3.4" class="anchored" data-anchor-id="sec-enr-reformes"><span class="header-section-number">3.4</span> Les grandes réformes</h2>
+<p>De 2012 à 2024, l’État modifie les droits d’enregistrement par cinq réformes, toutes portées par l’annexe fiscale de la loi de finances ou par ordonnance ; le tableau suivant les résume (<a href="#tbl-enr-reformes" class="quarto-xref">tableau&nbsp;<span>3.5</span></a>). Deux touchent le cœur de l’impôt — la baisse du droit de vente (2013-2015) et l’entrée des cessions hors notaire (2024) ; trois font naître ou refondent un régime particulier.</p>
+<div id="tbl-enr-reformes" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-enr-reformes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tableau&nbsp;3.5&nbsp;— Les cinq grandes réformes des droits d’enregistrement, 2012-2024
+</figcaption>
+<div aria-describedby="tbl-enr-reformes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Réforme</th>
+<th>Ce que la loi cherche, dans ses mots</th>
+<th>Avant → après</th>
+<th>Section</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>2012</strong> — crédit-bail immobilier</td>
+<td>« rendre le crédit-bail pleinement profitable à ces entreprises »</td>
+<td>droit de vente 10 % payé deux fois → 5 % (crédit-bailleur) et 1 % (levée d’option) ; bail 2,5 % → 1,5 %</td>
+<td><a href="#sec-enr-credit-bail" class="quarto-xref"><span>Section 3.6.1</span></a></td>
+</tr>
+<tr class="even">
+<td><strong>2013-2015</strong> — droit de vente des immeubles</td>
+<td>« réduction du droit de mutation en matière immobilière » (intitulé de l’ordonnance de 2014)</td>
+<td>10 % → 7 % → 6 % → 4 %</td>
+<td><a href="#sec-enr-reforme-2013" class="quarto-xref"><span>Section 3.4.1</span></a></td>
+</tr>
+<tr class="odd">
+<td><strong>2016</strong> — cessions de droits sociaux</td>
+<td>droit proportionnel « en lieu et place du droit fixe »</td>
+<td>droit fixe → 1 % du prix</td>
+<td><a href="#sec-enr-societes" class="quarto-xref"><span>Section 3.6.2</span></a></td>
+</tr>
+<tr class="even">
+<td><strong>2017</strong> — successions et donations</td>
+<td>le régime « ne favorise pas la liquidation des successions »</td>
+<td>barème pouvant atteindre 45 %, abattement de 20 M F → 1 % à 12 %, abattement de 100 M F</td>
+<td><a href="#sec-enr-successions" class="quarto-xref"><span>Section 3.6.3</span></a></td>
+</tr>
+<tr class="odd">
+<td><strong>2024</strong> — cessions de terrains hors notaire</td>
+<td>« assurer une égalité de traitement quelle que soit la procédure de cession, et […] fiscaliser toutes les opérations de cessions de terrains »</td>
+<td>hors champ de fait → 4 % à la charge de l’acquéreur</td>
+<td><a href="#sec-enr-reforme-2024" class="quarto-xref"><span>Section 3.4.3</span></a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Note de lecture : « ce que la loi cherche » cite l’exposé des motifs de l’annexe fiscale, ou l’intitulé du texte lorsque l’exposé n’est pas disponible. Sources dans chaque section.</p>
+<!-- TODO (documentaliste) : contexte de chaque réforme dans les mots des sources de l'époque (communiqués du Conseil des ministres, rapports du FMI, presse économique) : aucune source de contexte n'est réunie, seuls les exposés des motifs le sont ; rien n'est écrit au-delà de ce que disent les lois. -->
+<p><strong>2012 : le crédit-bail immobilier.</strong> La première réforme de la période ne touche pas le tarif général : elle soustrait au droit de vente de 10 % les acquisitions financées par <a href="_glossaire.html#g-credit-bail">crédit-bail</a>, jusque-là taxées deux fois, à l’achat par l’établissement puis à la levée d’option par l’entreprise. Le régime est décrit avec les autres régimes particuliers (<a href="#sec-enr-credit-bail" class="quarto-xref"><span>Section 3.6.1</span></a>).</p>
+<section id="sec-enr-reforme-2013" class="level3" data-number="3.4.1">
+<h3 data-number="3.4.1" class="anchored" data-anchor-id="sec-enr-reforme-2013"><span class="header-section-number">3.4.1</span> 2013-2015 : le droit de vente ramené de 10 % à 4 %</h3>
+<p>Entre 2013 et 2015, l’État divise par deux et demi le droit de vente des immeubles, par trois ordonnances successives. C’est la réforme qui commande toutes les suivantes : une fois le tarif général à 4 %, les régimes voisins restés plus chers deviennent des anomalies que les lois de 2015, 2019 et 2024 corrigent.</p>
+<p>L’exposé des motifs de l’annexe fiscale pour 2019 résume la trajectoire : « Le taux du droit d’enregistrement applicable aux cessions d’immeubles a été successivement réduit de 10 % à 7 %, puis à 6 % et enfin à 4 % » <span class="citation" data-cites="ci2018af2019">(<a href="#ref-ci2018af2019" role="doc-biblioref">Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 portant Budget de l’État pour l’année 2019</a>, art. 4, p.&nbsp;30)</span>. Les notes d’historique de l’article 760 du code nomment les trois ordonnances qui l’ont modifié : n° 2013-280 du 24 avril 2013, n° 2014-163 du 2 avril 2014 et n° 2015-206 du 24 mars 2015 <span class="citation" data-cites="cicgi2026">(<a href="#ref-cicgi2026" role="doc-biblioref">Direction générale des impôts 2026</a>, art. 760)</span>. Le Conseil des ministres du 22 avril 2015 adopte le projet de loi de ratification de la dernière, qui modifie l’article 760 « tel que modifié par l’ordonnance n° 2014-163 du 2 avril 2014 portant réduction du droit de mutation en matière immobilière » <span class="citation" data-cites="cigouv2015ccm">(<a href="#ref-cigouv2015ccm" role="doc-biblioref">Gouvernement de Côte d’Ivoire 2015, p. 3</a>)</span> : l’intitulé dit l’objet de la réforme, sans en donner le motif.</p>
+<div class="callout callout-style-default callout-warning callout-titled" title="Ce qui est attesté, et ce qui ne l'est pas, dans la baisse de 2013-2015">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Ce qui est attesté, et ce qui ne l’est pas, dans la baisse de 2013-2015
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Sont attestés : les trois taux successifs (7 %, 6 %, 4 %) et le taux final de 4 %, par l’exposé des motifs de 2019 et le code ; les trois ordonnances et leurs dates de signature, par les notes du code ; l’intitulé de l’ordonnance de 2014, par le communiqué du Conseil des ministres. Ne sont pas établis par un texte identifié : le taux que fixe chacune des ordonnances, pris isolément, et la date d’entrée en vigueur de chaque taux. La suite chronologique laisse penser que 2013 porte le taux à 7 %, 2014 à 6 % et 2015 à 4 %, mais le texte des ordonnances n’est pas disponible ici.</p>
+</div>
+</div>
+<!-- RECHERCHE ordonnances 2013-280, 2014-163, 2015-206, 2015-771 : voir docs/notes/backlog-ci.md, section « Chapitre pilote droits d'enregistrement » -->
+<ul>
+<li><strong>Avant → après</strong> : 10 % du prix de cession avant 2013 ; 4 % au plus tard depuis l’ordonnance du 24 mars 2015.</li>
+<li><strong>Une étape la même année</strong> : le crédit-bailleur obtient un droit réduit de moitié, soit 2 % une fois le droit commun à 4 % (ordonnance n° 2015-771) <span class="citation" data-cites="cicgi2026">(<a href="#ref-cicgi2026" role="doc-biblioref">Direction générale des impôts 2026</a>, art. 760)</span>.</li>
+<li><strong>Le tarif général devient la référence des alignements suivants</strong> : échanges en 2019 (<a href="#sec-enr-reforme-2019" class="quarto-xref"><span>Section 3.4.2</span></a>), cessions hors notaire en 2024 (<a href="#sec-enr-reforme-2024" class="quarto-xref"><span>Section 3.4.3</span></a>).</li>
+</ul>
+<p><strong>Entre 2015 et 2019</strong>, le tarif général reste à 4 %. L’État refond dans l’intervalle deux régimes particuliers : les cessions de droits sociaux en 2016 (<a href="#sec-enr-societes" class="quarto-xref"><span>Section 3.6.2</span></a>) et les successions en 2017 (<a href="#sec-enr-successions" class="quarto-xref"><span>Section 3.6.3</span></a>).</p>
+</section>
+<section id="sec-enr-reforme-2019" class="level3" data-number="3.4.2">
+<h3 data-number="3.4.2" class="anchored" data-anchor-id="sec-enr-reforme-2019"><span class="header-section-number">3.4.2</span> 2019 : les échanges alignés sur les ventes</h3>
+<p>En 2019, l’État tire la conséquence de la baisse du droit de vente pour les échanges d’immeubles, restés à leur ancien taux. L’exposé des motifs constate que le taux des échanges « est resté inchangé, de sorte qu’il est actuellement plus élevé que celui de la vente », et que cette situation « constitue une inégalité qu’il convient de corriger » ; « dans le but d’assurer l’équité fiscale en matière de transactions portant sur les immeubles », le droit d’échange passe de 6 % à 3 % sans retour et de 5 % à 2 % sur la moindre portion en cas de retour <span class="citation" data-cites="ci2018af2019">(<a href="#ref-ci2018af2019" role="doc-biblioref">Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 portant Budget de l’État pour l’année 2019</a>, art. 4, p.&nbsp;30)</span>.</p>
+<p>C’est une étape de la réforme de 2013-2015, non une rupture : ni le public ni l’objet de l’impôt ne changent, un taux est aligné sur le nouveau tarif général.</p>
+</section>
+<section id="sec-enr-reforme-2024" class="level3" data-number="3.4.3">
+<h3 data-number="3.4.3" class="anchored" data-anchor-id="sec-enr-reforme-2024"><span class="header-section-number">3.4.3</span> 2024 : les cessions de terrains hors notaire entrent dans l’impôt</h3>
+<p>En 2024, l’État étend le droit de vente à des transactions qui y échappaient en fait : les cessions de terrains conclues entre particuliers sans passer devant un notaire. L’exposé des motifs de l’annexe fiscale pour 2024 constate que « nombre de cessions immobilières sont effectuées entre parties en dehors d’un processus notarié sans le paiement d’un droit », alors que les cessions notariées paient 4 %, ce qui est « source d’inégalité de traitement » <span class="citation" data-cites="ci2023af2024">(<a href="#ref-ci2023af2024" role="doc-biblioref">Annexe fiscale à la loi de finances n° 2023-1000 du 18 décembre 2023 portant Budget de l’État pour l’année 2024</a>, art. 2, p.&nbsp;25)</span>.</p>
+<ul>
+<li><strong>Le champ.</strong> « Afin d’assurer une égalité de traitement quelle que soit la procédure de cession, et de fiscaliser toutes les opérations de cessions de terrains », l’article 760 soumet expressément au droit de 4 % « tous les actes portant cessions de terrains non effectuées par devant notaire », à la charge de l’acquéreur, sur le prix de cession <span class="citation" data-cites="ci2023af2024">(<a href="#ref-ci2023af2024" role="doc-biblioref">Annexe fiscale à la loi de finances n° 2023-1000 du 18 décembre 2023 portant Budget de l’État pour l’année 2024</a>, art. 2, p.&nbsp;25-27)</span>.</li>
+<li><strong>Le lien avec le titre foncier.</strong> L’enregistrement préalable de l’acte devient une pièce du dossier de demande d’arrêté de concession définitive et de publication au Livre foncier ; la loi modifie à cette fin l’ordonnance n° 2013-481 du 2 juillet 2013 sur l’acquisition de la propriété des terrains urbains <span class="citation" data-cites="ci2023af2024">(<a href="#ref-ci2023af2024" role="doc-biblioref">Annexe fiscale à la loi de finances n° 2023-1000 du 18 décembre 2023 portant Budget de l’État pour l’année 2024</a>, art. 2, p.&nbsp;27)</span>.</li>
+<li><strong>Un ajustement du droit fixe.</strong> Le même article porte de 18 000 F à 25 000 F le droit fixe dans les quarante-trois articles du code qui le prévoient (ventes et baux de meubles, actes divers), « ce tarif étant resté inchangé depuis plusieurs années » <span class="citation" data-cites="ci2023af2024">(<a href="#ref-ci2023af2024" role="doc-biblioref">Annexe fiscale à la loi de finances n° 2023-1000 du 18 décembre 2023 portant Budget de l’État pour l’année 2024</a>, art. 2, p.&nbsp;25-26)</span>.</li>
+</ul>
+<p>La même annexe abaisse de 1,2 % à 0,6 % la taxe de publicité foncière due sur la radiation d’une hypothèque conventionnelle, dont le paiement au même taux qu’à l’inscription « est perçu comme une surimposition » <span class="citation" data-cites="ci2023af2024">(<a href="#ref-ci2023af2024" role="doc-biblioref">Annexe fiscale à la loi de finances n° 2023-1000 du 18 décembre 2023 portant Budget de l’État pour l’année 2024, p. 10</a>)</span>.</p>
+<div class="chronologie-repliable" data-titre="Droit de vente et d'échange d'immeubles, droit fixe : textes date par date, avec les taux, 1991-2024">
+<div id="tbl-enr-registre-coeur" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-enr-registre-coeur-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tableau&nbsp;3.6&nbsp;— Le cœur des droits d’enregistrement : textes et taux, 1991-2024
+</figcaption>
+<div aria-describedby="tbl-enr-registre-coeur-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Date</th>
+<th>Texte et article</th>
+<th>Portée</th>
+<th>Ce qui change</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>29 avril 1991</td>
+<td>loi n° 91-270 <span class="citation" data-cites="cicgi2026">(<a href="#ref-cicgi2026" role="doc-biblioref">Direction générale des impôts 2026</a>, art. 715 et 721)</span></td>
+<td>état d’origine connu</td>
+<td>baux à vie ou illimités et fonds de commerce : 10 %</td>
+</tr>
+<tr class="even">
+<td>avant 2012</td>
+<td>Code général des impôts <span class="citation" data-cites="ci2011af2012 ci2018af2019">(<a href="#ref-ci2011af2012" role="doc-biblioref">Annexe fiscale à l’ordonnance n° 2011-480 du 28 décembre 2011 portant Budget de l’État pour l’année 2012</a>, art. 21, p.&nbsp;75&nbsp;; <a href="#ref-ci2018af2019" role="doc-biblioref">Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 portant Budget de l’État pour l’année 2019</a>, art. 4, p.&nbsp;30)</span></td>
+<td>état d’origine connu</td>
+<td>vente 10 % ; bail à durée limitée 2,5 % ; échange 6 % / 5 %</td>
+</tr>
+<tr class="odd">
+<td><span id="r-enr-2013"></span>24 avril 2013</td>
+<td>ordonnance n° 2013-280, art. 760 <span class="citation" data-cites="cicgi2026">(<a href="#ref-cicgi2026" role="doc-biblioref">Direction générale des impôts 2026</a>, art. 760)</span></td>
+<td>rupture (baisse du droit de vente)</td>
+<td>première des trois baisses ; taux propre non établi par un texte identifié</td>
+</tr>
+<tr class="even">
+<td><span id="r-enr-2014"></span>2 avril 2014</td>
+<td>ordonnance n° 2014-163 « portant réduction du droit de mutation en matière immobilière » <span class="citation" data-cites="cigouv2015ccm cicgi2026">(<a href="#ref-cigouv2015ccm" role="doc-biblioref">Gouvernement de Côte d’Ivoire 2015, p. 3</a>&nbsp;; <a href="#ref-cicgi2026" role="doc-biblioref">Direction générale des impôts 2026</a>, art. 760)</span></td>
+<td>étape de la rupture de 2013</td>
+<td>deuxième baisse</td>
+</tr>
+<tr class="odd">
+<td><span id="r-enr-2015"></span>24 mars 2015</td>
+<td>ordonnance n° 2015-206, ratifiée par projet de loi adopté le 22 avril 2015 <span class="citation" data-cites="cigouv2015ccm cicgi2026">(<a href="#ref-cigouv2015ccm" role="doc-biblioref">Gouvernement de Côte d’Ivoire 2015, p. 3</a>&nbsp;; <a href="#ref-cicgi2026" role="doc-biblioref">Direction générale des impôts 2026</a>, art. 760)</span></td>
+<td>étape de la rupture de 2013</td>
+<td>troisième baisse ; taux final 4 % <span class="citation" data-cites="ci2018af2019">(<a href="#ref-ci2018af2019" role="doc-biblioref">Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 portant Budget de l’État pour l’année 2019</a>, art. 4, p.&nbsp;30)</span></td>
+</tr>
+<tr class="even">
+<td>2015</td>
+<td>ordonnance n° 2015-771 <span class="citation" data-cites="cicgi2026">(<a href="#ref-cicgi2026" role="doc-biblioref">Direction générale des impôts 2026</a>, art. 760)</span></td>
+<td>étape de la rupture de 2013</td>
+<td>crédit-bailleur : moitié du droit commun (2 %)</td>
+</tr>
+<tr class="odd">
+<td><span id="r-enr-2019"></span>1<sup>er</sup> janvier 2019</td>
+<td>annexe fiscale 2019, art. 4 <span class="citation" data-cites="ci2018af2019">(<a href="#ref-ci2018af2019" role="doc-biblioref">Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 portant Budget de l’État pour l’année 2019</a>, art. 4, p.&nbsp;30)</span></td>
+<td>étape de la rupture de 2013</td>
+<td>échange 6 % → 3 % ; 5 % → 2 %</td>
+</tr>
+<tr class="even">
+<td>2020</td>
+<td>barème de la Direction générale des impôts <span class="citation" data-cites="dgi2020baremeenregistrement">(<a href="#ref-dgi2020baremeenregistrement" role="doc-biblioref">Direction générale des impôts 2020, p. 1</a>)</span></td>
+<td>constat</td>
+<td>vente 4 % ; baux 2,5 % / 10 % ; fonds de commerce 10 % ; location de fonds 2,5 % ; meubles 18 000 F ; partage 1 %</td>
+</tr>
+<tr class="odd">
+<td><span id="r-enr-2024"></span>1<sup>er</sup> janvier 2024</td>
+<td>annexe fiscale 2024, art. 2 <span class="citation" data-cites="ci2023af2024">(<a href="#ref-ci2023af2024" role="doc-biblioref">Annexe fiscale à la loi de finances n° 2023-1000 du 18 décembre 2023 portant Budget de l’État pour l’année 2024</a>, art. 2, p.&nbsp;25-27)</span></td>
+<td>rupture (cessions hors notaire)</td>
+<td>cessions de terrains hors notaire soumises à 4 %, à la charge de l’acquéreur ; enregistrement préalable à l’arrêté de concession définitive</td>
+</tr>
+<tr class="even">
+<td>1<sup>er</sup> janvier 2024</td>
+<td>annexe fiscale 2024, art. 2 <span class="citation" data-cites="ci2023af2024">(<a href="#ref-ci2023af2024" role="doc-biblioref">Annexe fiscale à la loi de finances n° 2023-1000 du 18 décembre 2023 portant Budget de l’État pour l’année 2024</a>, art. 2, p.&nbsp;25-26)</span></td>
+<td>ajustement</td>
+<td>droit fixe 18 000 F → 25 000 F</td>
+</tr>
+<tr class="odd">
+<td>1<sup>er</sup> janvier 2024</td>
+<td>annexe fiscale 2024, art. 12 <span class="citation" data-cites="ci2023af2024">(<a href="#ref-ci2023af2024" role="doc-biblioref">Annexe fiscale à la loi de finances n° 2023-1000 du 18 décembre 2023 portant Budget de l’État pour l’année 2024, p. 10</a>)</span></td>
+<td>ajustement (taxe voisine)</td>
+<td>taxe de publicité foncière sur la radiation d’hypothèque 1,2 % → 0,6 %</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Note de lecture : la colonne « Portée » classe chaque texte en rupture (changement d’objet ou de public), étape (déploiement d’une rupture nommée) ou ajustement (un paramètre change). Les dates des annexes fiscales sont celles du début de l’année budgétaire.</p>
+</div>
+</section>
+</section>
+<section id="sec-enr-etat-du-droit" class="level2" data-number="3.5">
+<h2 data-number="3.5" class="anchored" data-anchor-id="sec-enr-etat-du-droit"><span class="header-section-number">3.5</span> L’état du droit au 1<sup>er</sup> janvier 2026</h2>
+<p>Au 1<sup>er</sup> janvier 2026, la vente d’un immeuble paie 4 % du prix, l’échange 3 % ou 2 %, les baux 2,5 % ou 10 % des loyers, la cession d’un fonds de commerce 10 %, la cession de parts sociales 1 %, et les successions un barème de 1 % à 12 % selon le lien de parenté (<a href="#tbl-enr-etat-2026" class="quarto-xref">tableau&nbsp;<span>3.7</span></a>).</p>
+<div id="tbl-enr-etat-2026" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-enr-etat-2026-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tableau&nbsp;3.7&nbsp;— Les tarifs des droits d’enregistrement au 1<sup>er</sup> janvier 2026
+</figcaption>
+<div aria-describedby="tbl-enr-etat-2026-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Acte</th>
+<th>Tarif</th>
+<th>Article du code</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Vente d’immeubles, droit commun (y compris cessions de terrains hors notaire)</td>
+<td>4 %</td>
+<td>760</td>
+</tr>
+<tr class="even">
+<td>Vente d’immeubles situés à l’étranger</td>
+<td>1,5 %</td>
+<td>764</td>
+</tr>
+<tr class="odd">
+<td>Acquisition par une association caritative reconnue d’utilité publique</td>
+<td>2 %</td>
+<td>760-3°</td>
+</tr>
+<tr class="even">
+<td>Acquisition par un crédit-bailleur / par le preneur à la levée d’option</td>
+<td>2 % / 1 %</td>
+<td>760</td>
+</tr>
+<tr class="odd">
+<td>Échange d’immeubles, sans retour / avec retour</td>
+<td>3 % / 2 %</td>
+<td>720</td>
+</tr>
+<tr class="even">
+<td>Bail d’immeuble ou de fonds à durée limitée / en crédit-bail</td>
+<td>2,5 % / 1,5 % des loyers</td>
+<td>713</td>
+</tr>
+<tr class="odd">
+<td>Bail à vie ou à durée illimitée (immeubles, fonds de commerce)</td>
+<td>10 %</td>
+<td>715</td>
+</tr>
+<tr class="even">
+<td>Vente ou bail de meubles</td>
+<td>25 000 F</td>
+<td>765, 703</td>
+</tr>
+<tr class="odd">
+<td>Cession de fonds de commerce</td>
+<td>10 %</td>
+<td>721</td>
+</tr>
+<tr class="even">
+<td>Partage</td>
+<td>1 %</td>
+<td>670</td>
+</tr>
+<tr class="odd">
+<td>Constitution, augmentation de capital ou prorogation de société</td>
+<td>0,3 % jusqu’à 5 milliards de capital ; 0,1 % au-delà</td>
+<td>754</td>
+</tr>
+<tr class="even">
+<td>Cession de droits sociaux</td>
+<td>1 %</td>
+<td>764 bis</td>
+</tr>
+<tr class="odd">
+<td>Successions et donations</td>
+<td>1 % à 12 % selon le lien de parenté, après abattement</td>
+<td>735, 737</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Note de lecture : taux en pourcentage du prix, de la valeur ou des loyers ; montants en francs CFA. Sources : Code général des impôts, édition 2026 <span class="citation" data-cites="cicgi2026">(<a href="#ref-cicgi2026" role="doc-biblioref">Direction générale des impôts 2026</a>)</span> ; Direction générale des impôts, <em>Impôts et taxes en Côte d’Ivoire</em>, édition 2025 <span class="citation" data-cites="dgi2024impotstaxes">(<a href="#ref-dgi2024impotstaxes" role="doc-biblioref">Direction générale des impôts, p. 66</a> et 70-78)</span>. Le prélèvement sur les plus-values immobilières des particuliers est présenté à part (<a href="#sec-enr-plus-value" class="quarto-xref"><span>Section 3.6.4</span></a>).</p>
+<ul>
+<li><strong>Un tarif immobilier unifié autour de 4 %</strong>, avec des taux réduits pour des acquéreurs ou des opérations ciblés (crédit-bail, associations, immeubles à l’étranger).</li>
+<li><strong>Les baux de longue durée et les fonds de commerce restent à 10 %</strong>, taux que les notes du code rattachent à la loi de 1991.</li>
+<li><strong>Les successions modestes sont exonérées</strong> : celles dont l’actif brut est inférieur à 300 000 F ne paient pas de droit <span class="citation" data-cites="dgi2024impotstaxes">(<a href="#ref-dgi2024impotstaxes" role="doc-biblioref">Direction générale des impôts, p. 77</a>)</span>.</li>
+</ul>
+<!-- TODO (documentaliste) : population couverte — nombre d'actes enregistrés par catégorie (mutations immobilières, successions déclarées) ; aucune statistique de la Direction générale des impôts n'est réunie. -->
+<section id="sec-enr-divergences" class="level3" data-number="3.5.1">
+<h3 data-number="3.5.1" class="anchored" data-anchor-id="sec-enr-divergences"><span class="header-section-number">3.5.1</span> Où les sources divergent</h3>
+<p>Les publications de la Direction générale des impôts ne concordent pas toutes entre elles ni avec le code ; le code de 2026 et les annexes fiscales font foi, mais quatre écarts restent ouverts.</p>
+<div class="callout callout-style-default callout-important callout-titled" title="Quatre divergences de sources sur l'état du droit">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Quatre divergences de sources sur l’état du droit
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li><strong>Le seuil du taux de 0,3 % sur la constitution des sociétés (art. 754).</strong> Le code de 2026 et la brochure de la Direction générale des impôts de 2025 appliquent 0,3 % au capital « de zéro à cinq milliards » <span class="citation" data-cites="cicgi2026 dgi2024impotstaxes">(<a href="#ref-cicgi2026" role="doc-biblioref">Direction générale des impôts 2026</a>, art. 754&nbsp;; <a href="#ref-dgi2024impotstaxes" role="doc-biblioref">Direction générale des impôts, p. 66</a>)</span>, rédaction que les notes du code rattachent à l’annexe fiscale pour 2013 (art. 14). Le barème de la même direction en 2020 et sa doctrine de 2022 l’appliquent au capital « de 10 millions à 5 milliards » <span class="citation" data-cites="dgi2020baremeenregistrement dgi2022doctrine">(<a href="#ref-dgi2020baremeenregistrement" role="doc-biblioref">Direction générale des impôts 2020, p. 1</a>&nbsp;; <a href="#ref-dgi2022doctrine" role="doc-biblioref">Direction générale des impôts 2022, p. 349</a>)</span>. Le régime des capitaux inférieurs à 10 millions n’est donc pas établi.</li>
+<li><strong>Un taux de 3 % pour les vendeurs non soumis aux bénéfices industriels et commerciaux.</strong> Le barème de 2020 mentionne, à côté du droit de vente de 4 %, un taux de 3 % « lorsque le vendeur est une personne non soumise au BIC » <span class="citation" data-cites="dgi2020baremeenregistrement">(<a href="#ref-dgi2020baremeenregistrement" role="doc-biblioref">Direction générale des impôts 2020, p. 1</a>)</span> ; ce taux ne figure ni dans l’article 760 du code de 2026 ni dans la brochure de 2025.</li>
+<li><strong>Le prélèvement sur les plus-values immobilières (art. 762).</strong> La brochure de 2025 le fixe à 15 % de la plus-value <span class="citation" data-cites="dgi2024impotstaxes">(<a href="#ref-dgi2024impotstaxes" role="doc-biblioref">Direction générale des impôts, p. 73‑74</a>)</span> ; le code de 2026, à 17 % d’une plus-value forfaitaire égale à 20 % du prix, dans la rédaction issue de l’annexe fiscale pour 2025 (art. 37) <span class="citation" data-cites="cicgi2026">(<a href="#ref-cicgi2026" role="doc-biblioref">Direction générale des impôts 2026</a>, art. 762)</span> (<a href="#sec-enr-plus-value" class="quarto-xref"><span>Section 3.6.4</span></a>).</li>
+<li><strong>Les taux d’échange dans <em>Le système fiscal ivoirien</em> (2024).</strong> Cette présentation de la Direction générale des impôts indique pour les échanges d’immeubles 4 % et 10 % <span class="citation" data-cites="dgi2024systemefiscal">(<a href="#ref-dgi2024systemefiscal" role="doc-biblioref">Direction générale des impôts 2024, p. 60</a>)</span>, alors que l’annexe fiscale pour 2019 les a fixés à 3 % et 2 % <span class="citation" data-cites="ci2018af2019">(<a href="#ref-ci2018af2019" role="doc-biblioref">Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 portant Budget de l’État pour l’année 2019</a>, art. 4, p.&nbsp;30)</span>, taux que reprennent le code de 2026 et la brochure de 2025.</li>
+</ol>
+</div>
+</div>
+<!-- RECHERCHE art. 754 (ord. 2013-281, AF 2013 art. 14), « 3 % vendeur non BIC », AF 2025 art. 37 : voir docs/notes/backlog-ci.md, section « Chapitre pilote droits d'enregistrement » -->
+</section>
+</section>
+<section id="sec-enr-dispositifs" class="level2" data-number="3.6">
+<h2 data-number="3.6" class="anchored" data-anchor-id="sec-enr-dispositifs"><span class="header-section-number">3.6</span> Les régimes particuliers</h2>
+<p>Quatre régimes aménagent le tarif général pour une opération ou un public : le crédit-bail immobilier, les actes de sociétés, les successions et donations, et le prélèvement sur les plus-values immobilières des particuliers.</p>
+<section id="sec-enr-credit-bail" class="level3" data-number="3.6.1">
+<h3 data-number="3.6.1" class="anchored" data-anchor-id="sec-enr-credit-bail"><span class="header-section-number">3.6.1</span> Le crédit-bail immobilier</h3>
+<p>Né de la réforme de 2012, le régime du <a href="_glossaire.html#g-credit-bail">crédit-bail</a> immobilier réduit les droits dus à chacune des trois étapes de l’opération : l’achat de l’immeuble par l’établissement, les loyers payés par l’entreprise, la levée de l’option d’achat.</p>
+<p>Avant 2012, l’opération supporte trois impositions : un droit de mutation de 10 % à la charge du crédit-bailleur, un droit de bail de 2,5 % pour le preneur, puis de nouveau un droit de mutation de 10 % pour le preneur. Selon la note de présentation de l’annexe fiscale pour 2012, ces impositions « ont pour conséquence d’alourdir la charge financière des bailleurs et des preneurs et de limiter ainsi la portée incitative de ce mode de financement », et la fiscalité « est de nature à décourager le développement du crédit-bail immobilier » <span class="citation" data-cites="ci2011af2012">(<a href="#ref-ci2011af2012" role="doc-biblioref">Annexe fiscale à l’ordonnance n° 2011-480 du 28 décembre 2011 portant Budget de l’État pour l’année 2012, p. 10‑11</a>)</span>.</p>
+<p>« Afin de rendre le crédit-bail pleinement profitable à ces entreprises », l’État ramène le droit de bail du preneur à 1,5 % pendant l’exécution du contrat (art. 713), le droit de mutation du crédit-bailleur à 5 % et celui du preneur à la levée de l’option à 1 % de la valeur de cession (art. 760-3°) <span class="citation" data-cites="ci2011af2012">(<a href="#ref-ci2011af2012" role="doc-biblioref">Annexe fiscale à l’ordonnance n° 2011-480 du 28 décembre 2011 portant Budget de l’État pour l’année 2012</a>, art. 21, p.&nbsp;77)</span>. La note propose aussi de supprimer, pour le crédit-bail, le droit de préemption de l’administration sur les immeubles dont elle estime le prix de vente insuffisant <span class="citation" data-cites="ci2011af2012">(<a href="#ref-ci2011af2012" role="doc-biblioref">Annexe fiscale à l’ordonnance n° 2011-480 du 28 décembre 2011 portant Budget de l’État pour l’année 2012, p. 11</a>)</span>.</p>
+<ul>
+<li><strong>2015 : une étape.</strong> Une fois le droit commun à 4 %, le crédit-bailleur paie la moitié de ce droit, soit 2 % (ordonnance n° 2015-771) <span class="citation" data-cites="cicgi2026">(<a href="#ref-cicgi2026" role="doc-biblioref">Direction générale des impôts 2026</a>, art. 760)</span>.</li>
+<li><strong>En 2026</strong>, les taux sont de 2 % pour le crédit-bailleur, 1,5 % sur les loyers et 1 % à la levée d’option <span class="citation" data-cites="dgi2024impotstaxes">(<a href="#ref-dgi2024impotstaxes" role="doc-biblioref">Direction générale des impôts, p. 73</a> et 75-76)</span>.</li>
+</ul>
+<div class="chronologie-repliable" data-titre="Crédit-bail immobilier : taux des droits par étape de l'opération, textes date par date, 2012-2026">
+<div id="tbl-enr-credit-bail" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-enr-credit-bail-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tableau&nbsp;3.8&nbsp;— Crédit-bail immobilier : textes et taux, 2012-2026
+</figcaption>
+<div aria-describedby="tbl-enr-credit-bail-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Date</th>
+<th>Texte et article</th>
+<th>Portée</th>
+<th>Crédit-bailleur (acquisition)</th>
+<th>Preneur (loyers)</th>
+<th>Preneur (levée d’option)</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>avant 2012</td>
-<td>Droits codifiés au Code général des impôts, Livre des droits d’enregistrement. Vente d’immeubles : droit de mutation proportionnel de 10 % ; baux à durée limitée : 2,5 % (art. 713) ; baux à vie ou à durée illimitée : 10 % (art. 715, loi n° 91-270 du 29 avril 1991) ; cession de fonds de commerce : 10 % (art. 721, même loi) ; échanges d’immeubles : 6 % sans retour, 5 % sur la moindre portion en cas de retour (art. 720) ; formation de sociétés : tarif dégressif (art. 754) ; succession (jusqu’en 2016) : barème progressif dont le taux pouvait atteindre 45 %, abattement de 20 000 000 F. Le taux de 10 % sur les immeubles et celui de 2,5 % sur les baux sont attestés par l’annexe fiscale 2012 ; les taux d’échange antérieurs et le plafond de 45 % par les annexes 2019 et 2017. Les barèmes détaillés antérieurs (successions, sociétés) et les dates d’effet sont à reconstituer (annexes fiscales antérieures à 2012 non publiées en libre accès).</td>
-<td><a href="https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf">Annexe fiscale à l’ordonnance n° 2011-480 du 28 décembre 2011 (budget 2012), art. 21 — exposé des motifs (mutation 10 %, bail 2,5 %), p.&nbsp;75 du PDF (page imprimée 42)</a> ; <a href="https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf">Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art. 4 — exposé des motifs (échanges 6 % et 5 %), p.&nbsp;30 du PDF (page imprimée 6)</a> ; <a href="https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf">Annexe fiscale pour 2017, art. 3 — exposé des motifs (taux de succession pouvant atteindre 45 %, abattement de 20 000 000 F), p.&nbsp;26 du PDF (page imprimée 5)</a> ; <a href="https://dgi.cgici.com/V2026/page-177.html">Code général des impôts (version HTML DGI 2026), art. 713, 715, 721 et notes d’historique</a></td>
+<td>Code général des impôts <span class="citation" data-cites="ci2011af2012">(<a href="#ref-ci2011af2012" role="doc-biblioref">Annexe fiscale à l’ordonnance n° 2011-480 du 28 décembre 2011 portant Budget de l’État pour l’année 2012, p. 10‑11</a>)</span></td>
+<td>état antérieur</td>
+<td>10 %</td>
+<td>2,5 %</td>
+<td>10 %</td>
 </tr>
 <tr class="even">
-<td>2012 (crédit-bail immobilier)</td>
-<td>Crédit-bail immobilier : droit de bail réduit de 2,5 % à 1,5 % pour le preneur pendant l’exécution du contrat (art. 713) ; droit de mutation réduit de 10 % à 5 % pour le crédit-bailleur lors de l’acquisition, et à 1 % pour l’acquisition par le preneur à la levée de l’option (art. 760-3°). Le droit de vente de droit commun reste à 10 %.</td>
-<td><a href="https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf">Annexe fiscale à l’ordonnance n° 2011-480 du 28 décembre 2011 (budget 2012), art. 21 — texte, p.&nbsp;77 du PDF (page imprimée 43)</a></td>
+<td><span id="r-enr-credit-bail-2012"></span>1<sup>er</sup> janvier 2012</td>
+<td>annexe fiscale 2012, art. 21 (art. 713 et 760-3°) <span class="citation" data-cites="ci2011af2012">(<a href="#ref-ci2011af2012" role="doc-biblioref">Annexe fiscale à l’ordonnance n° 2011-480 du 28 décembre 2011 portant Budget de l’État pour l’année 2012</a>, art. 21, p.&nbsp;77)</span></td>
+<td>rupture</td>
+<td>5 %</td>
+<td>1,5 %</td>
+<td>1 %</td>
 </tr>
 <tr class="odd">
-<td>2013-2015 (baisse du droit de mutation immobilière)</td>
-<td><strong>Rupture</strong> — Le droit d’enregistrement sur les cessions d’immeubles (art. 760-1° du CGI) est réduit successivement de 10 % à 7 %, puis à 6 % et enfin à 4 % (exposé des motifs de l’annexe fiscale 2019). Textes : ordonnance n° 2013-280 du 24 avril 2013 (10 → 7 %, objectif « Doing Business » annoncé au Conseil des ministres du 24 avril 2013), ordonnance n° 2014-163 du 2 avril 2014 (7 → 6 %) et ordonnance n° 2015-206 du 24 mars 2015 (→ 4 %). Le texte des ordonnances n’est pas publié par un site national : la répartition des taux entre les trois ordonnances provient de la transcription de l’ordonnance 2014-163 par une étude notariale (« remplacer le taux de 7 % par 6 % ») et de l’ordre chronologique ; les dates d’effet exactes sont à vérifier au JO. Le crédit-bailleur bénéficie d’un droit réduit de moitié (2 % une fois le droit commun à 4 %).</td>
-<td><a href="https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf">Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art. 4 — exposé des motifs (« successivement réduit de 10 % à 7 %, puis à 6 % et enfin à 4 % »), p.&nbsp;30 du PDF (page imprimée 6)</a> ; <a href="https://www.gouv.ci/uploads/publications/1429777206CCM_220415_Vf.pdf">Communiqué du Conseil des ministres du 22 avril 2015 (ratification de l’ordonnance n° 2015-206 du 24 mars 2015 modifiant l’article 760 du CGI, tel que modifié par l’ordonnance n° 2014-163), p.&nbsp;3 du PDF</a> ; <a href="https://dgi.cgici.com/V2026/page-177.html">Code général des impôts (version HTML DGI 2026), art. 760 et note d’historique (ord. n° 2013-280, n° 2014-163, n° 2015-206 ; crédit-bail réduit de moitié, ord. n° 2015-771)</a> ; <a href="https://etudeangoua.com/2015/09/05/reduction-du-droit-de-mutation-en-matiere-immobiliere/">Ordonnance n° 2014-163 du 2 avril 2014 (transcription par l’étude notariale Angoua, source non officielle)</a></td>
+<td>2015</td>
+<td>ordonnance n° 2015-771 (art. 760) <span class="citation" data-cites="cicgi2026">(<a href="#ref-cicgi2026" role="doc-biblioref">Direction générale des impôts 2026</a>, art. 760)</span></td>
+<td>étape de la rupture de 2013</td>
+<td>moitié du droit commun, 2 %</td>
+<td>1,5 %</td>
+<td>1 %</td>
 </tr>
 <tr class="even">
-<td>2016 (cessions de droits sociaux)</td>
-<td>Les cessions de droits sociaux sont soumises à un droit proportionnel de 1 % (art. 764 bis du CGI) au lieu du droit fixe antérieur (annexe fiscale 2016, art. 12) ; à partir de 2017 le droit est à la charge du cédant et prélevé par la SGI ou le notaire, et les cessions de titres cotés à la BRVM ainsi que certaines cessions d’étrangers à des Ivoiriens sont exonérées (annexe fiscale 2017, art. 6).</td>
-<td><a href="https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf">Annexe fiscale pour 2017, art. 6 — exposé des motifs citant l’annexe fiscale à la loi n° 2015-840 du 28 décembre 2015 (budget 2016), art. 12, p.&nbsp;34 du PDF (page imprimée 13)</a> ; <a href="https://dgi.cgici.com/V2026/page-177.html">Code général des impôts (version HTML DGI 2026), art. 764 bis</a></td>
-</tr>
-<tr class="odd">
-<td>successions et donations à partir de 2017</td>
-<td><strong>Rupture</strong> — Nouveau barème des droits de mutation par décès (art. 735), par part nette de chaque ayant droit. Ligne directe et entre époux : 1 % jusqu’à 2 500 000 F, 2,5 % de 2 500 000 à 10 000 000, 4 % de 10 000 000 à 50 000 000, 5 % au-delà. Frères et sœurs : 6 % jusqu’à 10 000 000, 8,5 % au-delà ; parents jusqu’au 4e degré : 10 % ; au-delà du 4e degré et non-parents : 12 %. Abattement porté de 20 000 000 à 100 000 000 F par part d’enfant, d’ascendant, de conjoint survivant et de frère ou sœur (150 000 000 F pour un enfant gravement handicapé), abattement de 50 % sur la résidence principale habitée par le conjoint survivant (art. 737).</td>
-<td><a href="https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf">Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 (budget 2017), art. 3, p.&nbsp;26-27 (exposé des motifs) et p.&nbsp;28-29 (texte) du PDF ; pages imprimées 5-8</a> ; <a href="https://dgi.cgici.com/V2026/page-177.html">Code général des impôts (version HTML DGI 2026), art. 735 et 737</a></td>
-</tr>
-<tr class="even">
-<td>échanges d’immeubles à partir de 2019</td>
-<td>Pour aligner les échanges sur les ventes (4 %), le droit d’échange d’immeubles passe de 6 % à 3 % sans retour et de 5 % à 2 % sur la moindre portion en cas de retour (art. 720 ; le retour est taxé comme une vente). NB : la présentation DGI « Le système fiscal ivoirien » (2024, p.&nbsp;60) indique encore 4 % et 10 % ; la loi et le CGI 2026 font foi.</td>
-<td><a href="https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf">Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art. 4, p.&nbsp;30 du PDF (page imprimée 6)</a> ; <a href="https://dgi.cgici.com/V2026/page-177.html">Code général des impôts (version HTML DGI 2026), art. 720</a></td>
-</tr>
-<tr class="odd">
-<td>barème constaté 2020-2023</td>
-<td>Barème DGI : vente d’immeubles 4 % (et 3 % lorsque le vendeur n’est pas soumis aux BIC, mention du barème non retrouvée dans le CGI) ; bail d’immeuble à durée limitée 2,5 %, à durée illimitée ou à vie 10 % ; vente de fonds de commerce 10 % ; location de fonds 2,5 % ; vente et bail de meubles : droit fixe de 18 000 F ; partage 1 % ; constitution, augmentation de capital et prorogation de société 0,3 % (capital de 10 millions à 5 milliards) et 0,1 % au-delà ; cession de droits sociaux 1 % ; successions et donations : barème progressif de l’art. 735. La DGI place le seuil du 0,3 % à 10 millions (barème 2020, doctrine 2022) alors que le CGI 2026 et le dépliant DGI 2025 écrivent « de zéro à cinq milliards » (art. 754, modifié par l’annexe fiscale 2013, art. 14) : divergence non résolue (le régime des capitaux de moins de 10 millions est à vérifier).</td>
-<td><a href="https://www.dgi.gouv.ci/assets/documents/muation%20immobiliere/Bareme_couts_matiere_enregistrement_actes.pdf">DGI, Barème de coûts en matière d’enregistrement (actes ou opérations), p.&nbsp;1 du PDF</a> ; <a href="https://dgi.gouv.ci/assets/documents/pdf/DOCTRINE_FISCALE_2022.pdf">DGI, Doctrine fiscale 2022 — régime fiscal du groupement d’intérêt économique (art. 754 : 0,3 % / 0,1 % ; apports immobiliers 4 %, art. 760 ; meubles 18 000 F, art. 765), p.&nbsp;349 du PDF</a> ; <a href="https://dgi.cgici.com/V2026/page-177.html">Code général des impôts (version HTML DGI 2026), art. 754</a></td>
-</tr>
-<tr class="even">
-<td>à partir de 2024</td>
-<td>Le droit fixe de 18 000 F (ventes de meubles, actes innomés, minimum de perception, etc.) est porté à 25 000 F ; les cessions de terrains conclues hors notaire sont expressément soumises au droit de 4 % à la charge de l’acquéreur, l’enregistrement préalable conditionnant l’arrêté de concession définitive et l’inscription au Livre foncier ; la taxe de publicité foncière sur la radiation d’hypothèque passe de 1,2 % à 0,6 %. État 2025 (dépliant DGI) : vente d’immeubles 4 %, immeubles situés à l’étranger 1,5 %, acquisitions des associations caritatives et du crédit-bailleur 2 %, levée d’option de crédit-bail 1 % ; baux à durée limitée 2,5 % (1,5 % pour le crédit-bail), baux à vie ou illimités 10 %, baux de meubles 25 000 F ; fonds de commerce 10 % ; échanges 3 % / 2 % ; partage 1 % ; formation de sociétés 0,3 % jusqu’à 5 milliards, 0,1 % au-delà ; successions 1 % à 12 %. Prélèvement sur plus-value immobilière des particuliers (art. 762) : 15 % selon le dépliant 2025, 17 % d’une plus-value forfaitaire de 20 % du prix selon le CGI 2026 (annexe fiscale 2025, art. 37) — à reconcilier.</td>
-<td><a href="https://www.dgbf.ci/wp-content/uploads/2024/03/ANNEXE-1-ANNEXE-FISCALE.pdf">Annexe fiscale à la loi de finances n° 2023-1000 du 18 décembre 2023 (budget 2024), art. 2 (droit fixe 25 000 F ; cessions de terrains hors notaire, art. 760), p.&nbsp;25-27 du PDF (pages imprimées 3-5)</a> ; <a href="https://www.dgbf.ci/wp-content/uploads/2024/03/ANNEXE-1-ANNEXE-FISCALE.pdf">Annexe fiscale pour 2024, note de présentation (taxe de publicité foncière 1,2 % → 0,6 %, art. 12), p.&nbsp;10 du PDF (page imprimée 66)</a> ; <a href="https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf">DGI, Impôts et taxes en Côte d’Ivoire, édition 2025 (Titre III, droits d’enregistrement), p.&nbsp;66 (actes des notaires, sociétés) et p.&nbsp;70-78 (mutations, baux, successions, partage) du PDF</a> ; <a href="https://dgi.cgici.com/V2026/page-177.html">Code général des impôts (version HTML DGI 2026), art. 760, 762, 765</a></td>
+<td>2025-2026</td>
+<td>brochure de la Direction générale des impôts ; code de 2026 <span class="citation" data-cites="dgi2024impotstaxes cicgi2026">(<a href="#ref-dgi2024impotstaxes" role="doc-biblioref">Direction générale des impôts, p. 73</a> et 75-76&nbsp;; <a href="#ref-cicgi2026" role="doc-biblioref">Direction générale des impôts 2026</a>, art. 713 et 760)</span></td>
+<td>constat</td>
+<td>2 %</td>
+<td>1,5 %</td>
+<td>1 %</td>
 </tr>
 </tbody>
 </table>
+</div>
+</figure>
+</div>
+</div>
+</section>
+<section id="sec-enr-societes" class="level3" data-number="3.6.2">
+<h3 data-number="3.6.2" class="anchored" data-anchor-id="sec-enr-societes"><span class="header-section-number">3.6.2</span> Les actes de sociétés : constitution et cessions de droits sociaux</h3>
+<p>Deux droits frappent la vie des sociétés : un droit dégressif sur la constitution, l’augmentation de capital et la prorogation (art. 754), et, depuis 2016, un droit proportionnel sur les cessions de parts ou d’actions (art. 764 bis).</p>
+<p><strong>La constitution des sociétés.</strong> Le capital apporté paie 0,3 % jusqu’à 5 milliards de francs et 0,1 % au-delà <span class="citation" data-cites="cicgi2026 dgi2024impotstaxes">(<a href="#ref-cicgi2026" role="doc-biblioref">Direction générale des impôts 2026</a>, art. 754&nbsp;; <a href="#ref-dgi2024impotstaxes" role="doc-biblioref">Direction générale des impôts, p. 66</a>)</span>. Les notes du code rattachent la rédaction en vigueur à l’annexe fiscale pour 2013 (art. 14), dont le texte n’est pas disponible ici ; le seuil bas du taux de 0,3 % fait l’objet d’une divergence de sources (<a href="#sec-enr-divergences" class="quarto-xref"><span>Section 3.5.1</span></a>). Pour un groupement d’intérêt économique, la doctrine de 2022 applique le même tarif à l’acte de constitution, le droit de vente de 4 % aux apports d’immeubles et le droit fixe aux apports de meubles <span class="citation" data-cites="dgi2022doctrine">(<a href="#ref-dgi2022doctrine" role="doc-biblioref">Direction générale des impôts 2022, p. 349</a>)</span>.</p>
+<p><strong>Les cessions de droits sociaux.</strong> Né en 2016, le droit proportionnel de 1 % remplace le droit fixe : l’annexe fiscale pour 2016 « a, en son article 12, soumis les opérations de cessions de droits sociaux des sociétés à un droit d’enregistrement de 1 % en lieu et place du droit fixe auquel elles étaient assujetties » <span class="citation" data-cites="ci2016af2017">(<a href="#ref-ci2016af2017" role="doc-biblioref">Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 portant Budget de l’État pour l’année 2017</a>, art. 6, p.&nbsp;34)</span>. En 2017, l’État en précise le redevable et l’ouvre à des exonérations « dans le but de favoriser la participation des nationaux aux investissements privés étrangers et de promouvoir l’actionnariat ivoirien » <span class="citation" data-cites="ci2016af2017">(<a href="#ref-ci2016af2017" role="doc-biblioref">Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 portant Budget de l’État pour l’année 2017</a>, art. 6, p.&nbsp;34)</span> :</p>
+<ul>
+<li><strong>le redevable</strong> : le droit est à la charge du cédant, et prélevé par la société de gestion et d’intermédiation ou le notaire ; l’exposé constate que nombre de cessions se font « sans que la société concernée ne soit informée », et retire la société dont les titres sont cédés des personnes imposables ;</li>
+<li><strong>les exonérations</strong> : cessions de titres cotés à la Bourse régionale des valeurs mobilières ; cessions par une personne physique étrangère à une personne ivoirienne ; cession par une société mère étrangère d’au moins 10 % des droits sociaux de sa filiale ivoirienne à des personnes ivoiriennes, exonérée totalement du droit d’enregistrement.</li>
+</ul>
+<div class="chronologie-repliable" data-titre="Actes de sociétés : taux et régime des cessions de droits sociaux et des constitutions, textes date par date, 2013-2026">
+<div id="tbl-enr-societes" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-enr-societes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tableau&nbsp;3.9&nbsp;— Actes de sociétés : textes et taux, 2013-2026
+</figcaption>
+<div aria-describedby="tbl-enr-societes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Date</th>
+<th>Texte et article</th>
+<th>Portée</th>
+<th>Ce qui change</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2013</td>
+<td>annexe fiscale 2013, art. 14 (art. 754) <span class="citation" data-cites="cicgi2026">(<a href="#ref-cicgi2026" role="doc-biblioref">Direction générale des impôts 2026</a>, art. 754)</span></td>
+<td>ajustement</td>
+<td>rédaction du tarif de constitution en vigueur ; contenu du texte non disponible ici</td>
+</tr>
+<tr class="even">
+<td><span id="r-enr-societes-2016"></span>1<sup>er</sup> janvier 2016</td>
+<td>annexe fiscale 2016 (loi n° 2015-840), art. 12 (art. 764 bis) <span class="citation" data-cites="ci2016af2017">(<a href="#ref-ci2016af2017" role="doc-biblioref">Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 portant Budget de l’État pour l’année 2017</a>, art. 6, p.&nbsp;34)</span></td>
+<td>rupture</td>
+<td>cessions de droits sociaux : droit fixe → 1 %</td>
+</tr>
+<tr class="odd">
+<td>1<sup>er</sup> janvier 2017</td>
+<td>annexe fiscale 2017, art. 6 <span class="citation" data-cites="ci2016af2017">(<a href="#ref-ci2016af2017" role="doc-biblioref">Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 portant Budget de l’État pour l’année 2017</a>, art. 6, p.&nbsp;34)</span></td>
+<td>étape de la rupture de 2016</td>
+<td>droit à la charge du cédant ; exonérations (BRVM, cessions d’étrangers à des Ivoiriens, filiales)</td>
+</tr>
+<tr class="even">
+<td>2020</td>
+<td>barème de la Direction générale des impôts <span class="citation" data-cites="dgi2020baremeenregistrement">(<a href="#ref-dgi2020baremeenregistrement" role="doc-biblioref">Direction générale des impôts 2020, p. 1</a>)</span></td>
+<td>constat</td>
+<td>constitution 0,3 % (capital de 10 millions à 5 milliards), 0,1 % au-delà ; droits sociaux 1 %</td>
+</tr>
+<tr class="odd">
+<td>2022</td>
+<td>doctrine fiscale <span class="citation" data-cites="dgi2022doctrine">(<a href="#ref-dgi2022doctrine" role="doc-biblioref">Direction générale des impôts 2022, p. 349</a>)</span></td>
+<td>constat</td>
+<td>même tarif ; apports d’immeubles 4 %, de meubles 18 000 F</td>
+</tr>
+<tr class="even">
+<td>2025-2026</td>
+<td>brochure de 2025 ; code de 2026 <span class="citation" data-cites="dgi2024impotstaxes cicgi2026">(<a href="#ref-dgi2024impotstaxes" role="doc-biblioref">Direction générale des impôts, p. 66</a>&nbsp;; <a href="#ref-cicgi2026" role="doc-biblioref">Direction générale des impôts 2026</a>, art. 754 et 764 bis)</span></td>
+<td>constat</td>
+<td>constitution 0,3 % de zéro à 5 milliards, 0,1 % au-delà ; droits sociaux 1 %</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</div>
+</section>
+<section id="sec-enr-successions" class="level3" data-number="3.6.3">
+<h3 data-number="3.6.3" class="anchored" data-anchor-id="sec-enr-successions"><span class="header-section-number">3.6.3</span> Les successions et les donations</h3>
+<p>Refondu en 2017, le droit de mutation par décès se calcule sur la part nette de chaque ayant droit, après un abattement porté de 20 à 100 millions de francs, par un barème de 1 % à 12 % selon le lien de parenté.</p>
+<p>L’exposé des motifs de l’annexe fiscale pour 2017 porte sur l’ancien régime un jugement d’ensemble : il « n’est pas adapté aux évolutions de notre société car il ne favorise pas la liquidation des successions notamment en raison de ses taux d’imposition élevés qui dans certains cas, peuvent atteindre 45 % » ; l’abattement de 20 000 000 F « n’est pas significatif », et le régime ne prend pas assez en compte « certains liens de parenté qui constituent pourtant une valeur sociale centrale », notamment les frères et sœurs. Il en tire des conséquences sociales et budgétaires : « de nombreuses successions sont en souffrance et ne sont pas liquidées », et le Trésor est « privé des droits qu’il ne peut recouvrer ». La loi entend donc adapter le dispositif « aux dimensions parentales africaines » et « aux meilleures pratiques qu’offrent les législations de certains pays », et « réduire les coûts des droits de succession » <span class="citation" data-cites="ci2016af2017">(<a href="#ref-ci2016af2017" role="doc-biblioref">Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 portant Budget de l’État pour l’année 2017</a>, art. 3, p.&nbsp;26-27)</span>.</p>
+<div id="tbl-enr-bareme-successions" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-enr-bareme-successions-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tableau&nbsp;3.10&nbsp;— Barème des droits de mutation par décès depuis le 1<sup>er</sup> janvier 2017 (art. 735)
+</figcaption>
+<div aria-describedby="tbl-enr-bareme-successions-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Lien de parenté</th>
+<th>Fraction de part nette taxable (F)</th>
+<th>Taux</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ligne directe et entre époux</td>
+<td>jusqu’à 2 500 000</td>
+<td>1 %</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>de 2 500 000 à 10 000 000</td>
+<td>2,5 %</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>de 10 000 000 à 50 000 000</td>
+<td>4 %</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>au-delà de 50 000 000</td>
+<td>5 %</td>
+</tr>
+<tr class="odd">
+<td>Frères et sœurs</td>
+<td>jusqu’à 10 000 000</td>
+<td>6 %</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>au-delà de 10 000 000</td>
+<td>8,5 %</td>
+</tr>
+<tr class="odd">
+<td>Parents jusqu’au 4<sup>e</sup> degré</td>
+<td>toute la part</td>
+<td>10 %</td>
+</tr>
+<tr class="even">
+<td>Parents au-delà du 4<sup>e</sup> degré et non-parents</td>
+<td>toute la part</td>
+<td>12 %</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Note de lecture : chaque taux s’applique à la fraction de la part nette taxable comprise dans la tranche ; la part nette taxable est la part recueillie diminuée de l’abattement. Montants en francs CFA courants. Source : annexe fiscale pour 2017, art. 3 <span class="citation" data-cites="ci2016af2017">(<a href="#ref-ci2016af2017" role="doc-biblioref">Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 portant Budget de l’État pour l’année 2017</a>, art. 3, p.&nbsp;28-29)</span> ; code de 2026 <span class="citation" data-cites="cicgi2026">(<a href="#ref-cicgi2026" role="doc-biblioref">Direction générale des impôts 2026</a>, art. 735)</span>.</p>
+<ul>
+<li><strong>L’abattement</strong> passe de 20 000 000 F à 100 000 000 F sur la part de chaque enfant, ascendant, du conjoint survivant et, nouveauté, de chaque frère et sœur ; il est de 150 000 000 F pour un enfant présentant un handicap physique ou mental grave (art. 737) <span class="citation" data-cites="ci2016af2017">(<a href="#ref-ci2016af2017" role="doc-biblioref">Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 portant Budget de l’État pour l’année 2017</a>, art. 3, p.&nbsp;28-29)</span>.</li>
+<li><strong>La maison familiale</strong> : l’immeuble habité par le conjoint survivant est retenu pour la moitié de sa valeur vénale, avant déduction de l’abattement <span class="citation" data-cites="ci2016af2017">(<a href="#ref-ci2016af2017" role="doc-biblioref">Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 portant Budget de l’État pour l’année 2017</a>, art. 3, p.&nbsp;29)</span>.</li>
+<li><strong>Le paiement</strong> : l’exposé propose aussi le paiement fractionné pour les parts de sociétés par actions et un paiement différé lorsque l’actif comprend des biens qui ne peuvent être liquidés avant plusieurs années, comme des plantations pas encore en production <span class="citation" data-cites="ci2016af2017">(<a href="#ref-ci2016af2017" role="doc-biblioref">Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 portant Budget de l’État pour l’année 2017</a>, art. 3, p.&nbsp;26-28)</span>.</li>
+</ul>
+<p>Le barème s’applique aussi aux donations : la brochure de 2025 indique 1 % à 12 % « pour les mutations entre vifs et les mutations par décès » <span class="citation" data-cites="dgi2024impotstaxes">(<a href="#ref-dgi2024impotstaxes" role="doc-biblioref">Direction générale des impôts, p. 77</a>)</span>.</p>
+<div class="chronologie-repliable" data-titre="Successions et donations : barème, abattements et mesures de 2017, textes date par date, avant 2017-2026">
+<div id="tbl-enr-successions" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-enr-successions-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tableau&nbsp;3.11&nbsp;— Successions et donations : textes, taux et abattements, avant 2017-2026
+</figcaption>
+<div aria-describedby="tbl-enr-successions-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Date</th>
+<th>Texte et article</th>
+<th>Portée</th>
+<th>Ce qui change</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>avant 2017</td>
+<td>Code général des impôts <span class="citation" data-cites="ci2016af2017">(<a href="#ref-ci2016af2017" role="doc-biblioref">Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 portant Budget de l’État pour l’année 2017</a>, art. 3, p.&nbsp;26)</span></td>
+<td>état antérieur</td>
+<td>barème progressif pouvant atteindre 45 % ; abattement de 20 000 000 F, sans les frères et sœurs</td>
+</tr>
+<tr class="even">
+<td><span id="r-enr-successions-2017"></span>1<sup>er</sup> janvier 2017</td>
+<td>annexe fiscale 2017, art. 3 (art. 735) <span class="citation" data-cites="ci2016af2017">(<a href="#ref-ci2016af2017" role="doc-biblioref">Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 portant Budget de l’État pour l’année 2017</a>, art. 3, p.&nbsp;28-29)</span></td>
+<td>rupture</td>
+<td>barème de 1 % à 12 % par lien de parenté (<a href="#tbl-enr-bareme-successions" class="quarto-xref">tableau&nbsp;<span>3.10</span></a>)</td>
+</tr>
+<tr class="odd">
+<td>1<sup>er</sup> janvier 2017</td>
+<td>même article (art. 737)</td>
+<td>rupture (même texte)</td>
+<td>abattement 20 000 000 → 100 000 000 F, étendu aux frères et sœurs ; 150 000 000 F pour l’enfant gravement handicapé ; abattement de 50 % sur l’immeuble habité par le conjoint survivant</td>
+</tr>
+<tr class="even">
+<td>1<sup>er</sup> janvier 2017</td>
+<td>même article (art. 545, 738, 751), selon l’exposé des motifs <span class="citation" data-cites="ci2016af2017">(<a href="#ref-ci2016af2017" role="doc-biblioref">Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 portant Budget de l’État pour l’année 2017</a>, art. 3, p.&nbsp;26-28)</span></td>
+<td>étape</td>
+<td>paiement fractionné des parts de sociétés par actions et paiement différé ; réduction d’impôt pour enfant à charge doublée ; exploitations agricoles attribuées à un seul copartageant exonérées des droits de soulte jusqu’à 10 000 000 F (au lieu de 1 000 000 F)</td>
+</tr>
+<tr class="odd">
+<td>2025-2026</td>
+<td>brochure de 2025 ; code de 2026 <span class="citation" data-cites="dgi2024impotstaxes cicgi2026">(<a href="#ref-dgi2024impotstaxes" role="doc-biblioref">Direction générale des impôts, p. 77</a>&nbsp;; <a href="#ref-cicgi2026" role="doc-biblioref">Direction générale des impôts 2026</a>, art. 735 et 737)</span></td>
+<td>constat</td>
+<td>barème de 1 % à 12 % ; successions d’actif brut inférieur à 300 000 F exonérées</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</div>
+<!-- TODO (rédacteur) : abattement successoral (20 → 100 M F) et seuils du barème en francs CFA constants, quand un indice des prix sera réuni (règle 9). -->
+</section>
+<section id="sec-enr-plus-value" class="level3" data-number="3.6.4">
+<h3 data-number="3.6.4" class="anchored" data-anchor-id="sec-enr-plus-value"><span class="header-section-number">3.6.4</span> Le prélèvement sur les plus-values immobilières</h3>
+<p>Les particuliers et les sociétés de personnes non soumis à l’impôt sur les bénéfices qui cèdent un immeuble paient, à l’enregistrement de la vente, un prélèvement sur la plus-value réalisée (art. 762). Son taux en 2026 fait l’objet d’une divergence entre la brochure de la Direction générale des impôts (15 % de la plus-value) et le code (17 % d’une plus-value forfaitaire égale à 20 % du prix, soit 3,4 % du prix) <span class="citation" data-cites="dgi2024impotstaxes cicgi2026">(<a href="#ref-dgi2024impotstaxes" role="doc-biblioref">Direction générale des impôts, p. 73‑74</a>&nbsp;; <a href="#ref-cicgi2026" role="doc-biblioref">Direction générale des impôts 2026</a>, art. 762)</span> (<a href="#sec-enr-divergences" class="quarto-xref"><span>Section 3.5.1</span></a>).</p>
+<!-- TODO (documentaliste) : date de création du prélèvement de l'art. 762 et texte de l'annexe fiscale pour 2025, art. 37 ; sans eux, ni l'évolution ni le tableau replié de ce régime ne peuvent être donnés. -->
+</section>
+</section>
+<section id="sec-enr-rendement" class="level2" data-number="3.7">
+<h2 data-number="3.7" class="anchored" data-anchor-id="sec-enr-rendement"><span class="header-section-number">3.7</span> Ce que rapportent les droits d’enregistrement</h2>
+<p>Le produit des droits d’enregistrement se lira d’abord dans les chiffres budgétaires (prévisions des lois de finances, puis recouvrements), et seulement ensuite, séparément, dans les comptes nationaux, dont le produit intérieur brut et ses bases sont présentés en annexe (<a href="_annexe_comptes_nation.html" class="quarto-xref"><span>Annexe A</span></a>). Aucune série de ce produit n’est encore établie pour ce chapitre.</p>
+<!-- TODO (documentaliste) : série du produit des droits d'enregistrement — lignes « Droits de timbre et d'enregistrement » et « Droits d'enregistrement » des lois de finances (2012, 2014 et 2024 sont au corpus) et des lois de règlement ; recouvrements de la DGI ; marquer les réformes de 2013-2015, 2017 et 2024 sur la figure ; part du PIB en base 2015 avec renvoi à l'annexe. -->
 </section>
 <section id="base-législative" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="base-législative">Base législative</h2>
@@ -286,6 +1253,38 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 
 
+<div id="refs" class="references csl-bib-body" role="list">
+<div id="ref-ci2011af2012" class="csl-entry" role="listitem">
+Annexe fiscale à l’ordonnance n° 2011-480 du 28 décembre 2011 portant Budget de l’État pour l’année 2012 <a href="https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf">https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf</a>.
+</div>
+<div id="ref-ci2023af2024" class="csl-entry" role="listitem">
+Annexe fiscale à la loi de finances n° 2023-1000 du 18 décembre 2023 portant Budget de l’État pour l’année 2024 <a href="https://www.dgbf.ci/wp-content/uploads/2024/03/ANNEXE-1-ANNEXE-FISCALE.pdf">https://www.dgbf.ci/wp-content/uploads/2024/03/ANNEXE-1-ANNEXE-FISCALE.pdf</a>.
+</div>
+<div id="ref-ci2016af2017" class="csl-entry" role="listitem">
+Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 portant Budget de l’État pour l’année 2017 <a href="https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf">https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf</a>.
+</div>
+<div id="ref-ci2018af2019" class="csl-entry" role="listitem">
+Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 portant Budget de l’État pour l’année 2019 <a href="https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf">https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf</a>.
+</div>
+<div id="ref-dgi2020baremeenregistrement" class="csl-entry" role="listitem">
+Direction générale des impôts (2020), Barème de coûts en matière d’enregistrement (actes ou opérations) <a href="https://www.dgi.gouv.ci/assets/documents/muation%20immobiliere/Bareme_couts_matiere_enregistrement_actes.pdf">https://www.dgi.gouv.ci/assets/documents/muation%20immobiliere/Bareme_couts_matiere_enregistrement_actes.pdf</a>.
+</div>
+<div id="ref-cicgi2026" class="csl-entry" role="listitem">
+Direction générale des impôts (2026), Code général des impôts, édition 2026 (version en ligne), Livre des droits d’enregistrement <a href="https://dgi.cgici.com/V2026/page-177.html">https://dgi.cgici.com/V2026/page-177.html</a>.
+</div>
+<div id="ref-dgi2022doctrine" class="csl-entry" role="listitem">
+Direction générale des impôts (2022), Doctrine fiscale 2022 <a href="https://dgi.gouv.ci/assets/documents/pdf/DOCTRINE_FISCALE_2022.pdf">https://dgi.gouv.ci/assets/documents/pdf/DOCTRINE_FISCALE_2022.pdf</a>.
+</div>
+<div id="ref-dgi2024impotstaxes" class="csl-entry" role="listitem">
+Direction générale des impôts, Impôts et taxes en Côte d’Ivoire : tableau synoptique du dispositif fiscal ivoirien <a href="https://www.dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D’IVOIRE%20.pdf">https://www.dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D’IVOIRE%20.pdf</a>.
+</div>
+<div id="ref-dgi2024systemefiscal" class="csl-entry" role="listitem">
+Direction générale des impôts (2024), Le système fiscal ivoirien <a href="https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf">https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf</a>.
+</div>
+<div id="ref-cigouv2015ccm" class="csl-entry" role="listitem">
+Gouvernement de Côte d’Ivoire (2015), Communiqué du Conseil des ministres du mercredi 22 avril 2015 <a href="https://www.gouv.ci/uploads/publications/1429777206CCM_220415_Vf.pdf">https://www.gouv.ci/uploads/publications/1429777206CCM_220415_Vf.pdf</a>.
+</div>
+</div>
 </section>
 
 </main> <!-- /main -->
@@ -350,8 +1349,546 @@ ul.task-list li input[type="checkbox"] {
   "pression-fiscale": {
     "terme": "Pression fiscale",
     "definition": "Rapport entre les recettes fiscales (ou les prélèvements obligatoires) et le produit intérieur brut, exprimé en pourcentage. Il mesure le poids du prélèvement public dans l'économie ; un ratio incluant les dons en constitue un majorant."
+  },
+  "droits-enregistrement": {
+    "terme": "Droits d'enregistrement",
+    "definition": "Impôt perçu par l'administration de l'Enregistrement lorsqu'un acte ou une opération est présenté à la formalité de l'enregistrement : ventes et échanges d'immeubles, baux, cessions de fonds de commerce, actes de sociétés, successions et donations. Il est proportionnel, progressif ou fixe selon la nature de l'acte (Code général des impôts, Livre des droits d'enregistrement)."
+  },
+  "droit-mutation": {
+    "terme": "Droit de mutation",
+    "definition": "Droit d'enregistrement dû sur le transfert de propriété, ou d'un élément du droit de propriété, d'un bien. La mutation est à titre onéreux quand elle se fait moyennant un prix (vente, échange, bail) ; à titre gratuit quand elle se fait sans contrepartie (succession, donation)."
+  },
+  "droit-fixe": {
+    "terme": "Droit fixe d'enregistrement",
+    "definition": "Droit d'enregistrement d'un montant forfaitaire, indépendant de la valeur de l'acte, par opposition au droit proportionnel, qui est un pourcentage d'une base (prix, valeur, loyers). Il frappe notamment les ventes et les baux de meubles et les actes que la loi ne tarife pas autrement ; il est de 25 000 francs CFA depuis 2024."
+  },
+  "credit-bail": {
+    "terme": "Crédit-bail immobilier",
+    "definition": "Financement par lequel un établissement (le crédit-bailleur) acquiert un immeuble et le loue à une entreprise (le preneur), qui peut en devenir propriétaire en levant une option d'achat au terme du contrat. Depuis 2012, ses trois opérations (acquisition par le crédit-bailleur, loyers, levée d'option) ont des droits d'enregistrement réduits."
   }
 }
+</script>
+<script>
+// Met en forme les légendes des tableaux et des figures (voir legendes.scss) : le numéro
+// (« Tableau 2.3 », « جدول 2.3 ») est isolé dans un <span> stylable.
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll("figure.quarto-float > figcaption.quarto-float-caption").forEach(cap => {
+    const m = cap.innerHTML.match(/^\s*([^\s<]+(?:&nbsp;|\s)[\d.]+)/);
+    if (m) cap.innerHTML = cap.innerHTML.replace(m[1], `<span class="legende-num">${m[1]}</span>`);
+  });
+});
+</script>
+
+<script>
+// Références bibliographiques repliables, repliées par défaut. La liste (#refs) est placée
+// dans un <details> ; un appel de citation ou une adresse en #ref-… la déplie avant de
+// défiler jusqu'à l'entrée. Les infobulles des citations lisent les entrées dans le DOM :
+// elles fonctionnent liste repliée.
+document.addEventListener("DOMContentLoaded", () => {
+  const refs = document.getElementById("refs");
+  if (!refs || refs.closest("details")) return;
+  // Un livre qui regroupe sa bibliographie dans une annexe « Références » (rémunérations
+  // publiques) voit Quarto masquer la liste de fin de chapitre : ne rien replier, sans quoi le
+  // bloc s'ouvrirait sur une liste invisible.
+  if (getComputedStyle(refs).display === "none") return;
+  const n = refs.querySelectorAll(".csl-entry").length;
+  if (!n) return;
+  // Une page qui n'est faite que de la bibliographie (annexe « Références ») reste dépliée.
+  const texte = [...document.querySelectorAll("main p")].filter(p => !refs.contains(p)).length;
+  if (texte < 2) return;
+  const ar = document.documentElement.dir === "rtl" || document.documentElement.lang === "ar";
+  const details = document.createElement("details");
+  details.className = "references-repliables";
+  const summary = document.createElement("summary");
+  summary.textContent = ar ? `المراجع (${n})` : `Références (${n})`;
+  details.appendChild(summary);
+  refs.parentNode.insertBefore(details, refs);
+  details.appendChild(refs);
+  const ouvrir = (id) => {
+    const cible = id && document.getElementById(id);
+    if (cible && details.contains(cible)) {
+      details.open = true;
+      cible.scrollIntoView();
+    }
+  };
+  ouvrir(decodeURIComponent(location.hash.slice(1)));
+  window.addEventListener("hashchange", () => ouvrir(decodeURIComponent(location.hash.slice(1))));
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest('a[href^="#ref-"]');
+    if (a) ouvrir(decodeURIComponent(a.getAttribute("href").slice(1)));
+  });
+});
+</script>
+
+<script>
+// Chronologies repliables. Un bloc `.chronologie-repliable` (attribut `titre`) — la longue
+// liste des textes d'un dispositif, date par date — est placé dans un <details> replié ; les
+// ruptures qu'il détaille restent au premier plan, au-dessus. Un renvoi ou une adresse vers un
+// élément du bloc (#tbl-…) le déplie avant de défiler ; l'impression le déplie aussi. Sans
+// script, et en PDF, le bloc reste simplement visible.
+document.addEventListener("DOMContentLoaded", () => {
+  const blocs = [...document.querySelectorAll("div.chronologie-repliable")].map(div => {
+    const details = document.createElement("details");
+    details.className = "chronologie-repliable";
+    const summary = document.createElement("summary");
+    summary.textContent = div.dataset.titre || div.getAttribute("titre") || "…";
+    details.appendChild(summary);
+    div.parentNode.insertBefore(details, div);
+    details.appendChild(div);
+    return details;
+  });
+  if (!blocs.length) return;
+  const ouvrir = (id) => {
+    const cible = id && document.getElementById(id);
+    const details = cible && blocs.find(d => d.contains(cible));
+    if (details) {
+      details.open = true;
+      // Une ligne de registre visée (#r-…) est centrée et surlignée, pour qu'on la retrouve
+      // dans un tableau de vingt lignes.
+      const ligne = cible.closest("tr");
+      document.querySelectorAll("tr.ligne-visee").forEach(tr => tr.classList.remove("ligne-visee"));
+      if (ligne) {
+        ligne.classList.add("ligne-visee");
+        ligne.scrollIntoView({ block: "center" });
+      } else {
+        cible.scrollIntoView();
+      }
+    }
+  };
+  ouvrir(decodeURIComponent(location.hash.slice(1)));
+  window.addEventListener("hashchange", () => ouvrir(decodeURIComponent(location.hash.slice(1))));
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest('a[href^="#"]');
+    if (a) ouvrir(decodeURIComponent(a.getAttribute("href").slice(1)));
+  });
+  window.addEventListener("beforeprint", () => blocs.forEach(d => { d.open = true; }));
+});
+</script>
+
+<script>
+// Renvois homogènes : une seule façon d'interagir pour tout ce qui, dans la phrase, renvoie
+// ailleurs — texte de loi (`#r-…`, ligne d'une chronologie), notion du glossaire (`#g-…`),
+// section, tableau ou figure (`a.quarto-xref`), référence bibliographique.
+//   1. le mot porte un soulignement pointillé (classe `renvoi-infobulle`, legendes.scss) ;
+//   2. au survol et au focus clavier, une infobulle donne l'essentiel ;
+//   3. l'infobulle est interactive : son pied porte un lien « Voir… » ; le clic sur le mot
+//      mène au même endroit ;
+//   4. tout saut DANS la page fait paraître un bouton « Revenir au texte » ; Échap et le
+//      bouton « précédent » du navigateur ramènent au même point.
+// Les infobulles des lois et des notions sont construites ici, avec la configuration que
+// Quarto donne aux siennes (thème « quarto ») ; celles des renvois et des citations restent
+// celles de Quarto, complétées d'une étiquette et d'un pied. Sans tippy, le mot reçoit un
+// attribut `title` ; sans la ligne de registre ou sans les données du glossaire
+// (`_glossaire.infobulles.html`, engendré par scripts/build_glossary.py), rien ne se passe.
+document.addEventListener("DOMContentLoaded", () => {
+  const principal = document.querySelector("main") || document.body;
+  const ar = document.documentElement.dir === "rtl" || document.documentElement.lang === "ar";
+  const L = ar ? {
+    loi: "نص قانوني", notion: "المعجم", tbl: "جدول", fig: "شكل", sec: "قسم", ref: "مرجع",
+    voirLoi: "انظر في التسلسل الزمني", voirNotion: "انظر في المعجم", voirTbl: "انظر الجدول",
+    voirFig: "انظر الشكل", voirSec: "انظر القسم", voirRef: "انظر المرجع", voir: "انظر",
+    source: "المصدر", retour: "↪ العودة إلى النص", fleche: " ←", deux: " : ",
+  } : {
+    loi: "Texte de loi", notion: "Glossaire", tbl: "Tableau", fig: "Figure", sec: "Section",
+    ref: "Référence", voirLoi: "Voir dans la chronologie", voirNotion: "Voir au glossaire",
+    voirTbl: "Voir le tableau", voirFig: "Voir la figure", voirSec: "Voir la section",
+    voirRef: "Voir la référence", voir: "Voir", source: "Source",
+    retour: "↩ Revenir au texte", fleche: " →", deux: " : ",
+  };
+
+  // ── Petits outils ─────────────────────────────────────────────────────────────────
+  const el = (balise, classe, texte) => {
+    const e = document.createElement(balise);
+    if (classe) e.className = classe;
+    if (texte) e.textContent = texte;
+    return e;
+  };
+  // Coupe à la fin d'un mot, sans jamais rendre plus de `n` caractères.
+  const abreger = (texte, n) => {
+    const t = (texte || "").replace(/\s+/g, " ").trim();
+    if (t.length <= n) return t;
+    const coupe = t.slice(0, n);
+    return coupe.slice(0, Math.max(coupe.lastIndexOf(" "), n - 40)).replace(/[\s,;:(«—–-]+$/, "") + "…";
+  };
+  // Un contenu cloné ne doit garder aucun `id` : l'infobulle est insérée près du mot, donc
+  // AVANT la cible dans la page, et `getElementById` rendrait la copie au lieu de l'original.
+  const sansIds = (noeud) => {
+    noeud.querySelectorAll("[id]").forEach(e => e.removeAttribute("id"));
+    noeud.querySelectorAll(".renvoi-infobulle").forEach(e => e.classList.remove("renvoi-infobulle"));
+    return noeud;
+  };
+  const pied = (href, libelle) => {
+    const p = el("div", "infobulle-pied");
+    const a = el("a", "", libelle + L.fleche);
+    a.setAttribute("href", href);
+    p.appendChild(a);
+    return p;
+  };
+  const cibleDe = (a) => {
+    const href = a.getAttribute("href") || "";
+    if (!href.startsWith("#") || href.length < 2) return null;
+    try { return document.getElementById(decodeURIComponent(href.slice(1))); } catch { return null; }
+  };
+
+  // ── Contenu des infobulles ────────────────────────────────────────────────────────
+  // Texte de loi : la ligne du registre visée — sa date (cellule de l'ancre), sa référence
+  // complète telle que rendue (première cellule qui porte une citation), et le changement
+  // (dernière cellule), abrégé.
+  const contenuLoi = (a) => {
+    const cible = cibleDe(a);
+    const ligne = cible && cible.closest("tr");
+    if (!ligne) return null;
+    const cellules = [...ligne.children];
+    const cDate = cible.closest("td, th");
+    const cRef = cellules.find(c => c.querySelector(".citation")) || null;
+    const cFin = cellules[cellules.length - 1];
+    const entetes = [...(ligne.closest("table")?.querySelectorAll("thead th") || [])];
+    const boite = el("div", "infobulle infobulle-loi");
+    boite.appendChild(el("div", "infobulle-famille", L.loi));
+    if (cRef) {
+      const titre = el("div", "infobulle-titre");
+      titre.innerHTML = cRef.innerHTML;
+      boite.appendChild(sansIds(titre));
+    }
+    if (cDate && cDate !== cRef) {
+      const entete = entetes[cellules.indexOf(cDate)]?.textContent.trim();
+      boite.appendChild(el("div", "infobulle-meta",
+        (entete ? entete + L.deux : "") + cDate.textContent.trim()));
+    }
+    if (cFin && cFin !== cRef && cFin !== cDate) {
+      boite.appendChild(el("div", "infobulle-corps", abreger(cFin.textContent, 260)));
+    }
+    boite.appendChild(pied(a.getAttribute("href"), L.voirLoi));
+    return boite;
+  };
+
+  // Notion du glossaire : terme, équivalent dans l'autre langue, définition abrégée, source.
+  let notions = {};
+  try {
+    const bloc = document.getElementById("glossaire-infobulles");
+    if (bloc) notions = JSON.parse(bloc.textContent) || {};
+  } catch { notions = {}; }
+  const notionDe = (a) => {
+    const m = (a.getAttribute("href") || "").match(/#g-([a-z0-9-]+)$/);
+    return m ? notions[m[1]] : undefined;
+  };
+  const contenuNotion = (a) => {
+    const n = notionDe(a);
+    if (!n) return null;
+    const boite = el("div", "infobulle infobulle-notion");
+    boite.appendChild(el("div", "infobulle-famille", L.notion));
+    const titre = el("div", "infobulle-titre", n.acronyme ? `${n.terme} (${n.acronyme})` : n.terme);
+    boite.appendChild(titre);
+    if (n.autre) {
+      const autre = el("div", "infobulle-meta infobulle-autre", n.autre);
+      autre.setAttribute("lang", ar ? "fr" : "ar");
+      autre.setAttribute("dir", ar ? "ltr" : "rtl");
+      boite.appendChild(autre);
+    }
+    if (n.definition) boite.appendChild(el("div", "infobulle-corps", abreger(n.definition, 340)));
+    if (n.source) boite.appendChild(el("div", "infobulle-source", L.source + L.deux + n.source));
+    boite.appendChild(pied(a.getAttribute("href"), L.voirNotion));
+    return boite;
+  };
+
+  // ── Pose des infobulles ───────────────────────────────────────────────────────────
+  // Même configuration que les infobulles de Quarto (fonction `tippyHover` de la page), au
+  // placement près : popper lit « start » comme « gauche », d'où « end » en arabe.
+  const placement = ar ? "bottom-end" : "bottom-start";
+  const armes = new WeakSet();  // écrans tactiles : liens dont l'infobulle vient d'être ouverte
+  const marquer = (a, famille) => {
+    a.classList.add("renvoi-infobulle");
+    a.dataset.famille = famille;
+  };
+  const poser = (a, famille, construire) => {
+    if (a._tippy) return;
+    marquer(a, famille);
+    if (!window.tippy) {
+      // Repli sans tippy : l'essentiel en infobulle native du navigateur.
+      const c = construire(a);
+      if (c) {
+        c.querySelector(".infobulle-pied")?.remove();
+        a.setAttribute("title", [...c.children].map(e => e.textContent.trim()).filter(Boolean).join(" — "));
+      }
+      return;
+    }
+    window.tippy(a, {
+      allowHTML: true, maxWidth: 500, delay: 100, arrow: false, interactive: true,
+      interactiveBorder: 10, theme: "quarto", placement,
+      appendTo: (r) => r.parentElement,
+      content: "",
+      onCreate: (i) => { i.popper.dataset.famille = famille; },
+      // Le contenu n'est construit qu'à la première ouverture : une page porte des centaines
+      // de liens de glossaire.
+      onShow: (i) => {
+        if (i._construit) return;
+        const c = construire(a);
+        if (!c) return false;
+        i.setContent(c);
+        i._construit = true;
+      },
+      onHidden: () => armes.delete(a),
+    });
+  };
+  const dansLeTexte = (a) => !a.classList.contains("anchorjs-link") && !a.closest("nav, .tippy-box");
+  principal.querySelectorAll('a[href^="#r-"]').forEach(a => {
+    if (dansLeTexte(a) && cibleDe(a)?.closest("tr")) poser(a, "loi", contenuLoi);
+  });
+  principal.querySelectorAll('a[href*="#g-"]').forEach(a => {
+    // Le lien de bascule vers l'autre langue (« ../../ar/… ») n'est pas un renvoi de notion.
+    if (dansLeTexte(a) && !a.getAttribute("href").startsWith("../") && notionDe(a)) {
+      poser(a, "notion", contenuNotion);
+    }
+  });
+
+  // Colonne de textes des tableaux ENGENDRÉS (bloc `.tableau-engendre`, posé par
+  // le script de tableaux du pays) : la colonne dont l'en-tête est exactement « Texte » ou
+  // « النصّ » est masquée, et son contenu rendu — citations résolues, liens compris — passe
+  // dans une infobulle « Texte de loi » portée par la première cellule non vide de la ligne,
+  // rendue focalisable. Une cellule de textes vide ou réduite à « — » ne pose aucun signal.
+  // Sans ce script, à l'impression et en PDF, la colonne reste visible. Pour les lecteurs
+  // d'écran, la référence est reprise en texte masqué à la suite de la cellule porteuse.
+  const ENTETES_TEXTES = ["Texte", "النصّ"];
+  const propre = (c) => c.textContent.replace(/\s+/g, " ").trim();
+  document.querySelectorAll(".tableau-engendre table").forEach(table => {
+    const entetes = [...table.querySelectorAll("thead tr:first-child > th")];
+    const k = entetes.findIndex(th => ENTETES_TEXTES.includes(propre(th)));
+    // Rien à faire sans colonne de textes, ni si elle est la seule ou la première utile.
+    if (k < 0 || entetes.length < 2) return;
+    // Une cellule fusionnée décalerait les colonnes : on laisse alors le tableau tel quel.
+    const lignes = [...table.querySelectorAll("tbody > tr")];
+    if ([...table.querySelectorAll("th, td")].some(c => c.colSpan > 1 || c.rowSpan > 1)) return;
+    if (lignes.some(tr => tr.cells.length !== entetes.length)) return;
+    const libelle = propre(entetes[k]);
+    lignes.forEach(tr => {
+      const source = tr.cells[k];
+      const texte = propre(source);
+      if (!texte || /^[—–-]$/.test(texte)) return;
+      const porteuse = [...tr.cells].find((c, i) => i !== k && propre(c) && !/^[—–-]$/.test(propre(c)));
+      if (!porteuse) return;
+      // Le contenu de la cellule porteuse est enveloppé (hors bascule d'arborescence) : le
+      // soulignement et l'infobulle s'attachent au texte, non à toute la case.
+      const mot = el("span");
+      mot.tabIndex = 0;
+      [...porteuse.childNodes].filter(n => !(n.classList && n.classList.contains("bascule")))
+        .forEach(n => mot.appendChild(n));
+      porteuse.appendChild(mot);
+      const lu = el("span", "visually-hidden", ` (${libelle}${L.deux}${texte})`);
+      porteuse.appendChild(lu);
+      poser(mot, "loi", () => {
+        const boite = el("div", "infobulle infobulle-loi");
+        boite.appendChild(el("div", "infobulle-famille", L.loi));
+        const titre = el("div", "infobulle-titre");
+        titre.innerHTML = source.innerHTML;
+        boite.appendChild(sansIds(titre));
+        return boite;
+      });
+    });
+    table.classList.add("colonne-textes-reportee");
+    [entetes[k], ...lignes.map(tr => tr.cells[k])].forEach(c => c.classList.add("colonne-textes"));
+    const cols = table.querySelectorAll("colgroup > col");
+    if (cols.length === entetes.length) cols[k].classList.add("colonne-textes");
+  });
+
+  // Infobulles de Quarto (renvois et citations) : posées par un script qui s'exécute APRÈS
+  // celui-ci, d'où le report. On ne touche ni à leur contenu ni à leur déclenchement : à
+  // l'ouverture, on leur ajoute l'étiquette de famille et le pied « Voir… », et l'on retire
+  // les `id` du contenu cloné. Un renvoi vers un AUTRE chapitre est lu par `fetch()`, refusé
+  // en `file://` : son infobulle se réduit alors à l'étiquette et au pied.
+  const habiller = (a, famille, etiquette, voir) => {
+    marquer(a, famille);
+    const i = a._tippy;
+    if (!i) return;
+    i.popper.dataset.famille = famille;
+    i.setProps({
+      placement,
+      onMount: (inst) => {
+        const contenu = inst.popper.querySelector(".tippy-content");
+        if (!contenu || contenu.querySelector(":scope > .infobulle-pied")) return;
+        // Renvoi vers un élément d'un AUTRE chapitre : Quarto ne sait pas en extraire la
+        // cible (il rend le début du chapitre, ou rien en `file://`). On s'en tient au nom
+        // du renvoi et au lien.
+        const href = a.getAttribute("href") || "";
+        if (!href.startsWith("#") && href.includes("#")) {
+          contenu.replaceChildren(el("div", "infobulle-titre", a.textContent.trim()));
+        }
+        sansIds(contenu);
+        contenu.classList.add("infobulle", "infobulle-native");
+        contenu.prepend(el("div", "infobulle-famille", etiquette));
+        contenu.appendChild(pied(a.getAttribute("href"), voir));
+      },
+      onHidden: () => armes.delete(a),
+    });
+  };
+  setTimeout(() => {
+    principal.querySelectorAll("a.quarto-xref").forEach(a => {
+      if (!dansLeTexte(a)) return;
+      const m = (a.getAttribute("href") || "").match(/#(tbl|fig|sec)-/);
+      const sorte = m ? m[1] : "sec";
+      habiller(a, "renvoi", L[sorte], L["voir" + sorte[0].toUpperCase() + sorte.slice(1)]);
+    });
+    principal.querySelectorAll('a[role="doc-biblioref"]').forEach(a => {
+      if (dansLeTexte(a)) habiller(a, "reference", L.ref, L.voirRef);
+    });
+  }, 0);
+
+  // ── Écrans tactiles ───────────────────────────────────────────────────────────────
+  // Le premier toucher ouvre l'infobulle sans suivre le lien ; le lien du pied, ou un second
+  // toucher sur le mot, mène à la cible. En phase de capture, pour précéder les autres écoutes.
+  let tactile = false;
+  document.addEventListener("pointerdown", (e) => { tactile = e.pointerType === "touch"; }, true);
+  document.addEventListener("click", (e) => {
+    if (!tactile || !e.target.closest) return;
+    const a = e.target.closest("a.renvoi-infobulle");
+    if (!a || !a._tippy || armes.has(a)) return;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    armes.add(a);
+    a._tippy.show();
+  }, true);
+
+  // ── Aller et revenir ──────────────────────────────────────────────────────────────
+  // Un clic sur un lien qui mène ailleurs DANS la page (ligne de registre, tableau, figure,
+  // section, référence, note) mémorise le mot d'où l'on part et sa hauteur à l'écran. Le
+  // retour passe toujours par l'historique : le bouton et Échap appellent `history.back()`,
+  // de sorte que le bouton « précédent » du navigateur fait exactement la même chose.
+  const pile = [];
+  const bouton = el("button", "retour-au-texte", L.retour);
+  bouton.type = "button";
+  bouton.hidden = true;
+  document.body.appendChild(bouton);
+  const revenir = () => { if (pile.length) history.back(); };
+  bouton.addEventListener("click", revenir);
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "Escape") return;
+    // Échap dans un champ de saisie (la recherche du livre) garde son sens habituel.
+    if (e.target.closest && e.target.closest("input, textarea, select, [contenteditable], #quarto-search, .aa-Panel")) return;
+    if (window.tippy?.hideAll) window.tippy.hideAll({ duration: 0 });
+    if (!bouton.hidden) revenir();
+  });
+  document.addEventListener("click", (e) => {
+    if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a || !principal.contains(a) || a.closest("nav")) return;
+    if (a.classList.contains("anchorjs-link") || a.getAttribute("role") === "doc-backlink") return;
+    if (!cibleDe(a)) return;
+    // Un lien cliqué dans une infobulle : on part du mot qui la porte.
+    const racine = a.closest("[data-tippy-root]");
+    const origine = (racine && racine._tippy && racine._tippy.reference) || a;
+    if (racine && racine._tippy) racine._tippy.hide();
+    history.replaceState({ ...(history.state || {}), precisRetour: pile.length }, "");
+    pile.push({ el: origine, haut: origine.getBoundingClientRect().top });
+    // Même adresse qu'à l'instant (second clic sur le même lien) : le navigateur n'empilerait
+    // rien, et « précédent » quitterait la page.
+    if (location.hash === a.getAttribute("href")) history.pushState(null, "", location.hash);
+    bouton.hidden = false;
+  }, true);  // en capture : la hauteur se mesure AVANT que les autres écoutes ne fassent défiler
+  window.addEventListener("popstate", (e) => {
+    const n = e.state && e.state.precisRetour;
+    if (!Number.isInteger(n) || !pile[n]) return;
+    const depart = pile[n];
+    pile.length = n;
+    bouton.hidden = pile.length === 0;
+    document.querySelectorAll("tr.ligne-visee").forEach(tr => tr.classList.remove("ligne-visee"));
+    // Deux passes : le navigateur restaure lui-même un défilement, avant ou après l'événement
+    // selon les moteurs, et le dépliage d'une chronologie a pu déplacer le texte.
+    const recaler = () => {
+      window.scrollTo(window.scrollX, window.scrollY + depart.el.getBoundingClientRect().top - depart.haut);
+    };
+    recaler();
+    requestAnimationFrame(recaler);
+    setTimeout(() => {
+      recaler();
+      // Le focus revient au mot sans rouvrir son infobulle.
+      const bulle = depart.el._tippy;
+      if (bulle) bulle.disable();
+      depart.el.focus({ preventScroll: true });
+      if (bulle) setTimeout(() => bulle.enable(), 0);
+      depart.el.classList.add("retour-origine");
+      setTimeout(() => depart.el.classList.remove("retour-origine"), 1800);
+    }, 60);
+  });
+});
+</script>
+
+<script>
+// Retrouver ce qu'on cherche dans les blocs repliés. Un paramètre de la législation rangé dans
+// un détail replié doit rester trouvable sans savoir où il est :
+//  1. un bouton « Tout déplier » en tête de page ouvre d'un geste tous les blocs repliés — la
+//     recherche du navigateur (Ctrl+F) ne voit pas, selon le navigateur, un bloc fermé ;
+//  2. en arrivant par la recherche du livre (adresse en ?q=…), les blocs qui contiennent le mot
+//     cherché s'ouvrent d'eux-mêmes ;
+//  3. la recherche du navigateur elle-même ouvre les blocs là où elle le sait (événement
+//     `beforematch`), et Ctrl+F déplie tout là où elle ne le sait pas.
+// L'adresse est lue tout de suite : la recherche du livre retire `?q=…` au chargement.
+const motCherche = (new URLSearchParams(location.search).get("q") || "").trim().toLocaleLowerCase();
+document.addEventListener("DOMContentLoaded", () => {
+  // Les <details> sont créés par les scripts précédents sur ce même événement : on passe après.
+  setTimeout(() => {
+    const blocs = [...document.querySelectorAll("details.chronologie-repliable")];
+    if (!blocs.length) return;
+    const ar = document.documentElement.dir === "rtl" || document.documentElement.lang === "ar";
+    const libelles = ar
+      ? { ouvrir: `فتح كلّ التفاصيل (${blocs.length})`, fermer: "طيّ كلّ التفاصيل" }
+      : { ouvrir: `Tout déplier (${blocs.length} blocs de détail)`, fermer: "Tout replier" };
+    const bouton = document.createElement("button");
+    bouton.type = "button";
+    bouton.className = "tout-deplier";
+    const etat = () => blocs.every(d => d.open);
+    const peindre = () => { bouton.textContent = etat() ? libelles.fermer : libelles.ouvrir; };
+    bouton.addEventListener("click", () => {
+      const ouvrir = !etat();
+      blocs.forEach(d => { d.open = ouvrir; });
+      peindre();
+    });
+    blocs.forEach(d => d.addEventListener("toggle", peindre));
+    peindre();
+    const titre = document.querySelector("main header, main h1");
+    if (titre) titre.insertAdjacentElement("afterend", bouton);
+
+    // 2. Arrivée par la recherche du livre : Quarto surligne les occurrences dans des <mark>.
+    // Le mot cherché est aussi lu dans l'adresse : hors ligne, la recherche du livre ne
+    // surligne rien, et le bloc doit s'ouvrir quand même.
+    const cherche = motCherche;
+    const parRecherche = () => {
+      blocs.forEach(d => {
+        if (d.querySelector("mark") || (cherche && d.textContent.toLocaleLowerCase().includes(cherche))) d.open = true;
+      });
+      peindre();
+    };
+    if (cherche) {
+      parRecherche();
+      setTimeout(parRecherche, 600);
+    }
+
+    // 3. Recherche du navigateur.
+    blocs.forEach(d => d.addEventListener("beforematch", () => { d.open = true; }));
+    document.addEventListener("keydown", (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "f" && !etat()) {
+        blocs.forEach(d => { d.open = true; });
+        peindre();
+      }
+    });
+  }, 0);
+});
+</script>
+
+<script>
+// Retour à l'accueil du précis : le lien du pied de page est loin quand la page est longue.
+// Un bouton « maison » rejoint les outils de l'en-tête de la barre latérale (la clé `tools`
+// de Quarto n'y produit rien pour un livre).
+document.addEventListener("DOMContentLoaded", () => {
+  const outils = document.querySelector(".sidebar-tools-main");
+  if (!outils || outils.querySelector(".lien-accueil-precis")) return;
+  const titre = document.documentElement.lang === "ar" ? "الصفحة الرئيسية" : "Accueil du précis";
+  const lien = document.createElement("a");
+  lien.href = "../index.html";
+  lien.title = titre;
+  lien.className = "quarto-navigation-tool px-1 lien-accueil-precis";
+  lien.setAttribute("aria-label", titre);
+  lien.innerHTML = '<i class="bi bi-house"></i>';
+  outils.insertBefore(lien, outils.firstChild);
+});
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {

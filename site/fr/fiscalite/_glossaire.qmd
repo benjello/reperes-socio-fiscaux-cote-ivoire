@@ -14,6 +14,38 @@ Rénovation des comptes nationaux qui actualise l'année de base (et parfois le 
 
 *Voir aussi :* [Année de base](#g-annee-de-base), [Système de comptabilité nationale](#g-scn).
 
+## Crédit-bail immobilier {#g-credit-bail}
+
+Financement par lequel un établissement (le crédit-bailleur) acquiert un immeuble et le loue à une entreprise (le preneur), qui peut en devenir propriétaire en levant une option d'achat au terme du contrat. Depuis 2012, ses trois opérations (acquisition par le crédit-bailleur, loyers, levée d'option) ont des droits d'enregistrement réduits.
+
+*Synonymes :* leasing immobilier.
+
+*Voir aussi :* [Droit de mutation](#g-droit-mutation).
+
+## Droit de mutation {#g-droit-mutation}
+
+Droit d'enregistrement dû sur le transfert de propriété, ou d'un élément du droit de propriété, d'un bien. La mutation est à titre onéreux quand elle se fait moyennant un prix (vente, échange, bail) ; à titre gratuit quand elle se fait sans contrepartie (succession, donation).
+
+*Synonymes :* droit de mutation à titre onéreux, droit de mutation par décès.
+
+*Voir aussi :* [Droits d'enregistrement](#g-droits-enregistrement).
+
+## Droit fixe d'enregistrement {#g-droit-fixe}
+
+Droit d'enregistrement d'un montant forfaitaire, indépendant de la valeur de l'acte, par opposition au droit proportionnel, qui est un pourcentage d'une base (prix, valeur, loyers). Il frappe notamment les ventes et les baux de meubles et les actes que la loi ne tarife pas autrement ; il est de 25 000 francs CFA depuis 2024.
+
+*Synonymes :* droit proportionnel.
+
+*Voir aussi :* [Droits d'enregistrement](#g-droits-enregistrement).
+
+## Droits d'enregistrement {#g-droits-enregistrement}
+
+Impôt perçu par l'administration de l'Enregistrement lorsqu'un acte ou une opération est présenté à la formalité de l'enregistrement : ventes et échanges d'immeubles, baux, cessions de fonds de commerce, actes de sociétés, successions et donations. Il est proportionnel, progressif ou fixe selon la nature de l'acte (Code général des impôts, Livre des droits d'enregistrement).
+
+*Synonymes :* droit d'enregistrement.
+
+*Voir aussi :* [Droit de mutation](#g-droit-mutation), [Droit fixe d'enregistrement](#g-droit-fixe).
+
 ## Impôt cédulaire {#g-impot-cedulaire}
 
 Impôt frappant séparément chaque catégorie (cédule) de revenu. Hérité du modèle français (lois de 1914-1917), ce système précède l'impôt synthétique sur le revenu global. Jusqu'en 2023, les salaires ivoiriens supportaient trois cédules distinctes, fusionnées depuis dans l'ITS.

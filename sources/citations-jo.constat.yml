@@ -1,0 +1,378 @@
+# Constat engendré par socle-corpus verifier — ne pas éditer ; les statuts rédigés des
+# citations ne sont pas modifiés. Date : 2026-12-04
+constats:
+- citation: Note de service n° 00026/MFB/DGI/DLCD du 3 janvier 2024 — réforme ITS (ordonnance n° 2023-719
+    du 13 septembre 2023) — fusion IS/CN/IGR, barème mensuel 0/16/21/2
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2024/N%C2%B0%2000026%20MFB%20DGI%20DLCD%20DU%2003%20JAN%202024%20Pr%C3%A9cisions%20relatives%20aux%20am%C3%A9nagements%20...%20des%20salari%C3%A9s.pdf
+  constat: retrouve
+  page_pdf: 3
+  reference: 2023-719
+  correspondance: exacte
+- citation: Annexe fiscale à la loi de finances n° 2023-1000 du 18 décembre 2023 (budget 2024), art. 5
+    — déclaration unique des impôts sur salaires et des cotisations socia
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2023/ANNEXE-1-ANNEXE-FISCALE.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 2023-1000
+  correspondance: exacte
+- citation: Annexe fiscale à la loi de finances n° 2024-1109 du 18 décembre 2024 (budget 2025), art. 16
+    — suppression de l'abattement de 20 % par l'ordonnance n° 2023-719 ;
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2024/Annexe1-Annexe-Fiscale.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 2024-1109
+  correspondance: exacte
+- citation: Annexe fiscale pour 2023, art. 13 — cite la loi n° 62-61 du 16 février 1962 portant institution
+    de la contribution nationale pour le développement économique, c
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2022/ANNEXE-1-ANNEXE-FISCALE-2023.pdf
+  constat: retrouve
+  page_pdf: 36
+  reference: 62-61
+  correspondance: exacte
+- citation: Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 (budget 2012), art. 2 — taux
+    normal de TVA de 18 % ; taux réduit de 9 % étendu aux matériels de pr
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2011/ANNEXE-FISCALE-2012.pdf
+  constat: retrouve
+  page_pdf: 32
+  reference: 2011-480
+  correspondance: exacte
+- citation: Annexe fiscale à la loi de finances n° 2025-987 du 19 décembre 2025 (budget 2026), art. 6
+    — suppression d'exonérations de TVA (jute et sisal, aliments pour béta
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2025/Annexe-1-Annexe-Fiscale-2026.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 2025-987
+  correspondance: exacte
+- citation: Communiqué DGI (janvier 2026) — ordonnance n° 2026-03 du 7 janvier 2026, taux réduit de TVA
+    de 9 % en lieu et place de 18 %, en vigueur le samedi 17 janvier 202
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2026/pdf_696e12da46ae5_COMMUNIQUE_TAUX_REDUIT.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 2026-03
+  correspondance: exacte
+- citation: DGI, Impôts et taxes en Côte d'Ivoire, édition 2025 — barème ITS (art. 119 bis), RICF (art.
+    120), TVA 18 % et 9 % (art. 359)
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2025/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
+  constat: sans_reference
+- citation: Circulaire n° 1687/MPMB/DGD du 29 décembre 2014 — entrée en vigueur du TEC CEDEAO au 1er janvier
+    2015 ; DD 0/5/10/20/35 % ; RST 1 % ; PCC 0,5 % ; PCS 1 % (trans
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2014/2488.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 1687/MPMB
+  correspondance: exacte
+- citation: Circulaire n° 1883 du 12 décembre 2017 — TEC CEDEAO base SH 2017 au 1er janvier 2018 ; RS
+    1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2017/3786.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: CEDEAO basé sur la version 2017 du Système Harmonisé
+  correspondance: cherche
+- citation: Circulaire n° 2258/MBPE/DGD du 31 juillet 2023 — TEC CEDEAO base SH 2022 au 8 août 2023 ;
+    DD 0/5/10/20/35 % ; RS 1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2023/c_2258.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: CEDEAO basé sur la version 2022 du Système Harmonisé
+  correspondance: cherche
+- citation: Loi n° 99-477 du 2 août 1999 portant modification du Code de prévoyance sociale — art. 12
+    (prestations familiales 5,75 % dont 0,75 % maternité), art. 10 et 13 (
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/1999/Loi-n%C2%B0-99-477-du-02-ao%C3%BBt-1999-portant-modification-du-Code-de-Pr%C3%A9voyance-Sociale-Amendment-to-the-Social-Security-Code.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 99-477
+  correspondance: exacte
+- citation: 'Communiqué du Conseil des ministres du 11 janvier 2012 — réforme de la branche retraite de
+    la CNPS — âge de 55 à 60 ans, taux de cotisation de 8 à 12 % en 2012 '
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2012/1372331568CCM_11_01_2012.pdf
+  constat: sans_reference
+- citation: Ordonnance n° 2012-03 du 11 janvier 2012 — art. 22 nouveau du Code de prévoyance sociale (retraite
+    14 %, 12 % jusqu'au 31 décembre 2012 ; répartition 55 % emplo
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2012/ordonnance_code_prevoyance_sociale_225.pdf
+  constat: absent_corpus
+- citation: CNPS, Guide de l'employeur — taux (PF 5 %, AM 0,75 %, AT 2 à 5 %, vieillesse 14 %), répartition
+    retraite 55 % / 45 %, plancher = SMIG « actuel » de 36 607 FCFA,
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2021/GUIDE-EMPLOYEUR.pdf
+  constat: sans_reference
+- citation: 'CNPS, Guide de l''assuré social — PF 5,75 % dont 0,75 % maternité et AT 2 à 5 % sous plafond
+    de 70 000 F par mois ; retraite 14 % sous plafond de 2 700 000 FCFA '
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2021/GUIDE-ASSURE-SOCIAL.pdf
+  constat: sans_reference
+- citation: CNPS, fiche « Recouvrement » (édition 2018) — taux 5 % PF, 0,75 % AM, 2 à 5 % AT/MP, 14 %
+    vieillesse
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2020/Recouvrement.pdf
+  constat: sans_reference
+- citation: CNPS, communiqué (janvier 2023) — décret n° 2022-986 du 21 décembre 2022, SMIG de 60 000 à
+    75 000 FCFA ; au 1er janvier 2023 plancher 75 000 FCFA, plafond retra
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2023/NOUVEAU-PLAFOND-DES-COTISATIONS-SOCIALES-DE-LA-CNPS.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 2022-986
+  correspondance: exacte
+- citation: Ordonnance n° 2019-636 du 17 juillet 2019 portant institution de régimes de prévoyance sociale
+    des travailleurs indépendants — art. 2 (RSTI et retraite compléme
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2019/ORDON-N-%C2%A6-2019-636-DU-17-07-2019-TRAVAILLEUR-INDEP.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 2019-636
+  correspondance: exacte
+- citation: Décret n° 2020-308 du 4 mars 2020 — art. 6 (RSTI 12 % du revenu forfaitaire mensuel déclaré
+    — 9 % vieillesse, 3 % maladie, accident et maternité ; retraite comp
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2020/Decret-n-%C2%A62020-308-du-4-mars-2020-fixant-les-modalit%C3%A9s-de-fonctionnement-des-r%C3%A9gimes-de-pr%C3%A9voyance-sociale-des-travailleurs-2.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 2020-308
+  correspondance: exacte
+- citation: Arrêté n° 2020-065/MEPS/CAB du 16 juillet 2020 — revenus planchers du RSTI par catégorie (30
+    000 à 150 000 FCFA ; cotisations minimales 3 600 à 18 000 FCFA) ; r
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2020/Arr%C3%AAt%C3%A9-revenu-plancher-RSTI.pdf
+  constat: absent_corpus
+- citation: Ordonnance n° 2012-303 du 4 avril 2012 portant organisation des régimes de pensions gérés
+    par la CGRAE — art. 55 (retenue sur traitement indiciaire et contribut
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2012/1373647429Decret%20N_2012-303.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 2012-303
+  correspondance: exacte
+- citation: Décret n° 2012-365 du 18 avril 2012 — retenue pour pension 8,33 % et contribution employeur
+    16,67 % (fonctionnaires art. 18, militaires art. 37, agents non titu
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2012/1373647016Decret%20N_2012-365.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 2012-365
+  correspondance: exacte
+- citation: Décret n° 2013-791 du 20 novembre 2013 portant revalorisation du SMIG — art. 1 (SMIG fixé
+    à 60 000 FCFA)
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2013/1399281753Decret_N_2013_711_du_18_octobre_2013.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 2013-791
+  correspondance: exacte
+- citation: Annexe fiscale pour 2017, art. 3 (art. 111 CGI) — cite le décret n° 2013-791 du 20 novembre
+    2013 portant revalorisation du SMIG
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2016/4-ANNEXE-FISCALE-2017.pdf
+  constat: retrouve
+  page_pdf: 25
+  reference: 2013-791
+  correspondance: exacte
+- citation: 'Loi n° 99-477 du 2 août 1999 — titre des prestations familiales : art. 38 (trois mois d''activité),
+    43 (allocation au foyer, trois premiers enfants), 44 (prénata'
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/1999/Loi-n%C2%B0-99-477-du-02-ao%C3%BBt-1999-portant-modification-du-Code-de-Pr%C3%A9voyance-Sociale-Amendment-to-the-Social-Security-Code.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 99-477
+  correspondance: exacte
+- citation: 'CNPS, Guide de l''assuré social — historique (arrêté n° 8868 du 13-11-1955, loi n° 64-190,
+    loi n° 68-595) ; prestations familiales : conditions (3 mois, mariage)'
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2021/GUIDE-ASSURE-SOCIAL.pdf
+  constat: retrouve
+  page_pdf: 6
+  reference: '8868'
+  correspondance: exacte
+- citation: CNPS, dépliant « Prestations familiales », édition 2018 — mêmes montants (AF 5 000 F par enfant
+    et par mois, payables par trimestre)
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2018/Prestations-Familiales.pdf
+  constat: sans_reference
+- citation: CNPS, fiche « Allocations familiales » — enfants de plus d'un an et de moins de 21 ans ; montant
+    forfaitaire de 5 000 F par mois et par enfant payé par trimestr
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2022/ALLOCATIONS-FAMILIALES-V2.pdf
+  constat: sans_reference
+- citation: CNPS, Bulletin d'informations statistiques sur les prestations familiales, juin 2022 — « Depuis
+    la revalorisation de 2016 qui a fait passer le montant des alloc
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2022/BULLETIN-DINFORMATIONS-STATISTIQUES-SUR-LES-PRESTATIONS-FAMILIALES-JUIN-2022.pdf
+  constat: sans_reference
+- citation: 'CNPS, fiche « Les allocations de maternité » (2024) — prénatales, maternité, foyer, allocations
+    familiales : montants identiques au guide 2021'
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2024/LES-ALLOCATIONS-DE-MATERNITRE.pdf
+  constat: sans_reference
+- citation: 'Communiqué du Conseil des ministres du 26 juillet 2017 — décret portant revalorisation des
+    allocations familiales CNPS : 2 500 FCFA par enfant et par mois au 1e'
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2017/1501147088CCM%20du%2026%2007%2017-V4%20DEF%20(1).pdf
+  constat: sans_reference
+- citation: 'Annexe fiscale 2012 (ordonnance n° 2011-480), art. 21 — exposé : droit de mutation proportionnel
+    de 10 % à l''acquisition d''un immeuble, droit de bail de 2,5 % ('
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2011/ANNEXE-FISCALE-2012.pdf
+  constat: retrouve
+  page_pdf: 32
+  reference: 2011-480
+  correspondance: exacte
+- citation: 'Annexe fiscale 2012 — note de présentation « Réduction du taux de l''impôt foncier » (11
+    % → 8 % ; 4 % → 2 % ; 15 % → 12 %) ; art. 17 adopté : réduction de 25 % '
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2011/ANNEXE-FISCALE-2012.pdf
+  constat: sans_reference
+- citation: 'Annexe fiscale pour 2017 (loi n° 2016-1116), art. 3 — barème des droits de mutation par décès
+    (art. 735 : 1 / 2,5 / 4 / 5 % en ligne directe ; 6 / 8,5 % frères '
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2016/4-ANNEXE-FISCALE-2017.pdf
+  constat: absent_corpus
+- citation: 'Annexe fiscale pour 2017, art. 6 — exposé : l''annexe fiscale 2016 (loi n° 2015-840, art.
+    12) a soumis les cessions de droits sociaux à un droit de 1 % au lieu d'
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2016/4-ANNEXE-FISCALE-2017.pdf
+  constat: retrouve
+  page_pdf: 15
+  reference: 2015-840
+  correspondance: exacte
+- citation: 'Annexe fiscale 2019 (loi n° 2018-984), art. 4 — « Le taux du droit d''enregistrement applicable
+    aux cessions d''immeubles a été successivement réduit de 10 % à 7 '
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2018/Annexe_fiscale_2019-1.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 2018-984
+  correspondance: exacte
+- citation: Communiqué du Conseil des ministres du 22 avril 2015 — projet de loi de ratification de l'ordonnance
+    n° 2015-206 du 24 mars 2015 modifiant l'article 760 du CGI,
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2015/1429777206CCM_220415_Vf.pdf
+  constat: retrouve
+  page_pdf: 3
+  reference: 2015-206
+  correspondance: exacte
+- citation: DGI, Barème de coûts en matière d'enregistrement — vente d'immeubles 4 % (3 % si vendeur non
+    soumis aux BIC), baux 2,5 % / 10 %, fonds de commerce 10 %, meubles
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2020/Bareme_couts_matiere_enregistrement_actes.pdf
+  constat: sans_reference
+- citation: 'DGI, Doctrine fiscale 2022 — GIE : actes de constitution au tarif dégressif de l''art. 754
+    (0,3 % de 10 millions à 5 milliards, 0,1 % au-delà), apports d''immeubl'
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2022/DOCTRINE_FISCALE_2022.pdf
+  constat: sans_reference
+- citation: Annexe fiscale 2024 (loi n° 2023-1000), art. 2 — droit fixe 18 000 → 25 000 F ; droit de 4
+    % sur les cessions de terrains hors notaire (art. 760) ; note de prés
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2023/ANNEXE-1-ANNEXE-FISCALE.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 2023-1000
+  correspondance: exacte
+- citation: 'Annexe fiscale 2024, art. 7 — fiscalité immobilière : valeur marchande (Commission de fixation
+    des valeurs marchandes, art. 161 bis) comme base minimale de l''im'
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2023/ANNEXE-1-ANNEXE-FISCALE.pdf
+  constat: sans_reference
+- citation: Annexe fiscale 2025 (loi n° 2024-1109), article « aménagement des dispositions du CGI en matière
+    d'impôt foncier » (numéroté 29 dans le PDF) — suspension en 202
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2024/Annexe1-Annexe-Fiscale.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 2024-1109
+  correspondance: exacte
+- citation: Annexe fiscale 2026 (loi n° 2025-987), art. 34 — 11 % (entreprises) / 9 % de la valeur locative
+    ; 13 % pour les immeubles bâtis des entreprises sur base de vale
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2025/Annexe-1-Annexe-Fiscale-2026.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 2025-987
+  correspondance: exacte
+- citation: Annexe fiscale 2020 (loi n° 2019-1080), art. 8 — immeubles des personnes morales et entreprises
+    imposés à 15 % ; SCI de copropriété alignées sur les personnes p
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2019/ANNEXE%20FISCALE%202020.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 2019-1080
+  correspondance: exacte
+- citation: Annexe fiscale 2022 (loi n° 2021-899), art. 16 — constructions inachevées des entreprises
+    15 % → 10 % ; Commission de fixation des valeurs marchandes des terrai
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2021/An2022.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 2021-899
+  correspondance: exacte
+- citation: 'DGI, Le système fiscal ivoirien (2024) — impôts fonciers : IRF 3 % / 4 % ; IPF bâti 9 % /
+    11 %, 3 % (4 %), 15 %, 10 % (inachevées) ; non bâti 1,5 % de la valeur'
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2024/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
+  constat: sans_reference
+- citation: DGI, Impôts et taxes en Côte d'Ivoire, édition 2025 — impôts fonciers (IRF 3 % / 4 % ; IPF
+    9 % / 11 %, 0,5 % de la valeur marchande ; non bâti 1 %, 0,75 % San P
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2025/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
+  constat: sans_reference
+- citation: 'Loi n° 99-477 du 2 août 1999, titre V (branche retraite), art. 149-160 — 55 ans, 15 ans,
+    10 meilleures années, rendement 1,33 % / 1,7 %, « montant minimum … 50 '
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/1999/Loi-n%C2%B0-99-477-du-02-ao%C3%BBt-1999-portant-modification-du-Code-de-Pr%C3%A9voyance-Sociale-Amendment-to-the-Social-Security-Code.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 99-477
+  correspondance: exacte
+- citation: Ordonnance n° 2012-03 du 11 janvier 2012, art. 149-163 ter, 168 bis-ter — 60 ans, 15 ans,
+    15 meilleures années, plafond 50 %, 1,33 % / 1,7 %, anticipation 55 an
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2012/ordonnance_code_prevoyance_sociale_225.pdf
+  constat: absent_corpus
+- citation: CNPS, Guide de l'assuré social — assurance vieillesse (conditions, montant, réversion) et
+    annexe 2 (calendrier transitoire 56/11 ans en 2012 à 60/15 ans en 2016
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2021/GUIDE-ASSURE-SOCIAL.pdf
+  constat: sans_reference
+- citation: CNPS, fiche « Assurance vieillesse » (2022) — 60 ans, 15 ans, anticipation dès 55 ans -5 %/an,
+    15 meilleures années, rendement 1,33 % ou 1,70 %
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2022/ASSURANCE-VIEILLESSE-V2.pdf
+  constat: sans_reference
+- citation: Ordonnance n° 2012-303 du 4 avril 2012 (CGRAE), art. 5-13 — limite d'âge, 15 ans sans condition
+    d'âge, annuités liquidables, émoluments de base, pourcentage par
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2012/1373647429Decret%20N_2012-303.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 2012-303
+  correspondance: exacte
+- citation: Décret n° 2012-365 du 18 avril 2012 — 15 ans (art. 2), réduction d'âge des femmes 1 an par
+    enfant (3 max, art. 3), 40 annuités et 5 dernières années (art. 4), 1
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2012/1373647016Decret%20N_2012-365.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 2012-365
+  correspondance: exacte
+- citation: Décret n° 2012-652 du 11 juillet 2012 — limite d'âge 60 ans (catégories D à A3) et 65 ans
+    (A4 à A7) au 1er janvier 2012 (art. 2) ; transition pour ceux qui atte
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2012/1373646924Decret%20N_2012-652.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 2012-652
+  correspondance: exacte
+- citation: Annexe fiscale 2018 (loi n° 2017-870) — note (taux boissons avant/après, taux unique tabacs
+    35 % depuis l'annexe 2015) ; art. 8 (boissons 40/35/40/25/40/45 %, n
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2017/11-ANNEXE-FISCALE-2018.pdf
+  constat: absent_corpus
+- citation: 'Annexe fiscale 2019 (loi n° 2018-984) — art. 9 (marbres et véhicules ≥ 13 CV à 10 %) ; art.
+    10 (tabacs 36 → 37 %, rappel de l''ordonnance n° 2018-145, 38 → 36 % '
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2018/Annexe_fiscale_2019-1.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 2018-984
+  correspondance: exacte
+- citation: Annexe fiscale 2020 (loi n° 2019-1080), art. 14 — tabacs 37 → 38 %, taux global 45 %
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2019/ANNEXE%20FISCALE%202020.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 2019-1080
+  correspondance: exacte
+- citation: Annexe fiscale 2022 (loi n° 2021-899), art. 5 — tabacs 39 → 40 % (rappel 38 → 39 % par l'art.
+    4 de l'annexe 2021), extension aux cigarettes électroniques, pipes
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2021/An2022.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 2021-899
+  correspondance: exacte
+- citation: Annexe fiscale 2023 (loi n° 2022-974), art. 4 — tabacs 40 → 41 %, taux global 48 %
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2022/ANNEXE-1-ANNEXE-FISCALE-2023.pdf
+  constat: absent_corpus
+- citation: Annexe fiscale 2024 (loi n° 2023-1000), art. 8 (tabacs 41 → 42 %, taux global 49 %) et art.
+    6 (timbre fiscal sur les produits du tabac, art. 1151 CGI)
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2023/ANNEXE-1-ANNEXE-FISCALE.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 2023-1000
+  correspondance: exacte
+- citation: 'Annexe fiscale 2025 (loi n° 2024-1109), art. 19 — tabacs 42 → 57 %, sport 5 → 7 %, solidarité
+    2 → 6 % (décomposition 42 + 5 + 2 = 49 %) ; prix minimum « 40 000 '
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2024/Annexe1-Annexe-Fiscale.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 2024-1109
+  correspondance: exacte
+- citation: Annexe fiscale 2026 (loi n° 2025-987), art. 26 — base minimale des tabacs importés hors union
+    douanière 20 000 → 25 000 F les 1 000 cigarettes (art. 419 et 1085
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2025/Annexe-1-Annexe-Fiscale-2026.pdf
+  constat: retrouve
+  page_pdf: 1
+  reference: 2025-987
+  correspondance: exacte
+- citation: DGI, Impôts et taxes en Côte d'Ivoire, édition 2025 — droits d'accises (TSU 85/75/25/25 F
+    par litre, DDO 45 F, fuel 10 F, graisses 20 F par kg ; eau 0/27/165/22
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2025/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
+  constat: sans_reference
+- citation: DGI, Le système fiscal ivoirien (2024) — droits d'accises (produits pétroliers « 25 F à 220
+    F » par litre, 50 F/kg fuel, DDO 115 F ; eau ; boissons ; tabacs ; m
+  fichier_local: /home/benjello/projets/jo-cote-ivoire/2024/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
+  constat: sans_reference
