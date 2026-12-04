@@ -1,8 +1,75 @@
 # Catalogue des séries macro de la Côte d'Ivoire. Validé par socle.serie.charger_catalogue().
-# Ce dépôt n'a pas encore de catalogue complet (contrairement au Sénégal) : seule la série
-# ci-dessous (IPC) a une entrée pour l'instant ; les autres séries en cache
-# (ci-pib-nominal.csv, ci-recettes-fiscales.csv, ci-tofe-recettes.csv, ci-commerce-exterieur.csv)
-# restent à documenter ici (report, voir sources-afrique-ouest/docs/notes/backlog-stats.md).
+# Chaque série pointe vers sa source et porte ses réserves. Couvre toutes les séries en cache
+# (data/seriescache/ : ci-pib-nominal.csv, ci-pib-nominal-{eden-long,wdi,weo}.csv, ci-recettes-fiscales.csv, ci-tofe-recettes.csv, ci-commerce-exterieur.csv, ci-ipc.csv).
+
+- id: ci.pib_nominal
+  titre: PIB nominal (base 2015)
+  unite: milliards FCFA
+  perimetre: Côte d'Ivoire
+  frequence: A
+  base: "2015"
+  famille: pib_nominal
+  sources:
+    - nom: BCEAO, EDEN (tableau A_3, PIB et ses emplois en valeur nominale, série AAASR1015A0BP)
+      url: https://edenpub.bceao.int/
+      consulte_le: 2026-11-27
+    - nom: Contrôle croisé, miroir DBnomics de l'export EDEN (millésime 2025-03-19)
+      url: https://git.nomics.world/dbnomics-source-data/bceao-source-data/-/blob/933c2f8b/A_3_PIB_ET_SES_EMPLOIS_EN_VALEUR_NOMINALE.csv
+      consulte_le: 2026-12-04
+  caveats:
+    - 'Snapshot : data/seriescache/ci-pib-nominal.csv (1990-2022, virgule décimale). 2018-2022 : capture EDEN directe (2026-11-27, sources-afrique-ouest/scripts/eden_extraire.py) ; 1990-2017 : miroir DBnomics, millésime 2025-03-19 (sources-afrique-ouest/scripts/pib_long_extraire.py, 2026-12-04). Jonction contrôlée : 2018-2021 identiques dans les deux.'
+    - 'Décision (2026-12-04) : la série principale commence en 1990, début de la base 2015 rétropolée ; avant 1990, et pour 2023-2024 (millésime antérieur à la révision de 2022), voir les séries longues ci.pib_nominal_eden_long, ci.pib_nominal_wdi, ci.pib_nominal_weo.'
+    - 'Identique au miroir DBnomics 2018-2021 ; 2022 diffère (43 771,2 dans DBnomics), la capture EDEN étant postérieure et révisée (cf. sources-afrique-ouest/docs/notes/backlog-stats.md).'
+    - 'Base 2015 publiée dans EDEN à partir du millésime du 2020-10-24, rétropolée jusqu''en 1990 ; l''ancienne base (1996 ?, à confirmer) donnait un PIB 2015 inférieur de 28 % (+38 % à la révision).'
+
+- id: ci.tofe_recettes
+  titre: Recettes totales et dons de l'État (TOFE, ligne R1)
+  unite: milliards FCFA
+  perimetre: Côte d'Ivoire (administration centrale)
+  frequence: A
+  sources:
+    - nom: BCEAO, EDEN (tableau A_2, TOFE, série AAAFP1001A0AP)
+      url: https://edenpub.bceao.int/
+      consulte_le: 2026-11-27
+    - nom: Contrôle croisé, miroir DBnomics de l'export EDEN (millésime 2025-03-19)
+      url: https://git.nomics.world/dbnomics-source-data/bceao-source-data/-/blob/933c2f8b/A_2_TABLEAU_DES_OPERATIONS_FINANCIERES_DE_L%27ETAT.csv
+      consulte_le: 2026-12-04
+  caveats:
+    - 'Snapshot : data/seriescache/ci-tofe-recettes.csv (2018-2022) ; valeurs identiques au miroir DBnomics (vérifié le 2026-12-04).'
+    - 'Inclut les dons : ne pas l''utiliser comme numérateur d''une pression fiscale (voir ci.recettes_fiscales).'
+
+- id: ci.recettes_fiscales
+  titre: Recettes fiscales de l'État (TOFE)
+  unite: milliards FCFA
+  perimetre: Côte d'Ivoire (administration centrale)
+  frequence: A
+  sources:
+    - nom: BCEAO, EDEN (tableau A_2, TOFE, série AAAFP1004A0AP)
+      url: https://edenpub.bceao.int/
+      consulte_le: 2026-11-27
+    - nom: Contrôle croisé, miroir DBnomics de l'export EDEN (millésime 2025-03-19)
+      url: https://git.nomics.world/dbnomics-source-data/bceao-source-data/-/blob/933c2f8b/A_2_TABLEAU_DES_OPERATIONS_FINANCIERES_DE_L%27ETAT.csv
+      consulte_le: 2026-12-04
+  caveats:
+    - 'Snapshot : data/seriescache/ci-recettes-fiscales.csv (2018-2022) ; valeurs identiques au miroir DBnomics (vérifié le 2026-12-04).'
+    - 'Agrégat seul : la TVA n''y est pas isolée. Les recettes fiscales de l''OCDE (Statistiques des recettes publiques en Afrique, S1311) sont proches mais pas identiques (2018 : 3 715 contre 3 651) : concepts à réconcilier avant de mêler les deux sources.'
+
+- id: ci.commerce_exterieur
+  titre: Impôts sur le commerce extérieur (TOFE)
+  unite: milliards FCFA
+  perimetre: Côte d'Ivoire (administration centrale)
+  frequence: A
+  sources:
+    - nom: BCEAO, EDEN (tableau A_2, TOFE, série AAAFP1009A0AP)
+      url: https://edenpub.bceao.int/
+      consulte_le: 2026-11-27
+    - nom: Contrôle croisé, miroir DBnomics de l'export EDEN (millésime 2025-03-19)
+      url: https://git.nomics.world/dbnomics-source-data/bceao-source-data/-/blob/933c2f8b/A_2_TABLEAU_DES_OPERATIONS_FINANCIERES_DE_L%27ETAT.csv
+      consulte_le: 2026-12-04
+  caveats:
+    - 'Snapshot : data/seriescache/ci-commerce-exterieur.csv (2018-2022) ; valeurs identiques au miroir DBnomics (vérifié le 2026-12-04).'
+    - 'Il s''agit d''un rendement fiscal (droits et taxes à l''importation et à l''exportation), pas des flux d''échanges malgré le nom du fichier.'
+    - 'Ventilation EDEN par administration de recouvrement (douane), pas par nature : 1 602 Md en 2018 contre 1 018 pour les impôts sur le commerce extérieur de la GFS du FMI (G115) ; la TVA à l''import y est vraisemblablement comprise. La ligne voisine « Impôts directs » (1 954 en 2018 dans DBnomics, 0 = non renseigné dans la capture directe) est le complément intérieur, pas les impôts directs au sens économique (sources-afrique-ouest/docs/notes/fmi-acces.md).'
 
 - id: ci.ipc
   titre: Indice des prix à la consommation (IHPC harmonisé UEMOA, ensemble)
@@ -15,9 +82,55 @@
       url: https://api.db.nomics.world/v22/series/BCEAO/IHPC/AAASR3017A0BP
       consulte_le: 2026-12-04
   caveats:
-    - 'Écart avec la Banque mondiale (FP.CPI.TOTL) sur 1995-2014 : hausse de 1,489 ici contre 1,676 (≈ 11 % de moins) ; concordance avant 1994 et après 2014. À citer dans la note de lecture (règle 9) ; choix de source à trancher (sources-afrique-ouest/docs/notes/backlog-stats.md).'
+    - 'Écart avec la Banque mondiale (FP.CPI.TOTL) sur 1995-2014 : hausse de 1,489 ici contre 1,676 (≈ 11 % de moins) ; concordance avant 1994 et après 2014. Décision (2026-12-04) : on garde la BCEAO (source de la zone), et l''écart est à citer dans la note de lecture de tout chapitre en monnaie constante qui couvre 1995-2014 (règle 9). Le FMI (IFS) reprend la Banque mondiale ; le WEO est entre les deux.'
     - Série continue 1971-2024 (54 points), pas de point isolé écarté.
     - 'Les valeurs antérieures à 2014 sont une rétropolation faite en amont (BCEAO/INS, méthode non
       détaillée par DBnomics) : on ne raccorde rien nous-mêmes, on reprend la série déjà rebasée.'
     - 'edenpub.bceao.int renvoyait 404 le 2026-12-03 : accès par le miroir DBnomics.'
     - 'Snapshot : data/seriescache/ci-ipc.csv ; régénéré par sources-afrique-ouest/scripts/ihpc_bceao_extraire.py.'
+
+# Séries longues du PIB nominal (décision du 2026-12-04) : vision longue période seulement, jamais
+# raccordées à la série principale ni entre elles. Rafraîchies par sources-afrique-ouest/scripts/pib_long_extraire.py.
+
+- id: ci.pib_nominal_eden_long
+  titre: PIB nominal, série longue EDEN (segments de base juxtaposés)
+  unite: milliards FCFA
+  perimetre: Côte d'Ivoire
+  frequence: A
+  base: "segments EDEN (voir la colonne base du cache)"
+  famille: pib_nominal_long
+  sources:
+    - nom: BCEAO EDEN via DBnomics (tableau A_3, série AAASR1015A0BP, millésime 2025-03-19)
+      url: https://git.nomics.world/dbnomics-source-data/bceao-source-data/-/blob/933c2f8b/A_3_PIB_ET_SES_EMPLOIS_EN_VALEUR_NOMINALE.csv
+      consulte_le: 2026-12-04
+  caveats:
+    - 'Snapshot data/seriescache/ci-pib-nominal-eden-long.csv. 1960-2024. Segments (colonne base) : avant 1990 ancienne série raccordée, non rebasée (saut 1989-1990 : 3 110 → 3 726) ; 1990-2024 base 2015. 2023-2024 viennent d''un millésime antérieur à la révision de 2022 (ci.pib_nominal).'
+    - 'Comporte des ruptures de base : n''en tirer ni croissance ni ratio à travers un changement de segment.'
+
+- id: ci.pib_nominal_wdi
+  titre: PIB nominal, série longue Banque mondiale (WDI)
+  unite: milliards FCFA
+  perimetre: Côte d'Ivoire
+  frequence: A
+  base: "raccord Banque mondiale"
+  famille: pib_nominal_long
+  sources:
+    - nom: Banque mondiale, WDI NY.GDP.MKTP.CN (mise à jour 2026-11-11)
+      url: https://api.worldbank.org/v2/country/CIV/indicator/NY.GDP.MKTP.CN?format=json&per_page=100
+      consulte_le: 2026-12-04
+  caveats:
+    - 'Snapshot data/seriescache/ci-pib-nominal-wdi.csv. 1960-2025. Avant 1990 = ancienne série EDEN ; 1990-1999 très en dessous de la base 2015 (1990 : 2 939 contre 3 726 ; 1995 : 5 491 contre 7 558) puis au-dessus en 1999 (11 619 contre 10 534) : raccord Banque mondiale non documenté, à ne pas utiliser sans examen. 2023 = WEO (48 999), millésime plus récent que EDEN.'
+
+- id: ci.pib_nominal_weo
+  titre: PIB nominal, série longue FMI (WEO avril 2026)
+  unite: milliards FCFA
+  perimetre: Côte d'Ivoire
+  frequence: A
+  base: "FMI WEO avril 2026"
+  famille: pib_nominal_long
+  sources:
+    - nom: FMI, World Economic Outlook avril 2026 (NGDP), API SDMX
+      url: https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO_2026_APR_VINTAGE/
+      consulte_le: 2026-12-04
+  caveats:
+    - 'Snapshot data/seriescache/ci-pib-nominal-weo.csv. 1980-2024 (prévisions exclues). Seule série sans saut sur 1980-2024 : avant 1990, rétropolation FMI de la base 2015 (1989 : 4 303 contre 3 110 dans EDEN) ; ensuite proche d''EDEN base 2015.'

@@ -67,14 +67,15 @@
    ]
   },
   "fr/fiscalite/_annexe_comptes_nation.html": {
-   "empreinte": "9e84c05248e6a0a5e32d5d319b85773ade708e07",
-   "figures": 3,
-   "n_cellules": 73,
+   "empreinte": "a39a1e7d850fbec43aa685f235305086da6c3ce7",
+   "figures": 4,
+   "n_cellules": 464,
    "titres": [
     "Table des matières",
     "Annexe A — Annexe — Les comptes nationaux",
     "A.1 Le PIB nominal (base 2015)",
     "A.2 Les bases successives",
+    "A.2.1 Vision longue période : trois séries non raccordées",
     "A.3 Les recettes de l’État rapportées au PIB",
     "Recettes totales et dons (majorant)",
     "Limites des séries",

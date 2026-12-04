@@ -43,7 +43,9 @@ fr.register_provenance(
 fr.figure_tabs(
     fig, df_pib, "pib-nominal", slug="pib-nominal", nominal=False,
     caption="PIB nominal de la Côte d'Ivoire (base 2015), en milliards de FCFA",
-    note_lecture="Extraction datée de la base EDEN (BCEAO) ; série exprimée en base 2015.",
+    note_lecture=("Série en base 2015, de 1990 (début de la rétropolation) à 2022 : 2018-2022 extraits "
+                  "de la base EDEN (BCEAO) le 2026-11-27, 1990-2017 de son miroir DBnomics "
+                  "(millésime de mars 2025), identique sur les années communes."),
     generated="{{< meta date >}}")
 ```
 
@@ -61,14 +63,91 @@ Les comptes récents sont passés de la **base 1996 (SCN 1993)**, qui couvrait l
 la **base 2015 (SCN 2008)**. Le rebasage — projet adopté en conseil des ministres en janvier 2017 et
 dont les résultats ont été annoncés le 11 mars 2020 — a relevé le niveau du PIB d'environ **+38,2 %**,
 les séries antérieures étant **rétropolées** pour prolonger la nouvelle base vers le passé
-[@ecofin2020pib]. Un niveau de PIB ne vaut toutefois que **dans sa base**.
+[@ecofin2020pib] ; la BCEAO diffuse ainsi un PIB en base 2015 **depuis 1990** (figure ci-dessus).
+Un niveau de PIB ne vaut toutefois que **dans sa base**.
 
 ::: {.callout-important title="Séries segmentées par base"}
 Une série de PIB qui traverse un changement de base n'est pas homogène : raccorder deux bases sans
-le dire fabrique une fausse continuité. Les séries de base 1996 (SCN 1993) couvrant 1996-2014 ne
-sont **pas comparables** à la série de base 2015 (SCN 2008). Les extractions de la base EDEN doivent
+le dire fabrique une fausse continuité. Les séries publiées en base 1996 (SCN 1993) pour 1996-2014 ne
+sont **pas comparables** à la série de base 2015 (SCN 2008), y compris à sa partie rétropolée sur
+les mêmes années. Les extractions de la base EDEN doivent
 donc être lues **à l'intérieur d'une base** ; la base pertinente accompagne la série au catalogue.
 :::
+
+### Vision longue période : trois séries non raccordées
+
+Pour situer le PIB sur plusieurs décennies, trois diffuseurs publient des séries longues. Elles sont
+montrées **côte à côte, sans raccord** : chaque série garde sa source, et la série de la BCEAO est
+découpée selon ses segments de base. Elles servent à lire des ordres de grandeur, jamais à calculer
+une croissance ou un ratio d'un segment à l'autre.
+
+```{python}
+#| echo: false
+#| output: asis
+import csv as _csv
+import re as _re
+import matplotlib.pyplot as _plt
+from socle import quarto as _q
+from socle.serie import charger_catalogue as _charger
+from socle.quarto import racine as _racine
+
+_P = "ci"
+_cache = _racine() / "data" / "seriescache"
+_lire = lambda s: list(_csv.DictReader(open(_cache / f"{_P}-pib-nominal-{s}.csv", encoding="utf-8")))
+_eden, _wdi, _weo = _lire("eden-long"), _lire("wdi"), _lire("weo")
+
+_segments = {}
+for _r in _eden:
+    _segments.setdefault(_r["base"], []).append((int(_r["periode"]), float(_r["valeur"])))
+
+_fig, _ax = _plt.subplots(figsize=(7.5, 4.5))
+_styles = ["-", "--", "-.", ":"]
+for _i, (_b, _pts) in enumerate(_segments.items()):
+    _ax.plot([a for a, _ in _pts], [v for _, v in _pts], _styles[_i % 4], color="#1f4e79", lw=2,
+             label=f"BCEAO EDEN {_pts[0][0]}-{_pts[-1][0]}")
+    if _i:
+        _ax.axvline(_pts[0][0] - 0.5, color="grey", lw=0.8, ls=":")
+_ax.plot([int(r["periode"]) for r in _wdi], [float(r["valeur"]) for r in _wdi], color="#c55a11",
+         lw=1.2, alpha=0.8, label="Banque mondiale (WDI)")
+_ax.plot([int(r["periode"]) for r in _weo], [float(r["valeur"]) for r in _weo], color="#548235",
+         lw=1.2, alpha=0.8, label="FMI (WEO avril 2026)")
+_ax.set_yscale("log")
+_ax.set_xlabel("Année")
+_ax.set_ylabel("PIB nominal (milliards FCFA, échelle log.)")
+_ax.grid(True, alpha=0.3, which="both")
+_ax.legend(fontsize=8)
+_fig.tight_layout()
+
+_par = {}
+for _nom, _rows in (("eden", _eden), ("wdi", _wdi), ("weo", _weo)):
+    for _r in _rows:
+        _par.setdefault(int(_r["periode"]), {})[_nom] = float(_r["valeur"])
+        if _nom == "eden":
+            _par[int(_r["periode"])]["segment"] = _r["base"]
+_f = lambda d, k: f"{d[k]:,.0f}".replace(",", " ") if k in d else "–"
+_table = ("| Année | BCEAO EDEN | Segment EDEN | Banque mondiale | FMI WEO |\n|---|---|---|---|---|\n"
+          + "\n".join(f"| {a} | {_f(d, 'eden')} | {d.get('segment', '–')} | {_f(d, 'wdi')} | {_f(d, 'weo')} |"
+                      for a, d in sorted(_par.items())))
+
+_cat = {s.id: s for s in _charger(_racine() / "catalog.yml")}
+_src = []
+for _s in ("eden_long", "wdi", "weo"):
+    _e = _cat[f"{_P}.pib_nominal_{_s}"]
+    _src.append(f"**{_e.titre}**\n")
+    _src += [f"- [{x.nom}]({x.url}), consulté le {x.consulte_le}." if x.url else f"- {x.nom}." for x in _e.sources]
+    _src += [f"- ⚠️ {_re.sub(r'^Snapshot \S+\.csv\.\s*', '', c)}" for c in _e.caveats]
+    _src.append("")
+
+_a0, _a1 = min(_par), max(_par)
+Markdown(_q.figure_tabs(
+    _fig, _table, slug="pib-nominal-long",
+    caption=f"PIB nominal de la Côte d'Ivoire selon trois diffuseurs, {_a0}-{_a1}, en milliards de FCFA (séries non raccordées)",
+    sources_md="\n".join(_src),
+    note_lecture=("Échelle logarithmique. Les traits bleus sont les segments de la série BCEAO, "
+                  "séparés par un pointillé vertical à chaque rupture de base ; ils ne sont pas reliés. "
+                  "Les écarts entre diffuseurs viennent de bases et de raccords différents."),
+))
+```
 
 ## Les recettes de l'État rapportées au PIB
 
