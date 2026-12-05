@@ -293,3 +293,12 @@ Besoins socle (à remonter, non modifié ici) :
 - `base_legislative_md` : normaliser « p. N du PDF » → « p. N » ou le signaler en recette.
 - `socle-recette` : contrôle des TODO/RECHERCHE oubliés visibles et des clés de glossaire `#g-` sans
   entrée.
+
+## Modèle (constat du 2026-12-07, session « agents »)
+
+- [ ] `openfisca-cote-d-ivoire` : `parameters/.../bareme_its.yaml` (ITS 2024, sourcé) existe mais
+  n'est lu par aucune formule ; `variables/impots_directs.py` lit encore l'ancien barème (IGR, non
+  sourcé). À brancher (agent `modeliste`). Constat par lecture du code, non testé par simulation.
+- [ ] `README.md` (§ « Modèle OpenFisca ») et § « Modèle OpenFisca » ci-dessus disent qu'aucun modèle
+  n'existe (cherché sous `openfisca-cote-divoire`) : il existe, `../openfisca-cote-d-ivoire`
+  (`OpenFisca-Core >=34.2.6,<36.0`, cf. § du 2026-11-30). À corriger.
