@@ -1,5 +1,7 @@
 # Backlog — repères socio-fiscaux Côte d'Ivoire
 
+> **Datation.** Les dates 2026-12-06 à 2026-12-08 écrites ici sont une dérive des agents : elles désignent le 2026-12-05 (horloge système, commits). Gardées telles quelles pour l'ordre des étapes.
+
 État au démarrage du dépôt (preuve que le socle sert un pays neuf). FR seulement.
 
 ## Fait
