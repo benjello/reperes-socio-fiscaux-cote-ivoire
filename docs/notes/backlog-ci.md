@@ -49,7 +49,18 @@ Le socle fournit `socle.frise` (figures en escalier de valeurs datées), mais **
 - **Taux normal de TVA** : la baisse de **20 % → 18 %** par la loi de finances 2003 est sourcée
   (@ciocde2016ci), mais seule la date de 2003 est datée ; la **date d'entrée du taux de 20 %** n'est
   pas sourcée. Une frise exige ≥ 2 dates d'effet sourcées → reportée. À reconstituer : texte et date
-  d'instauration du taux de 20 % (directive TVA de l'UEMOA / CGI ancien, JO).
+  d'instauration du taux de 20 % (directive TVA de l'UEMOA / CGI ancien, JO). Instruit le 2026-12-08
+  (`sources-afrique-ouest/docs/notes/uemoa-droit-derive.md`) : 20 % est le plafond de la fourchette
+  UEMOA (15-20 %, dès la directive 02/98), mais **antérieur** : réforme de janvier 1994, 25 → 20 %
+  (Banque mondiale 13115-CI, 1994, p. 11 ; texte ivoirien non retrouvé) ; taux unique de 20 % HT par
+  l'annexe fiscale de la loi n° 2001-338 du 14 juin 2001, art. 6 (JORCI n° 26 du 28 juin 2001,
+  vérifié). Avec 2003 (18 %), la frise a désormais ≥ 2 dates d'effet sourcées. Détail et fichiers :
+  `sources-afrique-ouest/docs/notes/uemoa-droit-derive.md` (§ TVA).
+- **Accises** (`dispositifs/droits-accises.yml`, vers les l. 174 et 307) : directive 03/98/CM/UEMOA
+  modifiée par 03/2009/CM/UEMOA (vérifiée) ; parfumerie et cosmétiques 5-15 %, assiette au prix
+  sortie-usine hors TVA (art. 4). Tabacs : directive 01/2017/CM/UEMOA, fourchette 50-150 %
+  (art. 6), transposition au 31 décembre 2019 ; abroge 03/98 pour les tabacs (vérifiée). Même note ;
+  à reporter dans le dispositif.
 - **Barème de l'IR** : un seul état daté disponible (ITS 2024). Les barèmes antérieurs (IS, CN, IGR
   avant 2024) ne sont pas retrouvés (cf. lacunes ci-dessus) → pas de frise IGR→ITS possible pour
   l'instant. À reconstituer via les JO pour permettre une frise du taux marginal supérieur.
