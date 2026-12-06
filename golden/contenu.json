@@ -90,14 +90,15 @@
    ]
   },
   "fr/fiscalite/_droits_accises.html": {
-   "empreinte": "ae198b1a40b1d2818f5a1ca12f362ce735470f0c",
+   "empreinte": "451811e0ff862bbb6335a8f4eb8f67aca7016ce0",
    "figures": 0,
-   "mots_prose": 868,
-   "n_cellules": 66,
+   "mots_prose": 1051,
+   "n_cellules": 239,
    "titres": [
     "Table des matières",
     "5 Les droits d'accises",
-    "5.1 Continuités et ruptures",
+    "5.1 Les taux et tarifs en vigueur",
+    "5.2 Continuités et ruptures",
     "Base législative"
    ]
   },
@@ -191,14 +192,15 @@
    ]
   },
   "fr/fiscalite/_taxe_fonciere.html": {
-   "empreinte": "d7427ccf818a8c7861b7a5d5855e1790c076cd5b",
+   "empreinte": "30b42f465bc82ab3c1e2fcd5a1af922797c855a1",
    "figures": 0,
-   "mots_prose": 457,
-   "n_cellules": 18,
+   "mots_prose": 672,
+   "n_cellules": 138,
    "titres": [
     "Table des matières",
     "4 La taxe foncière",
-    "4.1 Continuités et ruptures",
+    "4.1 Les taux en vigueur",
+    "4.2 Continuités et ruptures",
     "Base législative"
    ]
   },

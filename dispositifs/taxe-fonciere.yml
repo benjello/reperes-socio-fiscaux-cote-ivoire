@@ -136,3 +136,70 @@ etapes:
         url: https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-1-Annexe-Fiscale-2026.pdf
       - titre: Code général des impôts (version HTML DGI 2026), art. 158, 164, 165, 166
         url: https://dgi.cgici.com/V2026/page-41.html
+
+# Taux saisis d'après la nature des étapes datées ci-dessus (rendus par socle.repere).
+parametres:
+  - id: irf_personnes_physiques
+    libelle: Impôt sur le revenu foncier, personnes physiques
+    champ: immeubles productifs de revenus — valeur locative
+    unite: "%"
+    valeurs: {"2014-01-01": 0.03}
+  - id: irf_entreprises
+    libelle: Impôt sur le revenu foncier, entreprises et personnes morales
+    champ: immeubles productifs de revenus — valeur locative
+    unite: "%"
+    valeurs: {"2014-01-01": 0.04}
+  - id: ipf_productif_personnes_physiques
+    libelle: Impôt sur le patrimoine foncier bâti, immeubles productifs des personnes physiques
+    champ: valeur locative
+    unite: "%"
+    valeurs: {"2014-01-01": 0.09}
+  - id: ipf_productif_entreprises
+    libelle: Impôt sur le patrimoine foncier bâti, immeubles productifs des entreprises et personnes morales
+    champ: valeur locative
+    unite: "%"
+    valeurs: {"2014-01-01": 0.11, "2025-01-01": 0.09, "2026-01-01": 0.11}
+  - id: ipf_habitation
+    libelle: Impôt sur le patrimoine foncier bâti, habitation principale, résidence secondaire et immeubles vacants
+    champ: valeur locative jusqu'en 2024, valeur marchande depuis 2025
+    unite: "%"
+    valeurs: {"2014-01-01": 0.03, "2025-01-01": 0.005}
+  - id: ipf_vacants_entreprises
+    libelle: Impôt sur le patrimoine foncier bâti, immeubles vacants des entreprises
+    champ: valeur locative jusqu'en 2024, valeur marchande depuis 2025
+    unite: "%"
+    valeurs: {"2014-01-01": 0.04, "2025-01-01": 0.005}
+  - id: ipf_non_bati
+    libelle: Impôt sur le patrimoine foncier non bâti
+    champ: cas général — valeur vénale jusqu'en 2024, valeur marchande depuis 2025
+    unite: "%"
+    valeurs: {"2014-01-01": 0.015, "2025-01-01": 0.01}
+  - id: ipf_non_bati_san_pedro
+    libelle: Impôt sur le patrimoine foncier non bâti, Port autonome de San Pedro
+    champ: taux particulier
+    unite: "%"
+    valeurs: {"2014-01-01": 0.0075, "2026-01-01": 0.004}
+  - id: ipf_emphyteote
+    libelle: Impôt sur le patrimoine foncier, emphytéote
+    champ: valeur marchande
+    unite: "%"
+    valeurs: {"2026-01-01": 0.002}
+  - id: tvha
+    libelle: Taxe de voirie, d'hygiène et d'assainissement
+    champ: valeur locative jusqu'en 2025, valeur marchande depuis 2026
+    unite: "%"
+    valeurs: {"2014-01-01": 0.02, "2026-01-01": 0.002}
+  - id: exploitations_agricoles
+    type: ensemble
+    libelle: Impôt sur le patrimoine foncier non bâti des exploitations agricoles d'au moins 100 hectares
+    champ: Culture
+    unite: FCFA par hectare planté
+    valeurs:
+      "2014-01-01":
+        hevea: 7500
+        cacao_cafe: 5000
+        canne_mangue: 2500
+    libelles:
+      hevea: Hévéa
+      cacao_cafe: Cacao, café, banane, ananas, coco, palmier, fleurs
+      canne_mangue: Canne à sucre, mangue, anacarde, citron, papaye

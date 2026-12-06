@@ -2,13 +2,23 @@
 
 ```{python}
 #| echo: false
-from socle import dispositif
+from socle import dispositif, repere
 from socle.quarto import racine
 from IPython.display import Markdown
 disp = dispositif.charger(racine() / "dispositifs" / "taxe-fonciere.yml")
+DATE = "2026-12-01"
 ```
 
 La **contribution foncière** frappe les propriétés bâties et non bâties ; son assiette et ses taux sont rattachés aux textes qui les fixent.
+
+## Les taux en vigueur {#sec-foncier-taux}
+
+Les taux ci-dessous sont ceux en vigueur au 1^er^ janvier 2026, avec le texte qui les a fixés ; la colonne « Champ » précise la base d'imposition.
+
+```{python}
+#| output: asis
+Markdown(repere.section_md(disp, None, date=DATE, chronologie=False, base=False))
+```
 
 ## Continuités et ruptures
 

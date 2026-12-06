@@ -6,10 +6,10 @@
   "dispositifs/pib.yml": "39a116e2af143f73a0f10ed1170086aa7f0c1b28"
  },
  "_droits_accises.qmd": {
-  "dispositifs/droits-accises.yml": "639803b594444193d15fde50e8ba53186b850c28"
+  "dispositifs/droits-accises.yml": "e6085a2ad859dda797fdcc00cc3f4cabae8c00e4"
  },
  "_droits_enregistrement.qmd": {
-  "dispositifs/droits-enregistrement.yml": "be2fe6a91442b044d610ec38ffaf27b91b7e0c0e"
+  "dispositifs/droits-enregistrement.yml": "78ed038aaee59a9b3ad85df41bc7e26e02cddded"
  },
  "_impot_revenu.qmd": {
   "dispositifs/impot-revenu.yml": "c82164e5cb51478030187b44f233347c2feb663b"
@@ -21,6 +21,6 @@
   "dispositifs/tva.yml": "81f5697362b55bf6d9a9c3254e090a84467c1b61"
  },
  "_taxe_fonciere.qmd": {
-  "dispositifs/taxe-fonciere.yml": "e84dd6f6a2c5a78f000557eedd969ba7e83fa177"
+  "dispositifs/taxe-fonciere.yml": "68e50e7c4f0eebc44312c7ad9bb2e9589a4a08fd"
  }
 }

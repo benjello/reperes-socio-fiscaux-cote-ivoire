@@ -327,3 +327,19 @@ Besoins socle (à remonter, non modifié ici) :
 - Prélèvements communautaires saisis au seul état 2018 (circulaires 2017 et 2023) ; **lacune** : date
   et texte du passage du PCS de 1 % à 0,8 % (l'état 2015 reste en prose). Taux d'origine de 20 %
   non daté. Jargon « n'a pas été retrouvé » dans le rendu de `_impots_indirects` (vient de `tva.yml`).
+
+## Pages minimales sur `socle.repere` (2026-12-06 : accises, taxe foncière ; enregistrement déclaré)
+
+- Fait : `parametres:` d'après les étapes ; accises : `id:` sur 17 étapes et `etapes:` (plusieurs
+  étapes au même jour) ; section des taux avant la chronologie dans `_droits_accises` et
+  `_taxe_fonciere` (`DATE = "2026-12-01"`) ; `_droits_enregistrement` inchangée (tableau
+  `tbl-enr-etat-2026` déjà présent), ses 20 paramètres sont déclarés seulement. Provenance « couche
+  texte à encodage décalé » passée en `lecture:` (non publié). Détail :
+  `socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md` § Étape 4.
+- Reports : étapes à créer pour dater tabacs 36 % (ord. 2018-145), vente d'immeubles 6 % (2014) et
+  4 % (2015, aujourd'hui daté de l'étape « barème constaté 2020-2023 »), crédit-bailleur 2 % (2015,
+  daté 2024) ; non saisis : marbres et cosmétiques 2018, foncier 13 %/15 % des immeubles
+  d'entreprise, constructions inachevées 15 %→10 % (2022), enregistrement sociétés 0,3 %/0,1 %,
+  plus-value immobilière, 3 % hors BIC, publicité foncière 0,6 %. À relire : foncier entreprises
+  9 % en 2025 (11 % supprimé « par erreur de graphie »), eau et cartouches datés « situation
+  2024-2025 », date d'effet 2014 du foncier ; « couche texte » restant dans `smig.yml`.
