@@ -34,14 +34,15 @@ etapes:
         article: art. 1 (p. 2 du PDF ; fichier publié par le SGG sous le nom « Decret_N_2013_711 »)
         url: https://web.sgg.gouv.ci/uploads/publications/1399281753Decret_N_2013_711_du_18_octobre_2013.pdf
       - titre: Annexe fiscale à la loi de finances pour 2017 (référence au décret n° 2013-791)
-        article: p. 25 du PDF (page imprimée 4 ; OCR, vérifié sur l'image)
+        article: p. 25 du PDF (page imprimée 4)
+        lecture: OCR, vérifié sur l'image
         url: https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
 
   - periode: à partir de janvier 2023
     nature: >
       Le décret n° 2022-986 du 21 décembre 2022 porte le SMIG de 60 000 à 75 000 FCFA à compter du
-      1er janvier 2023 (+25 %). Le texte du décret n'a pas été retrouvé sur un site national
-      accessible (dcf.ci injoignable) ; montant, numéro et date d'effet attestés par le communiqué de
+      1er janvier 2023 (+25 %). Le texte du décret est introuvable sur les sites nationaux
+      accessibles (dcf.ci injoignable) ; montant, numéro et date d'effet attestés par le communiqué de
       la CNPS, qui en tire le nouveau plancher et les nouveaux plafonds de cotisation.
     date_effet: "2023-01-01"
     rupture: true

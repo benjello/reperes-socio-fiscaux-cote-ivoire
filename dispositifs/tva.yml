@@ -23,14 +23,15 @@ etapes:
     nature: >
       La loi de finances pour 2003 aurait ramené le taux normal de la TVA de 20 % à 18 %, niveau
       comparable à celui des pays voisins de l'UEMOA (fourchette communautaire de 15 % à 20 %).
-      Le texte de 2003 n'a pas été retrouvé en accès libre sur un site national ; le taux normal de
+      Le texte de 2003 est introuvable en accès libre sur un site national ; le taux normal de
       18 % est en revanche attesté en vigueur fin 2011 par l'annexe fiscale à l'ordonnance
       n° 2011-480 (exposé des motifs de l'article 2).
     date_effet: "2003-01-01"
     rupture: true
     statut: annonce
     textes:
-      - loi: Loi de finances pour la gestion 2003 (taux normal de TVA ramené de 20 % à 18 %) — texte national non consulté
+      - loi: Loi de finances pour la gestion 2003 (taux normal de TVA ramené de 20 % à 18 %)
+        lecture: texte national non consulté (aucune publication en accès libre)
       - titre: Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 portant Budget de l'État pour l'année 2012 (taux normal de 18 % « en l'état actuel du dispositif fiscal »)
         article: art. 2, exposé des motifs (p. 34 du PDF)
         url: https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf

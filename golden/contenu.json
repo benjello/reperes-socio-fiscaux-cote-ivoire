@@ -160,7 +160,7 @@
   "fr/fiscalite/_impot_revenu.html": {
    "empreinte": "94899f7d852162e83fed2341e1c19a3953c9ed91",
    "figures": 1,
-   "mots_prose": 1114,
+   "mots_prose": 1112,
    "n_cellules": 57,
    "titres": [
     "Table des matières",
@@ -175,9 +175,9 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "9b33bda39bf0d9d26d357c4a49b650a96ad1ae14",
+   "empreinte": "8269cfbcb47b68f185b2084b598385928530caa0",
    "figures": 3,
-   "mots_prose": 1636,
+   "mots_prose": 1631,
    "n_cellules": 94,
    "titres": [
     "Table des matières",
@@ -229,9 +229,9 @@
    ]
   },
   "fr/marche-travail/_salaire_minimum.html": {
-   "empreinte": "abddd503a4e025a5f64ade65347a9daa9d4cfb28",
+   "empreinte": "689557d02818b3871cd5c716ed3654b8adc3c04f",
    "figures": 1,
-   "mots_prose": 200,
+   "mots_prose": 187,
    "n_cellules": 12,
    "titres": [
     "Table des matières",
@@ -253,9 +253,9 @@
    ]
   },
   "fr/retraites/_retraites_agents_publics.html": {
-   "empreinte": "f3fa9e3921766abfa5d56d07d96cc5fdf06a36c2",
+   "empreinte": "34151c9c55e29d087b9187f722d13c4e6501853d",
    "figures": 0,
-   "mots_prose": 214,
+   "mots_prose": 203,
    "n_cellules": 12,
    "titres": [
     "Table des matières",
@@ -267,7 +267,7 @@
   "fr/retraites/_retraites_salaries_du_secteur_prive.html": {
    "empreinte": "25c737fe387d95ba304b32bdaae7ae00c57100c0",
    "figures": 0,
-   "mots_prose": 313,
+   "mots_prose": 305,
    "n_cellules": 15,
    "titres": [
     "Table des matières",

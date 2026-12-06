@@ -159,10 +159,11 @@ etapes:
       Ordonnance n° 2025-407 du 18 juin 2025 portant institution d'une prime spéciale de retraite au
       profit des bénéficiaires des régimes gérés par l'IPS-CGRAE, modifiée par une ordonnance adoptée
       en Conseil des ministres le 23 septembre 2026 (revalorisation annoncée le 6 août 2025 ; extension
-      de la pension d'orphelin à l'orphelin de père ou de mère). Montants et textes non consultés.
+      de la pension d'orphelin à l'orphelin de père ou de mère). Montants et textes des ordonnances : à reconstituer.
     date_effet: "2025-06-18"
     statut: annonce
     textes:
       - titre: Communiqué du Conseil des ministres du mercredi 23 septembre 2026 (Présidence de la République)
         url: https://www.presidence.ci/communiques-ministres/communique-du-conseil-des-ministres-du-mercredi-23-septembre-2026/
-      - titre: Ordonnance n° 2025-407 du 18 juin 2025 (texte non consulté)
+      - titre: Ordonnance n° 2025-407 du 18 juin 2025
+        lecture: texte non consulté
