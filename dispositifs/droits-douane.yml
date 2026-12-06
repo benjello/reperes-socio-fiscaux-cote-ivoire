@@ -63,3 +63,47 @@ etapes:
       - titre: Circulaire n° 2258/MBPE/DGD du 31 juillet 2023 des Douanes ivoiriennes (TEC CEDEAO base SH 2022 au 8 août 2023 ; mêmes taux)
         article: p. 1 (cinq catégories, 0/5/10/20/35 %) et p. 2 (RS, PCC, PCS, PUA)
         url: https://www.douanes.ci/sites/default/files/base_documentaire/c_2258.pdf
+
+# Paramètres chiffrés (socle.repere), saisis d'après les circulaires des Douanes (elles font foi).
+# Bandes : 2015 (circulaire n° 1687) puis 2018 (circulaires n° 1883 et 2258, taux maintenus).
+# Prélèvements : seul l'état attesté par les circulaires de 2017 et 2023 est saisi (étape 2018) ;
+# les taux de 2015 (PCS 1 % transitoire) restent dans la prose, la date du passage à 0,8 % n'étant
+# pas établie (une ligne d'historique la daterait à tort).
+parametres:
+  - id: bandes
+    type: ensemble
+    libelle: Droit de douane
+    champ: Catégorie de biens
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.droits_douane
+    valeurs:
+      "2015-01-01": &tec_cedeao
+        exonere: 0
+        equipements: 0.05
+        consommation_intermediaire: 0.10
+        consommation_finale: 0.20
+        biens_specifiques: 0.35
+      "2018-01-01": *tec_cedeao
+    libelles:
+      exonere: Catégorie 0 — biens sociaux essentiels (médicaments, livres, intrants agricoles de base)
+      equipements: Catégorie 1 — matières premières de base, biens d'équipement, intrants spécifiques
+      consommation_intermediaire: Catégorie 2 — intrants et produits intermédiaires
+      consommation_finale: Catégorie 3 — biens de consommation finale
+      biens_specifiques: Catégorie 4 — biens spécifiques pour le développement économique
+  - id: prelevements
+    type: ensemble
+    libelle: Prélèvements communautaires
+    glossaire: prelevements-communautaires
+    champ: Prélèvement
+    unite: "%"
+    valeurs:
+      "2018-01-01":
+        rs: 0.01
+        pcc: 0.005
+        pcs: 0.008
+        pua: 0.002
+    libelles:
+      rs: Redevance statistique (RS)
+      pcc: Prélèvement communautaire de la CEDEAO (PCC)
+      pcs: Prélèvement communautaire de solidarité de l'UEMOA (PCS)
+      pua: Prélèvement de l'Union africaine (PUA)

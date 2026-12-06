@@ -12,6 +12,7 @@ import sys; sys.path.insert(0, ".")
 import pandas as pd
 import matplotlib.pyplot as plt
 from socle import dispositif
+from socle import repere
 from socle import figtools_riche as fr
 from socle.quarto import racine
 from IPython.display import Markdown
@@ -19,17 +20,17 @@ from IPython.display import Markdown
 fr.set_cache_dir(".figcache")  # cache local des vues riches (figdata, liens de base législative)
 R = racine() / "dispositifs"
 
-# Taux en vigueur, saisis d'après les textes cités sur cette page.
-TVA_NORMAL = 0.18   # art. 359 du CGI (cas général)
-TVA_REDUIT = 0.09   # art. 359 du CGI (liste limitative de produits)
+# Taux en vigueur : saisis d'après les textes dans dispositifs/*.yml (parametres:), datés par les
+# étapes ; aucun modèle de calcul au rendu.
+tva = dispositif.charger(R / "tva.yml")
+douane = dispositif.charger(R / "droits-douane.yml")
+DATE = "2026-01-01"
+TVA_NORMAL = repere.en_vigueur(tva, "taux_normal", None, DATE).valeur
+TVA_REDUIT = repere.en_vigueur(tva, "taux_reduit", None, DATE).valeur
 # Tarif extérieur commun de la CEDEAO : cinq bandes selon la catégorie de marchandises.
-TEC_BANDES = [
-    (0.00, "Catégorie 0 — biens sociaux essentiels (médicaments, livres, intrants agricoles de base)"),
-    (0.05, "Catégorie 1 — matières premières de base, biens d'équipement, intrants spécifiques"),
-    (0.10, "Catégorie 2 — intrants et produits intermédiaires"),
-    (0.20, "Catégorie 3 — biens de consommation finale"),
-    (0.35, "Catégorie 4 — biens spécifiques pour le développement économique"),
-]
+_bandes = douane.parametre("bandes")
+TEC_BANDES = [(v, _bandes.libelles[b]) for b, v in
+              repere.en_vigueur(douane, _bandes, None, DATE).valeur.items()]
 ```
 
 ## La taxe sur la valeur ajoutée
@@ -48,10 +49,9 @@ de chaque taux) et les **sources**.
 #| output: asis
 df_tva = pd.DataFrame([
     {"Taux": "Taux normal", "Niveau (%)": round(TVA_NORMAL * 100, 1),
-     "Champ": "cas général (art. 359 du CGI)"},
+     "Champ": tva.parametre("taux_normal").champ},
     {"Taux": "Taux réduit", "Niveau (%)": round(TVA_REDUIT * 100, 1),
-     "Champ": ("lait et lait infantile, pâtes alimentaires à base de semoule de blé dur à "
-               "100 %, produits pétroliers, viande et riz de luxe")},
+     "Champ": tva.parametre("taux_reduit").champ},
 ])
 
 fig_tva, ax = plt.subplots(figsize=(7, 2.6))
@@ -93,11 +93,10 @@ l'**ordonnance n° 2026-03 du 7 janvier 2026** leur applique le taux réduit de 
 compter du 17 janvier 2026 [@cidgi2026tauxreduit].
 :::
 
-### Continuités et ruptures
-
 ```{python}
 #| output: asis
-Markdown(dispositif.chronologie_md(dispositif.charger(R / "tva.yml")))
+# Valeurs déjà montrées par la figure à onglets : historique replié puis continuités et ruptures.
+Markdown(repere.section_md(tva, date=DATE, valeurs=False, niveau=3, base=False))
 ```
 
 ::: {.callout-note title="À confirmer"}
@@ -167,16 +166,8 @@ taux en vigueur sont rappelés par les circulaires des Douanes ivoiriennes de 20
 
 ```{python}
 #| output: asis
-prelevements = [
-    ("Redevance statistique (RS)", "1 %"),
-    ("Prélèvement communautaire de la CEDEAO (PCC)", "0,5 %"),
-    ("Prélèvement communautaire de solidarité de l'UEMOA (PCS)", "0,8 %"),
-    ("Prélèvement de l'Union africaine (PUA)", "0,2 %"),
-]
-lignes = ["| Prélèvement | Taux |", "|---|---|"]
-for lib, taux in prelevements:
-    lignes.append(f"| {lib} | **{taux}** |")
-Markdown("\n".join(lignes))
+Markdown(repere.section_md(douane, date=DATE, ids=["prelevements"], glossaire=False,
+                           chronologie=False, base=False))
 ```
 
 Avant 2015, la Côte d'Ivoire appliquait le tarif extérieur commun de l'**UEMOA**, à quatre bandes
@@ -194,7 +185,7 @@ restent à établir.
 
 ```{python}
 #| output: asis
-Markdown(dispositif.chronologie_md(dispositif.charger(R / "droits-douane.yml")))
+Markdown(dispositif.chronologie_md(douane))
 ```
 
 ### Le rendement

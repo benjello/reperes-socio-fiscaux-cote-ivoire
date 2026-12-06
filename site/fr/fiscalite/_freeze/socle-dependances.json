@@ -17,8 +17,8 @@
  "_impots_indirects.qmd": {
   "data/seriescache/ci-commerce-exterieur.csv": "d2b2e5130c9d8737b47c50689ccbb8dd921756b7",
   "data/seriescache/ci-recettes-fiscales.csv": "329528c7dc562cca90cf3967de8c1a405b6a573d",
-  "dispositifs/droits-douane.yml": "8988e819139e47dc26a460c1fae960cbf0f0b92d",
-  "dispositifs/tva.yml": "0e8d31e5b5406df62a5a50a1506142762c45d104"
+  "dispositifs/droits-douane.yml": "4d3002fc2e41d3328d6b33bb6b5d25233832022f",
+  "dispositifs/tva.yml": "81f5697362b55bf6d9a9c3254e090a84467c1b61"
  },
  "_taxe_fonciere.qmd": {
   "dispositifs/taxe-fonciere.yml": "e84dd6f6a2c5a78f000557eedd969ba7e83fa177"

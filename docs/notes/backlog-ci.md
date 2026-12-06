@@ -315,3 +315,15 @@ Besoins socle (à remonter, non modifié ici) :
 - [ ] `README.md` (§ « Modèle OpenFisca ») et § « Modèle OpenFisca » ci-dessus disent qu'aucun modèle
   n'existe (cherché sous `openfisca-cote-divoire`) : il existe, `../openfisca-cote-d-ivoire`
   (`OpenFisca-Core >=34.2.6,<36.0`, cf. § du 2026-11-30). À corriger.
+
+## Valeurs de la TVA et des droits de douane saisies dans les dispositifs (2026-12-05, `socle.repere`)
+
+- Fait : `parametres:` dans `dispositifs/tva.yml` et `droits-douane.yml` ; `_impots_indirects.qmd`
+  lit les taux par `repere.en_vigueur` (plus de constantes en dur) et rend l'historique replié par
+  `repere.section_md(valeurs=False)` ; socle verrouillé à `d33f84c`, golden format 2 recapturé.
+  Détail : `socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md` § Étape 3.
+- `chemin` déclaré, instantané non capturé : la capture (`socle-instantanes --depuis-dispositifs`)
+  se fait dans l'environnement du modèle ; elle permettrait `repere.ecarts` (loi ≠ modèle).
+- Prélèvements communautaires saisis au seul état 2018 (circulaires 2017 et 2023) ; **lacune** : date
+  et texte du passage du PCS de 1 % à 0,8 % (l'état 2015 reste en prose). Taux d'origine de 20 %
+  non daté. Jargon « n'a pas été retrouvé » dans le rendu de `_impots_indirects` (vient de `tva.yml`).

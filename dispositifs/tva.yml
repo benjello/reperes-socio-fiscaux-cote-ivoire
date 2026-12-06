@@ -79,3 +79,25 @@ etapes:
         url: https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-1-Annexe-Fiscale-2026.pdf
       - titre: Ordonnance n° 2026-03 du 7 janvier 2026 instituant un taux réduit de TVA de 9 % (communiqué DGI du 16 janvier 2026)
         url: https://www.fne.dgi.gouv.ci/uploads/communiques/pdf_696e12da46ae5_COMMUNIQUE_TAUX_REDUIT.pdf
+
+# Paramètres chiffrés (socle.repere) : valeurs saisies d'après les textes des étapes (elles font
+# foi), datées par la date_effet de l'étape qui les porte (2003 : régime codifié au CGI, art. 359 ;
+# 2026 : champ du taux réduit étendu par l'ordonnance n° 2026-03). Le taux d'origine de 20 % n'est
+# pas daté (étape sans date_effet). Chemin : paramètre du modèle, pour une capture éventuelle et le
+# repérage des écarts (non capturé à ce jour).
+parametres:
+  - id: taux_normal
+    libelle: Taux normal
+    champ: cas général (art. 359 du CGI)
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.tva.taux_normal
+    valeurs: {"2003-01-01": 0.18}
+  - id: taux_reduit
+    libelle: Taux réduit
+    glossaire: taux-reduit
+    champ: >-
+      lait et lait infantile, pâtes alimentaires à base de semoule de blé dur à 100 %, produits
+      pétroliers, viande et riz de luxe
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.tva.taux_reduit
+    valeurs: {"2003-01-01": 0.09, "2026-01-17": 0.09}
