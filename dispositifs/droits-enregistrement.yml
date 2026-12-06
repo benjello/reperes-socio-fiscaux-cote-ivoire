@@ -50,7 +50,8 @@ etapes:
         article: p. 77 du PDF (page imprimée 43)
         url: https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf
 
-  - periode: 2013-2015 (baisse du droit de mutation immobilière)
+  - id: mutation-2013
+    periode: 2013-2015 (baisse du droit de mutation immobilière)
     nature: >
       Le droit d'enregistrement sur les cessions d'immeubles (art. 760-1° du CGI) est réduit
       successivement de 10 % à 7 %, puis à 6 % et enfin à 4 % (exposé des motifs de l'annexe fiscale
@@ -60,7 +61,8 @@ etapes:
       publié par un site national : la répartition des taux entre les trois ordonnances provient de la
       transcription de l'ordonnance 2014-163 par une étude notariale (« remplacer le taux de 7 % par
       6 % ») et de l'ordre chronologique ; les dates d'effet exactes sont à vérifier au JO. Le
-      crédit-bailleur bénéficie d'un droit réduit de moitié (2 % une fois le droit commun à 4 %).
+      crédit-bailleur bénéficie d'un droit réduit de moitié, soit 2 % (ordonnance n° 2015-771 du
+      9 décembre 2015, art. 3).
     date_effet: "2013-04-24"
     rupture: true
     statut: annonce
@@ -178,22 +180,25 @@ etapes:
         url: https://dgi.cgici.com/V2026/page-177.html
 
 # Taux et tarifs saisis d'après la nature des étapes datées ci-dessus (rendus par socle.repere ; la
-# page montre déjà l'état du droit par sa propre table). Les taux intermédiaires de 2014 et 2015
-# (vente d'immeubles 6 % puis 4 % ; crédit-bailleur 2 %) n'ont pas d'étape propre : le taux de 4 %
-# est rattaché au premier constat daté qui l'atteste.
+# page montre déjà l'état du droit par sa propre table). Vente d'immeubles 6 % et 4 %, crédit-bailleur
+# 2 % : rattachés aux textes de l'étape mutation-2013 (ordonnances 2014-163, 2015-206, 2015-771) ;
+# dates d'effet calculées (trois jours francs après le JO, décret n° 61-175), JO non lus (note
+# docs/notes/sourcage-etapes-tabacs-mutations.md).
 parametres:
   - id: vente_immeubles
     libelle: Droit de vente d'immeubles
     glossaire: droit-mutation
     champ: prix de cession (art. 760 du CGI)
     unite: "%"
-    valeurs: {"2011-12-31": 0.10, "2013-04-24": 0.07, "2020-01-01": 0.04}
+    valeurs: {"2011-12-31": 0.10, "2013-04-24": 0.07, "2014-04-22": 0.06, "2015-04-14": 0.04}
+    etapes: {"2014-04-22": mutation-2013#4, "2015-04-14": mutation-2013#2}
   - id: credit_bailleur
     libelle: Acquisition d'un immeuble par un crédit-bailleur
     glossaire: credit-bail
     champ: prix d'acquisition (art. 760 du CGI)
     unite: "%"
-    valeurs: {"2012-01-01": 0.05, "2024-01-01": 0.02}
+    valeurs: {"2012-01-01": 0.05, "2016-01-04": 0.02}
+    etapes: {"2016-01-04": mutation-2013#3}
   - id: levee_option
     libelle: Acquisition par le preneur à la levée de l'option de crédit-bail
     glossaire: credit-bail

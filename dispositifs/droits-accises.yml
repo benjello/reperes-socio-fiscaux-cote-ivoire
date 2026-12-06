@@ -48,7 +48,8 @@ etapes:
     periode: Tabacs — 2018
     nature: >
       Annexe fiscale 2018 (loi n° 2017-870, art. 9) : taux unique porté de 35 % à 38 % au 1er janvier
-      2018. L'ordonnance n° 2018-145 du 14 février 2018 (art. 2) le ramène à 36 %.
+      2018. L'ordonnance n° 2018-145 du 14 février 2018 (art. 2) le ramène à 36 %, mesure annoncée
+      le 15 février 2018.
     date_effet: "2018-01-01"
     rupture: true
     statut: verifie
@@ -343,10 +344,11 @@ parametres:
       taux unique, toutes catégories de tabacs (cigarette électronique, pipes, chicha depuis 2022) ;
       prix de vente sortie-usine hors TVA ou valeur en douane (art. 418-III et 419 du CGI)
     unite: "%"
-    valeurs: {"2015-01-01": 0.35, "2018-01-01": 0.38, "2019-01-01": 0.37, "2020-01-01": 0.38,
-              "2021-01-01": 0.39, "2022-01-01": 0.40, "2023-01-01": 0.41, "2024-01-01": 0.42,
+    valeurs: {"2015-01-01": 0.35, "2018-01-01": 0.38, "2018-02-15": 0.36, "2019-01-01": 0.37,
+              "2020-01-01": 0.38, "2021-01-01": 0.39, "2022-01-01": 0.40, "2023-01-01": 0.41, "2024-01-01": 0.42,
               "2025-01-01": 0.57}
-    etapes: {"2015-01-01": tabacs-2015, "2018-01-01": tabacs-2018, "2019-01-01": tabacs-2019,
+    etapes: {"2015-01-01": tabacs-2015, "2018-01-01": tabacs-2018,
+             "2018-02-15": tabacs-2018#2, "2019-01-01": tabacs-2019,
              "2020-01-01": tabacs-2020, "2021-01-01": tabacs-2021, "2022-01-01": tabacs-2022,
              "2023-01-01": tabacs-2023, "2024-01-01": tabacs-2024, "2025-01-01": tabacs-2025}
   - id: tabacs_sport

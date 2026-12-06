@@ -343,3 +343,22 @@ Besoins socle (à remonter, non modifié ici) :
   plus-value immobilière, 3 % hors BIC, publicité foncière 0,6 %. À relire : foncier entreprises
   9 % en 2025 (11 % supprimé « par erreur de graphie »), eau et cartouches datés « situation
   2024-2025 », date d'effet 2014 du foncier ; « couche texte » restant dans `smig.yml`.
+
+## Reports de l'étape 5 du helper de section (socle, 2026-12-06)
+
+Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « Étape 5 ».
+- `data/instantanes.yml` capturé (3 entrées, environnement jetable openfisca-core 34) ; aucun écart loi/modèle.
+- Après commit du socle : relever le verrou, rendre, golden (historiques des boissons et des bandes de douane
+  transposés : bandes en lignes).
+- Jargon dans le texte engendré (8 tournures : « couche texte », « texte non consulté », « n'a pas été
+  retrouvé ») → `lecture` ou réécriture.
+- ~~Tabacs 36 %, ventes 6 %/4 %~~ **fait (2026-12-06, non commité ; rendu et golden faits avec le socle local)** :
+  tabacs 36 % au 2018-02-15 (`tabacs-2018#2`, annexe 2019) ; `vente_immeubles` 6 % au 2014-04-22 et 4 % au
+  2015-04-14 (au lieu de 2020-01-01), `credit_bailleur` 2 % au 2016-01-04 (au lieu de 2024-01-01), rattachés à
+  l'étape `mutation-2013` (#4, #2, #3) ; dates d'effet calculées (décret 61-175), JO non lus
+  (`docs/notes/sourcage-etapes-tabacs-mutations.md`). Choix : 38 % gardé au 2018-01-01 (convention des
+  annexes, la note DGI dit 2 janvier) ; 7 % gardé au 2013-04-24 (date de l'ordonnance ; effet calculé
+  2013-05-19). Restent : JO de l'ordonnance 2018-145 introuvable ; lire les ordonnances 2013-280, 2015-206,
+  2015-771 (CNDJ) ; crédit-bailleur 2013-2015 (5 % ou moitié du droit commun) non tranché ; boissons de
+  l'ordonnance 2018-145 datées 2018-02-14 contre 2018-02-15 pour les tabacs (même texte) : harmoniser ;
+  la page des droits d'enregistrement ne publie pas encore ses paramètres. Verrou du socle à relever.

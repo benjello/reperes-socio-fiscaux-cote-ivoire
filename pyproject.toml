@@ -13,9 +13,9 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=8.0", "ruff>=0.5"]
-# Pas de modèle OpenFisca Côte d'Ivoire disponible comme dépôt voisin (cf. docs/notes/backlog-ci.md).
-# Quand il existera, l'ajouter ici et dans [tool.uv.sources] :
-#   site = ["jupyter>=1.0", "pandas>=2.0", "tabulate>=0.9", "matplotlib>=3.7", "openfisca-cote-divoire"]
+# Paramètres du modèle OpenFisca (../openfisca-cote-d-ivoire) : capturés dans data/instantanes.yml (chemins
+# déclarés dans dispositifs/*.yml), lu au rendu SANS le modèle. Le modèle épingle openfisca-core<35 :
+# capturer dans un environnement jetable, recette dans la docstring de socle.instantanes.
 site = ["jupyter>=1.0", "pandas>=2.0", "tabulate>=0.9", "matplotlib>=3.7", "itables>=2.9.2"]
 
 [build-system]
@@ -30,8 +30,6 @@ packages = ["src/reperes_cote_ivoire"]
 # { path = "../socle-socio-fiscal", editable = true }.
 socle-socio-fiscal = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
 socle-uemoa = { git = "ssh://git@github.com/benjello/socle-uemoa.git", branch = "main" }
-# Modèle OpenFisca Côte d'Ivoire : ABSENT pour l'instant. Quand un dépôt voisin existera :
-#   openfisca-cote-divoire = { path = "../openfisca-cote-divoire", editable = true }
 
 [tool.ruff]
 line-length = 100
