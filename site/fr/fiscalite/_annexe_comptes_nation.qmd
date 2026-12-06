@@ -76,7 +76,7 @@ les mêmes années. Les extractions de la base EDEN doivent
 donc être lues **à l'intérieur d'une base** ; la base pertinente accompagne la série au catalogue.
 :::
 
-### Vision longue période : trois séries non raccordées
+## Vision longue période : trois séries non raccordées
 
 Pour situer le PIB sur plusieurs décennies, trois diffuseurs publient des séries longues. Elles sont
 montrées **côte à côte, sans raccord** : chaque série garde sa source, et la série de la BCEAO est
@@ -149,8 +149,6 @@ _Markdown(_q2.figure_tabs(
                   "(2018-2022). Recettes fiscales seules, hors dons et recettes non fiscales."),
 ))
 ```
-
-### Recettes totales et dons (majorant) {.unnumbered}
 
 Pour mémoire, le même rapport établi sur la ligne « Recettes totales et dons » donne un
 **majorant** du taux de pression fiscale (il inclut dons et recettes non fiscales).

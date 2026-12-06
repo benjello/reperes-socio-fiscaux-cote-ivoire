@@ -221,7 +221,7 @@ Note de lecture : taux en pourcentage du prix, de la valeur ou des loyers ; mont
 
 <!-- TODO (documentaliste) : population couverte — nombre d'actes enregistrés par catégorie (mutations immobilières, successions déclarées) ; aucune statistique de la Direction générale des impôts n'est réunie. -->
 
-### Où les sources divergent {#sec-enr-divergences}
+## Où les sources divergent {#sec-enr-divergences}
 
 Les publications de la Direction générale des impôts ne concordent pas toutes entre elles ni avec le code ; le code de 2026 et les annexes fiscales font foi, mais quatre écarts restent ouverts.
 

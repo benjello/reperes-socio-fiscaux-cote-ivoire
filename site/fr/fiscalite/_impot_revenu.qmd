@@ -97,7 +97,7 @@ fr.figure_tabs(
   entrée en vigueur de la réforme.
 :::
 
-### Quelques montants
+## Quelques montants
 
 Le @tbl-ir-exemples applique le barème mensuel à des revenus imposables donnés (avant réduction pour
 charges de famille).
