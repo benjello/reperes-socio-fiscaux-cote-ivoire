@@ -22,6 +22,8 @@ site/figures/
 
 # script des infobulles injecté par socle-assembler
 **/_socle_infobulles.html
+**/_socle_fil.html
+**/_socle_accueil.html
 
 # configuration pi générée par socle-agents (propre à la machine)
 .pi/settings.json
