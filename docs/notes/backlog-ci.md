@@ -225,7 +225,7 @@ Fait :
   nouveau ; `--appliquer` non utilisé).
 - `cidouanes2017tec` : URL = PDF archivé au corpus (`base_documentaire/3786.pdf`, cf. `provenance.csv`)
   dans les quatre `site/fr/*/references.json` ; `url_page` node/40613 conservée au manifeste.
-- Manifeste : `decret-2013-791` requalifié en `decret-2013-711` (titre, date 2013-10-18, champ `note`),
+- Manifeste : `decret-2013-791` → `decret-2013-711` (requalifié : titre, date 2013-10-18, champ `note`),
   même rang (clé cote_ivoire-2013-02 inchangée, aucun fichier supprimé) ; titre de
   `decret-2013-791-sgg` et note de la citation SMIG mis à jour.
 
@@ -237,7 +237,7 @@ Reports :
   note, AF 2023 art. 4) :
   ajouter des `cherche` ou les textes au corpus.
 - Le rendu (`references.json` modifié) n'a pas été relancé ici (build fait par un autre agent).
-- `docs/notes/depouillement-cnps-smig.md` cite encore l'ancien id `decret-2013-791` (note historique).
+- `docs/notes/depouillement-cnps-smig.md` cite encore l'ancien id `decret-2013-791` (→ `decret-2013-711` ; note historique).
 
 ## Retiré des pages publiées (2026-12-04, garde-fou anti-jargon du socle)
 « Ce qui manque » de `site/fr/fiscalite/_annexe_comptes_nation.qmd` → « Limites des séries » ;
