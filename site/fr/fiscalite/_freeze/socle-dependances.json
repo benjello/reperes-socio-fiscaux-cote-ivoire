@@ -5,9 +5,6 @@
   "data/seriescache/ci-tofe-recettes.csv": "98073c0d0126102f1f4f7faaf2caf3818df63c47",
   "dispositifs/pib.yml": "39a116e2af143f73a0f10ed1170086aa7f0c1b28"
  },
- "_droits_accises.qmd": {
-  "dispositifs/droits-accises.yml": "bc5adeaff5bdabcdd7d84b4e33ad040c3bff17e7"
- },
  "_droits_enregistrement.qmd": {
   "dispositifs/droits-enregistrement.yml": "68b5b095648a278efa464d9d4e90604fd2c9830c"
  },
@@ -24,8 +21,5 @@
   "site/fr/fiscalite/_gen/indirects-douane-prelevements.md": "3ae042ba15c702f7c27382d4282aeb76a14cde0a",
   "site/fr/fiscalite/_gen/indirects-tva-chronologie.md": "de2d46282375278575fab5d4a5854400d2e4c4e8",
   "site/fr/fiscalite/_gen/indirects-tva-historique.md": "bd48ffc60e0bea0f9879c59642290b34d8270635"
- },
- "_taxe_fonciere.qmd": {
-  "dispositifs/taxe-fonciere.yml": "68e50e7c4f0eebc44312c7ad9bb2e9589a4a08fd"
  }
 }

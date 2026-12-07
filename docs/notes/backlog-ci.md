@@ -370,4 +370,6 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
   (valeurs, sans glossaire), continuités de la douane, base législative. Les taux de TVA et les
   bandes du TEC restent dans les figures à onglets (`repere.en_vigueur`). Socle verrouillé à
   `1ee3ce0` ; `socle-verifier-tout` vert.
-- Suite : pages minimales (IS, accises, enregistrement, taxe foncière) en blocs de plan, même patron.
+- ~~Suite : pages minimales en blocs de plan~~ : fait (2026-12-07) — accises, taxe foncière : un plan par page
+  (`docs/notes/fiscalite-<dispositif>-plan.yml`, blocs valeurs, historique, continuités, base
+  législative dans `_gen/`) ; socle verrouillé à `11728ea` ; `socle-verifier-tout` vert.
