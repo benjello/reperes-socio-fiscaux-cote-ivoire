@@ -362,3 +362,12 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
   2015-771 (CNDJ) ; crédit-bailleur 2013-2015 (5 % ou moitié du droit commun) non tranché ; boissons de
   l'ordonnance 2018-145 datées 2018-02-14 contre 2018-02-15 pour les tabacs (même texte) : harmoniser ;
   la page des droits d'enregistrement ne publie pas encore ses paramètres. Verrou du socle à relever.
+
+## Premier plan de chapitre (étape 6 du helper de section, 2026-12-07)
+
+- Fait : `docs/notes/fiscalite-impots-indirects-plan.yml` (patron SN) ; `_impots_indirects.qmd`
+  inclut `_gen/indirects-*.md` : historique et continuités de la TVA, prélèvements communautaires
+  (valeurs, sans glossaire), continuités de la douane, base législative. Les taux de TVA et les
+  bandes du TEC restent dans les figures à onglets (`repere.en_vigueur`). Socle verrouillé à
+  `1ee3ce0` ; `socle-verifier-tout` vert.
+- Suite : pages minimales (IS, accises, enregistrement, taxe foncière) en blocs de plan, même patron.

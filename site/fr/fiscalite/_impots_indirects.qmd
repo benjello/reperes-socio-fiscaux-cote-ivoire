@@ -93,11 +93,11 @@ l'**ordonnance n° 2026-03 du 7 janvier 2026** leur applique le taux réduit de 
 compter du 17 janvier 2026 [@cidgi2026tauxreduit].
 :::
 
-```{python}
-#| output: asis
-# Valeurs déjà montrées par la figure à onglets : historique replié puis continuités et ruptures.
-Markdown(repere.section_md(tva, date=DATE, valeurs=False, niveau=3, base=False))
-```
+{{< include _gen/indirects-tva-historique.md >}}
+
+### Continuités et ruptures
+
+{{< include _gen/indirects-tva-chronologie.md >}}
 
 ::: {.callout-note title="À confirmer"}
 Les quotités de TVA **antérieures à 2003** et les textes d'origine (passage au taux de 20 %, puis
@@ -164,11 +164,7 @@ S'ajoutent au droit de douane les **prélèvements communautaires** assis sur la
 taux en vigueur sont rappelés par les circulaires des Douanes ivoiriennes de 2017 et de 2023
 [@cidouanes2017tec; @cidouanes2023tec] :
 
-```{python}
-#| output: asis
-Markdown(repere.section_md(douane, date=DATE, ids=["prelevements"], glossaire=False,
-                           chronologie=False, base=False))
-```
+{{< include _gen/indirects-douane-prelevements.md >}}
 
 Avant 2015, la Côte d'Ivoire appliquait le tarif extérieur commun de l'**UEMOA**, à quatre bandes
 (0 %, 5 %, 10 %, 20 %). Le TEC CEDEAO y a ajouté une cinquième bande à 35 % (catégorie 4), instituée
@@ -183,10 +179,7 @@ restent à établir.
 
 ### Continuités et ruptures
 
-```{python}
-#| output: asis
-Markdown(dispositif.chronologie_md(douane))
-```
+{{< include _gen/indirects-douane-chronologie.md >}}
 
 ### Le rendement
 
@@ -267,9 +260,4 @@ Journaux officiels**.
 
 Les textes qui régissent les deux dispositifs, du plus ancien au plus récent :
 
-```{python}
-#| output: asis
-tva = dispositif.charger(R / "tva.yml")
-douane = dispositif.charger(R / "droits-douane.yml")
-Markdown(dispositif.base_legislative_md(tva) + "\n" + dispositif.base_legislative_md(douane))
-```
+{{< include _gen/indirects-base-legislative.md >}}
