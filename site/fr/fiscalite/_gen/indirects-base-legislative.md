@@ -1,4 +1,6 @@
-<!-- Engendré par socle-engendrer depuis le dispositif : ne pas éditer. -->
+```{=comment}
+Engendré par socle-engendrer depuis le dispositif : ne pas éditer.
+```
 
 - Code général des impôts (TVA au taux normal de 20 %) — textes d'origine à reconstituer
 - Loi de finances pour la gestion 2003 (taux normal de TVA ramené de 20 % à 18 %)

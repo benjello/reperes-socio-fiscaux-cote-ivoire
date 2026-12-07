@@ -19,11 +19,11 @@
   "data/seriescache/ci-recettes-fiscales.csv": "329528c7dc562cca90cf3967de8c1a405b6a573d",
   "dispositifs/droits-douane.yml": "4d3002fc2e41d3328d6b33bb6b5d25233832022f",
   "dispositifs/tva.yml": "c92803c837d9661defc57a003c68c7fdd34f5a8d",
-  "site/fr/fiscalite/_gen/indirects-base-legislative.md": "b12a3a82af1e1429c785d664af1bf7891b5673a8",
-  "site/fr/fiscalite/_gen/indirects-douane-chronologie.md": "05b273cdf74aa79dce3fb72496301d76761d0061",
-  "site/fr/fiscalite/_gen/indirects-douane-prelevements.md": "581411af032e64da0178e169a0f47936da8dcd6a",
-  "site/fr/fiscalite/_gen/indirects-tva-chronologie.md": "31fdabf24e5acfc2beffc624339b5aa899d7af2f",
-  "site/fr/fiscalite/_gen/indirects-tva-historique.md": "46f65f9e055598455f795407eb7ffb57722dfdc0"
+  "site/fr/fiscalite/_gen/indirects-base-legislative.md": "fb108aac3d18cefbedb15fd1380695c255a61028",
+  "site/fr/fiscalite/_gen/indirects-douane-chronologie.md": "9f1f89e4ad64b1a5984021a7f4f45dc5ae6972a9",
+  "site/fr/fiscalite/_gen/indirects-douane-prelevements.md": "3ae042ba15c702f7c27382d4282aeb76a14cde0a",
+  "site/fr/fiscalite/_gen/indirects-tva-chronologie.md": "de2d46282375278575fab5d4a5854400d2e4c4e8",
+  "site/fr/fiscalite/_gen/indirects-tva-historique.md": "bd48ffc60e0bea0f9879c59642290b34d8270635"
  },
  "_taxe_fonciere.qmd": {
   "dispositifs/taxe-fonciere.yml": "68e50e7c4f0eebc44312c7ad9bb2e9589a4a08fd"
