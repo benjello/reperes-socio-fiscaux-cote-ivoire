@@ -373,3 +373,16 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
 - ~~Suite : pages minimales en blocs de plan~~ : fait (2026-12-07) — accises, taxe foncière : un plan par page
   (`docs/notes/fiscalite-<dispositif>-plan.yml`, blocs valeurs, historique, continuités, base
   législative dans `_gen/`) ; socle verrouillé à `11728ea` ; `socle-verifier-tout` vert.
+
+## Rendement par bloc de plan (socle `rendement`, 2026-12-07)
+
+- Fait : `plan-macro.yml` (`unite`, `serie_prix: ci-ipc`, dénominateurs recettes fiscales et
+  recettes totales et dons) ; bloc `{type: rendement, ref: droits-douane}` dans le plan des impôts
+  indirects, à la place de la cellule écrite à la main ; figure `fig-rendement-douane` (% des
+  recettes fiscales) ; golden re-capturé. Ancre `tbl-rendement-cat` remplacée par
+  `tbl-rendement-douane` (aucun renvoi).
+- 2026-12-07 : en-tête de colonne « Impôts sur le commerce extérieur » (`libelles` du
+  rattachement, socle `Rattachement.libelles`) au lieu de « Rendement » ; golden re-capturé.
+- Verrou relevé (socle a7d9ac0) ; `socle-verifier-tout --tout` OK.
+- Reste : TVA sans série propre (ligne non isolée dans EDEN) ; séries 2018-2022 seulement
+  (prolonger par le TOFE DGE/DPPSE 2018-2023 du catalogue).

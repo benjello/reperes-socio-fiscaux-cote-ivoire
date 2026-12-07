@@ -7,6 +7,12 @@ titre: Plan comptes nationaux — Côte d'Ivoire
 pays: CI
 serie_pib: ci-pib-nominal
 serie_tofe: ci-tofe-recettes
+# Rendement d'un dispositif (socle.plan.rendement_md, bloc `rendement` des plans de chapitre).
+unite: Md FCFA
+serie_prix: ci-ipc                 # IHPC annuel (BCEAO EDEN) ; montants constants aux prix de 2024
+denominateurs:
+  recettes_fiscales: {serie: ci-recettes-fiscales, libelle: recettes fiscales}
+  recettes_publiques: {serie: ci-tofe-recettes, libelle: recettes totales et dons}
 
 rattachements:
   - ref: impot-revenu
@@ -30,3 +36,4 @@ rattachements:
     libelle: Droits de douane (tarif extérieur commun)
     ligne_tofe: Impots sur le commerce exterieur
     serie_rendement: ci-commerce-exterieur
+    libelles: {rendement: Impôts sur le commerce extérieur}   # ligne du TOFE, pas les seuls droits de douane
