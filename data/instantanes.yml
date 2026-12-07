@@ -13,6 +13,20 @@ droits-douane.bandes:
     '2007-01-01': 0.01
   redevance_statistique:
     '2007-01-01': 0.01
+impot-revenu.bareme_its:
+  '2024-01-01':
+  - - 0.0
+    - 0.0
+  - - 75000.0
+    - 0.16
+  - - 240000.0
+    - 0.21
+  - - 800000.0
+    - 0.24
+  - - 2400000.0
+    - 0.28
+  - - 8000000.0
+    - 0.32
 tva.taux_normal:
   '1950-01-01': 0.18
 tva.taux_reduit:
