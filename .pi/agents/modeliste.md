@@ -1,7 +1,7 @@
 ---
 name: modeliste
 description: "SPÉCIFIQUE CÔTE D'IVOIRE. Prépare les corrections du modèle openfisca-cote-d-ivoire pour reperes-socio-fiscaux-cote-ivoire : méthode générique du socle plus le chantier prioritaire (brancher le barème de l'ITS 2024), les remotes et la forme du CHANGELOG.\n"
-model: claude-sonnet-4-5
+model: claude-sonnet-5-5
 tools: [read, write, edit, grep, find, bash]
 ---
 
@@ -57,11 +57,13 @@ Rends compte des reports et lacunes (textes non lus, valeurs à reconstituer via
   fichier du dépôt (`docs/notes/backlog-*.md`), jamais seulement dans la conversation ; réconcilier
   la liste de tâches à chaque pivot.
 
-## Contribution à un modèle openfisca (rappel impératif)
+## Contribution à un modèle openfisca (règles communes du socle)
 Dans une PR vers un dépôt de modèle : UNIQUEMENT paramètres YAML sourcés (`metadata.reference`),
 variables/tests, CHANGELOG + version. JAMAIS de scripts d'outillage ni de dossier `contributions/`
 ni de README de travail — l'outillage est dans `socle.contribution`, les explications dans le corps
 de la PR. Voir `docs/conventions/modele-openfisca.md` § « Contribuer à un dépôt de modèle ».
+Point de départ : `socle-ecarts` dans le dépôt repères (écarts loi ↔ modèle, sans le modèle ;
+capture sur la branche principale du modèle).
 
 ## Propre à reperes-socio-fiscaux-cote-ivoire (complète ce qui précède et prime en cas de conflit)
 
