@@ -9,7 +9,7 @@ tranche.
 ```{python}
 #| echo: false
 # Pas de modèle de calcul : le barème est saisi d'après les textes (ordonnance n° 2023-719,
-# article 119 bis du CGI). Mensuel, en FCFA.
+# article 119 bis du CGI), dans dispositifs/impot-revenu.yml. Mensuel, en FCFA.
 import sys; sys.path.insert(0, ".")
 import pandas as pd
 from socle import bareme as bar
@@ -17,14 +17,12 @@ from socle import figtools_riche as fr
 
 fr.set_cache_dir(".figcache")  # cache local des vues riches (figdata, liens de base législative)
 
-bareme_its = [
-    (0, 0.0),
-    (75_000, 0.16),
-    (240_000, 0.21),
-    (800_000, 0.24),
-    (2_400_000, 0.28),
-    (8_000_000, 0.32),
-]
+from socle import dispositif as _disp
+from socle.quarto import racine as _racine
+
+# Barème saisi une seule fois, dans le dispositif (paramètre ``bareme_its``, valeurs datées).
+_ir = _disp.charger(_racine() / "dispositifs" / "impot-revenu.yml")
+bareme_its = [tuple(t) for t in _ir.parametre("bareme_its").valeurs["2024-01-01"]]
 ```
 
 ## Avant la réforme : trois impôts cédulaires superposés
