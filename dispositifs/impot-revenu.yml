@@ -83,3 +83,14 @@ etapes:
       - titre: Annexe fiscale à la loi de finances n° 2024-1109 du 18 décembre 2024 portant Budget de l'État pour l'année 2025
         article: art. 16 (art. 120 bis, 143 et 146 du CGI ; p. 78-79 du PDF)
         url: https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
+
+parametres:
+  - id: bareme_its
+    type: bareme
+    libelle: Barème de l'ITS
+    champ: barème mensuel, par tranche de revenu imposable (art. 119 bis du CGI)
+    unite: FCFA
+    chemin: prelevements_obligatoires.impot_revenu.bareme_its
+    valeurs:
+      "2024-01-01": [[0, 0.0], [75000, 0.16], [240000, 0.21], [800000, 0.24],
+                     [2400000, 0.28], [8000000, 0.32]]
