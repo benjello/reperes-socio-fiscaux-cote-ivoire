@@ -1,4 +1,10 @@
 {
+ "#resultats": {
+  "_cotisations_sociales_agents_publics.qmd": "8fa7d1e2da047b6fed7462f38cd3a834bb2be612",
+  "_cotisations_sociales_non_salaries_et_regimes_universels.qmd": "9b0644172de1f69c1801909e9df436fab4b7dff1",
+  "_cotisations_sociales_salaries_du_secteur_prive.qmd": "b4e13a1f929fc42566070bc9fa861a8140f41672",
+  "_prestations_familiales.qmd": "6e8398d71935adda2011418aeca115d4895354bf"
+ },
  "_cotisations_sociales_agents_publics.qmd": {
   "dispositifs/cotisations-sociales.yml": "358bc16eb46e501908ea4b4c506681ca3db320aa"
  },
