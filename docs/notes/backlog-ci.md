@@ -552,3 +552,9 @@ changes » en impôts directs (SM/89/230). Reste :
   statistiques SM/95/301 et SM/96/276 à dépouiller. 1981-1985 et 1987-1991 restent deux périmètres.
 - Chronologie : `socle.plan.chronologie_rendement_md` disponible (colonne « Rendement » par étape) ; non
   branchée dans la page (golden), à décider.
+
+## openfisca-cote-d-ivoire : barèmes 1978-1979 (PR #95, 09/12/2026)
+- PR https://github.com/openfisca/openfisca-cote-d-ivoire/pull/95 ouverte (1.3.0), non fusionnée.
+- Reports : assiette 80 % et formule R non sourcées avant 1992 (formule de 1992 appliquée par défaut) ;
+  contribution de solidarité 1 % non modélisée ; pas de barème des parts avant 2024 ; cotisation retraite
+  salariale de 1978 non sourcée (6,3 % dans le modèle, 1,2 % selon le FMI en janvier 1986 : à porter).
