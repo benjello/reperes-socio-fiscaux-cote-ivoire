@@ -60,10 +60,14 @@ etapes:
       (7 → 6 %) et ordonnance n° 2015-206 du 24 mars 2015 (→ 4 %). Le texte des ordonnances n'est pas
       publié par un site national : la répartition des taux entre les trois ordonnances provient de la
       transcription de l'ordonnance 2014-163 par une étude notariale (« remplacer le taux de 7 % par
-      6 % ») et de l'ordre chronologique ; les dates d'effet exactes sont à vérifier au JO. Le
-      crédit-bailleur bénéficie d'un droit réduit de moitié, soit 2 % (ordonnance n° 2015-771 du
-      9 décembre 2015, art. 3).
-    date_effet: "2013-04-24"
+      6 % ») et de l'ordre chronologique. Faute de clause d'effet connue, chaque baisse prend effet
+      trois jours francs après la publication de l'ordonnance au Journal officiel (décret n° 61-175
+      du 18 mai 1961, art. 1er) : l'ordonnance n° 2013-280, publiée au JO n° 03 spécial du 15 mai
+      2013 (d'après les index des textes), s'applique donc à partir du 19 mai 2013 ; le 24 avril 2013
+      est la date de sa signature. Les dates des deux baisses suivantes sont calculées de même (JO
+      identifiés d'après les index). Le crédit-bailleur bénéficie d'un droit réduit de moitié, soit 2 %
+      (ordonnance n° 2015-771 du 9 décembre 2015, art. 3).
+    date_effet: "2013-05-19"
     rupture: true
     statut: annonce
     textes:
@@ -77,6 +81,9 @@ etapes:
         url: https://dgi.cgici.com/V2026/page-177.html
       - titre: Ordonnance n° 2014-163 du 2 avril 2014 (transcription par l'étude notariale Angoua, source non officielle)
         url: https://etudeangoua.com/2015/09/05/reduction-du-droit-de-mutation-en-matiere-immobiliere/
+      - titre: Décret n° 61-175 du 18 mai 1961 fixant les modes de publication des lois et actes réglementaires (JORCI du 8 juin 1961), art. 1er (exécution trois jours francs après la publication au JO)
+        article: p. 813 du JO
+        url: https://lexterra.ci/data/textes_autres/Publication/1961-05-18_D61-175_Publication.pdf
 
   - periode: 2016 (cessions de droits sociaux)
     nature: >
@@ -183,14 +190,22 @@ etapes:
 # page montre déjà l'état du droit par sa propre table). Vente d'immeubles 6 % et 4 %, crédit-bailleur
 # 2 % : rattachés aux textes de l'étape mutation-2013 (ordonnances 2014-163, 2015-206, 2015-771) ;
 # dates d'effet calculées (trois jours francs après le JO, décret n° 61-175), JO non lus (note
-# docs/notes/sourcage-etapes-tabacs-mutations.md).
+# docs/notes/sourcage-etapes-tabacs-mutations.md). Vente d'immeubles 7 % : 2013-05-19 (JO du
+# 15/05/2013 + trois jours francs), et non 2013-04-24 (signature de l'ordonnance n° 2013-280).
+# DATES D'ATTESTATION, PAS D'EFFET (convention de date du 10/12/2026) : les valeurs datées
+# 2011-12-31 (étape « avant 2012 » : en vigueur à la veille de l'annexe fiscale 2012, ordonnance
+# n° 2011-480 du 28/12/2011), 2020-01-01 (barème DGI constaté en 2020) et, pour associations et
+# immeubles_etranger, 2024-01-01 (dépliant DGI 2025) sont des dates où la valeur est ATTESTÉE en
+# vigueur ; leur date d'effet n'est pas établie (texte d'institution non retrouvé). Le modèle les date
+# du 1950-01-01 avec metadata.attestee_le (socle.repere rattache cette date conventionnelle à la date
+# saisie ici).
 parametres:
   - id: vente_immeubles
     libelle: Droit de vente d'immeubles
     glossaire: droit-mutation
     champ: prix de cession (art. 760 du CGI)
     unite: "%"
-    valeurs: {"2011-12-31": 0.10, "2013-04-24": 0.07, "2014-04-22": 0.06, "2015-04-14": 0.04}
+    valeurs: {"2011-12-31": 0.10, "2013-05-19": 0.07, "2014-04-22": 0.06, "2015-04-14": 0.04}
     etapes: {"2014-04-22": mutation-2013#4, "2015-04-14": mutation-2013#2}
   - id: credit_bailleur
     libelle: Acquisition d'un immeuble par un crédit-bailleur
@@ -209,12 +224,12 @@ parametres:
     libelle: Acquisition d'un immeuble par une association caritative
     champ: prix d'acquisition (art. 760 du CGI)
     unite: "%"
-    valeurs: {"2024-01-01": 0.02}
+    valeurs: {"2024-01-01": 0.02}     # attesté (dépliant DGI 2025), date d'effet inconnue
   - id: immeubles_etranger
     libelle: Vente d'immeubles situés à l'étranger
     champ: prix de cession (art. 764 du CGI)
     unite: "%"
-    valeurs: {"2024-01-01": 0.015}
+    valeurs: {"2024-01-01": 0.015}    # attesté (dépliant DGI 2025), date d'effet inconnue
   - id: echange_sans_retour
     libelle: Échange d'immeubles sans retour
     champ: valeur d'une des parts (art. 720 du CGI)
@@ -255,13 +270,13 @@ parametres:
     libelle: Partage
     champ: actif partagé
     unite: "%"
-    valeurs: {"2020-01-01": 0.01}
+    valeurs: {"2020-01-01": 0.01}     # attesté (barème DGI 2020), date d'effet inconnue
   - id: droit_fixe
     libelle: Droit fixe
     glossaire: droit-fixe
     champ: ventes et baux de meubles, actes innomés, minimum de perception
     unite: FCFA
-    valeurs: {"2020-01-01": 18000, "2024-01-01": 25000}
+    valeurs: {"2020-01-01": 18000, "2024-01-01": 25000}   # 18 000 : attesté en 2020 ; 25 000 : annexe fiscale 2024 (effet)
   - id: abattement_succession
     libelle: Abattement sur les successions, par part
     champ: enfant, ascendant, conjoint survivant, frère ou sœur (art. 737 du CGI)

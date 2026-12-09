@@ -47,13 +47,18 @@ etapes:
       répartition étant fixés par décret (art. 21) ; le taux en vigueur jusqu'en 2011 était de 8 %
       (communiqué du Conseil des ministres du 11 janvier 2012). Assiette : ensemble des salaires y
       compris avantages en nature, plafonnée par décret, jamais inférieure au SMIG (art. 23). Le
-      décret de taux retraite et sa répartition exacte avant 2012 ne sont pas dans le corpus.
-    date_effet: "1999-08-02"
+      décret de taux retraite et sa répartition exacte avant 2012 ne sont pas dans le corpus. La loi,
+      signée le 2 août 1999, est publiée au JO du 2 septembre 1999 et ne porte pas de date d'effet
+      générale : elle s'applique trois jours francs après cette publication (décret n° 61-175 du
+      18 mai 1961, art. 1er), soit le 6 septembre 1999 ; seules les dispositions du titre V relatives
+      aux ressources et dépenses de la branche retraite s'appliquent « pour compter du 1er janvier
+      1999 » (art. 169).
+    date_effet: "1999-09-06"
     rupture: true
     statut: verifie
     textes:
       - titre: Loi n° 99-477 du 2 août 1999 portant modification du Code de prévoyance sociale (JORCI du 2 septembre 1999)
-        article: art. 12 (p. 2 du PDF, JO p. 706) ; art. 13, 17 et 21 (p. 3, JO p. 707) ; art. 23 (p. 4, JO p. 708)
+        article: art. 12 (p. 2 du PDF, JO p. 706) ; art. 13, 17 et 21 (p. 3, JO p. 707) ; art. 23 (p. 4, JO p. 708) ; art. 169 (JO p. 719)
         url: https://www.cnps.ci/wp-content/uploads/2020/08/Loi-n%C2%B0-99-477-du-02-ao%C3%BBt-1999-portant-modification-du-Code-de-Pr%C3%A9voyance-Sociale-Amendment-to-the-Social-Security-Code.pdf
       - titre: Communiqué du Conseil des ministres du 11 janvier 2012 (taux retraite de 8 % avant la réforme)
         article: p. 3 du PDF
@@ -133,8 +138,10 @@ etapes:
       30 000 FCFA (sportifs, commerçants) à 150 000 FCFA (professions libérales et mandataires
       sociaux, Ivoiriens travaillant à l'étranger), soit des cotisations minimales de 3 600 à
       18 000 FCFA ; les Ivoiriens de l'étranger ne paient pas les 3 % maladie (13 500 FCFA pour
-      150 000).
-    date_effet: "2020-03-04"
+      150 000). Le décret, signé le 4 mars 2020, est publié au JO du 18 mai 2020 sans clause d'effet :
+      il s'applique trois jours francs après (décret n° 61-175 du 18 mai 1961, art. 1er), soit le
+      22 mai 2020.
+    date_effet: "2020-05-22"
     rupture: true
     statut: verifie
     textes:

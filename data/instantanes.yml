@@ -1,6 +1,99 @@
+_metadonnees:
+  droits-douane.bandes:
+    reference:
+    - Circulaire n° 1687/MPMB/DGD du 29 décembre 2014, Direction générale des Douanes,
+      entrée en vigueur du TEC de la CEDEAO au 1er janvier 2015, p. 1-2 du PDF - https://www.douanes.ci/sites/default/files/tec/circulaires/2488.pdf
+    - Circulaire n° 1883/SEPMBPE/DGD du 12 décembre 2017, Direction générale des Douanes,
+      TEC de la CEDEAO basé sur le SH 2017 au 1er janvier 2018, p. 1-2 du PDF - https://www.douanes.ci/sites/default/files/base_documentaire/3786.pdf
+  impot-revenu.bareme_cn:
+    attestee_le: '1978-01-01'
+    reference:
+    - Banque mondiale, rapport 3113, Finance in the development of the Ivory Coast,
+      vol. 3, Annex II (31/12/1981), Annex Table 12 « Ivory Coast - Summary of the
+      tax system, January 1978 », ITS (Tax Code art. 47-66), p. 44-49 du PDF - https://documents1.worldbank.org/curated/en/604881468020381349/pdf/multi0page.pdf
+    - FMI, SM/82/85, Ivory Coast - Recent Economic Developments (6 mai 1982), Appendix
+      I « Summary of the Tax System, as at January 1982 », p. 59 du PDF, et Appendix
+      II « Tax Changes From 1978 » (loi de finances 1979), p. 65 du PDF - https://archivescatalog.imf.org/Details/ArchiveExecutive/125001734
+    - FMI, SM/86/128, Ivory Coast - Recent Economic Developments (10 juin 1986), Appendix
+      I « Summary of the Tax System, as at January 1986 », p. 83-89 du PDF, et Appendix
+      II « Tax Changes from 1981 », p. 90-91 du PDF - https://archivescatalog.imf.org/Details/ArchiveExecutive/125080507
+    - FMI, SM/92/224, Côte d'Ivoire - Recent Economic Developments (23 décembre 1992),
+      Annex II « Summary of Ivoirien Tax System », CN, p. 136-137 du PDF - https://archivescatalog.imf.org/Details/ArchiveExecutive/125104102
+    - Ministère du Budget, DGI, Impôts et taxes en Côte d'Ivoire (tableau synoptique),
+      édition 2022, 2.1.2 CN, p. 19-20 du PDF - https://www.ccge-ci.com/nos-ressources/item/download/8_029539181e06212e20f87a24cd712043
+    - FMI, SCR 98/46, Summary of the Tax System as of December 31, 1997, 1.2.3 National
+      contribution, p. 41-42 (p. 43-44 du PDF) - https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf
+  impot-revenu.bareme_igr:
+    attestee_le: '1978-01-01'
+    reference:
+    - Banque mondiale, rapport 3113, Finance in the development of the Ivory Coast,
+      vol. 3, Annex II (31/12/1981), Annex Table 12 « Ivory Coast - Summary of the
+      tax system, January 1978 », IGR (Tax Code art. 85-111), p. 44-49 du PDF - https://documents1.worldbank.org/curated/en/604881468020381349/pdf/multi0page.pdf
+    - FMI, SM/82/85, Ivory Coast - Recent Economic Developments (6 mai 1982), Appendix
+      I « Summary of the Tax System, as at January 1982 », p. 59 du PDF, et Appendix
+      II « Tax Changes From 1978 » (loi de finances 1979), p. 65 du PDF - https://archivescatalog.imf.org/Details/ArchiveExecutive/125001734
+    - FMI, SM/81/45, Ivory Coast - Recent Economic Developments (20 février 1981),
+      Appendix I « Summary of the Tax System, as at December 1980 », p. 77 du PDF
+      - https://archivescatalog.imf.org/Details/ArchiveExecutive/125004749
+    - FMI, SM/86/128, Ivory Coast - Recent Economic Developments (10 juin 1986), Appendix
+      I « Summary of the Tax System, as at January 1986 », p. 83-89 du PDF, et Appendix
+      II « Tax Changes from 1981 », p. 90-91 du PDF - https://archivescatalog.imf.org/Details/ArchiveExecutive/125080507
+    - FMI, SM/89/230, Côte d'Ivoire - Recent Economic Developments (10 novembre 1989),
+      ch. II.3 « Tax revenue » (mesures de 1987-1988), p. 25-28 du PDF - https://archivescatalog.imf.org/Details/ArchiveExecutive/125091238
+    - FMI, SM/92/224, Côte d'Ivoire - Recent Economic Developments (23 décembre 1992),
+      Annex II « Summary of Ivoirien Tax System », p. 136-137 du PDF - https://archivescatalog.imf.org/Details/ArchiveExecutive/125104102
+    - Ministère du Budget, DGI, Impôts et taxes en Côte d'Ivoire (tableau synoptique),
+      édition 2022, 2.1.3 IGR retenu sur les salaires, barème annuel, p. 20-21 du
+      PDF - https://www.ccge-ci.com/nos-ressources/item/download/8_029539181e06212e20f87a24cd712043
+    - FMI, Côte d'Ivoire - Selected Issues and Statistical Appendix, SCR 98/46, Summary
+      of the Tax System as of December 31, 1997, 1.2.4 General income tax, p. 42 (p.
+      44 du PDF) - https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf
+  impot-revenu.bareme_its:
+    reference:
+    - Ordonnance n° 2023-719 du 13 septembre 2023, art. 119 bis du CGI (ITS)
+    - Note de service DGI n° 00026/MFB/DGI/DLCD du 3 janvier 2024, p. 2 (barème mensuel)
+      - https://dgi.gouv.ci/assets/documents/DOCTRINE%20FISCALE%202024/IMPOTS%20DIRECTS/IMPOT%20SUR%20LES%20TRAITEMENTS,%20SALAIRES,%20PENSIONS%20ET%20RENTES%20VIAGERES/N%C2%B0%2000026%20MFB%20DGI%20DLCD%20DU%2003%20JAN%202024%20Pr%C3%A9cisions%20relatives%20aux%20am%C3%A9nagements%20...%20des%20salari%C3%A9s.pdf
+  impot-revenu.taux_is:
+    attestee_le: '1978-01-01'
+    reference:
+    - Banque mondiale, rapport 3113, Finance in the development of the Ivory Coast,
+      vol. 3, Annex II (31/12/1981), Annex Table 12 « Ivory Coast - Summary of the
+      tax system, January 1978 », ITS (Tax Code art. 47-66), p. 44-49 du PDF - https://documents1.worldbank.org/curated/en/604881468020381349/pdf/multi0page.pdf
+    - FMI, SM/86/128, Ivory Coast - Recent Economic Developments (10 juin 1986), Appendix
+      I « Summary of the Tax System, as at January 1986 », p. 83-89 du PDF - https://archivescatalog.imf.org/Details/ArchiveExecutive/125080507
+    - FMI, SM/92/224, Côte d'Ivoire - Recent Economic Developments (23 décembre 1992),
+      Annex II « Summary of Ivoirien Tax System », ITS, p. 136-137 du PDF - https://archivescatalog.imf.org/Details/ArchiveExecutive/125104102
+    - Ministère du Budget, DGI, Impôts et taxes en Côte d'Ivoire (tableau synoptique),
+      édition 2022, 2.1.1 IS, p. 18 du PDF - https://www.ccge-ci.com/nos-ressources/item/download/8_029539181e06212e20f87a24cd712043
+    - FMI, SCR 98/46, Summary of the Tax System as of December 31, 1997, 1.2.2 ITS,
+      p. 41 (p. 43 du PDF) - https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf
+  tva.taux_normal:
+    attestee_le: '1982-01-01'
+    reference:
+    - Banque mondiale, DRD-227, Heian et Monson, The Value-Added Tax in the Côte d'Ivoire,
+      février 1987, p. 12 (taux TTC, p. 19 du PDF) et tableau 6 (p. 27 du PDF) - https://documents1.worldbank.org/curated/en/632961468770351612/pdf/multi-page.pdf
+    - Banque mondiale, rapport 13115-CI, 7 juin 1994, p. 11 du PDF (réforme de janvier
+      1994, 25 % → 20 %) - https://documents1.worldbank.org/curated/en/794961468244804646/pdf/multi-page.pdf
+    - FMI, SCR 98/46, Summary of the Tax System as of December 31, 1997, 5.1.1 VAT
+      (20 %), p. 44 (p. 46 du PDF) - https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf
+    - Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 (Budget 2012),
+      art. 2, exposé des motifs, p. 34 du PDF (18 %) - https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf
+    - Ministère du Budget, DGI, Impôts et taxes en Côte d'Ivoire (tableau synoptique),
+      édition 2022, TVA (art. 339 et suivants du CGI), 18 % sur une base hors taxe,
+      p. 47 du PDF - https://www.ccge-ci.com/nos-ressources/item/download/8_029539181e06212e20f87a24cd712043
+  tva.taux_reduit:
+    attestee_le: '2011-12-28'
+    reference:
+    - Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 (Budget 2012),
+      art. 2, p. 34-35 du PDF - https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf
+    - Ministère du Budget, DGI, Impôts et taxes en Côte d'Ivoire (tableau synoptique),
+      édition 2022, TVA, taux réduit 9 % (art. 359 du CGI), p. 47-48 du PDF - https://www.ccge-ci.com/nos-ressources/item/download/8_029539181e06212e20f87a24cd712043
+    - FMI, SCR 98/46, Summary of the Tax System as of December 31, 1997, 5.1.1 VAT
+      (reduced 11 %), p. 44 (p. 46 du PDF) - https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf
+    - Banque mondiale, DRD-227, février 1987, p. 12 (p. 19 du PDF) - https://documents1.worldbank.org/curated/en/632961468770351612/pdf/multi-page.pdf
 droits-douane.bandes:
   biens_specifiques:
-    '2007-01-01': 0.35
+    '2015-01-01': 0.35
   consommation_finale:
     '2007-01-01': 0.2
   consommation_intermediaire:
@@ -11,8 +104,62 @@ droits-douane.bandes:
     '2007-01-01': 0
   prelevement_communautaire_de_solidarite:
     '2007-01-01': 0.01
-  redevance_statistique:
-    '2007-01-01': 0.01
+impot-revenu.bareme_cn:
+  '1950-01-01':
+  - - 0.0
+    - 0.0
+  - - 30000
+    - 0.015
+  - - 100000
+    - 0.05
+  - - 150000
+    - 0.1
+  '1979-01-01':
+  - - 0.0
+    - 0.0
+  - - 50000
+    - 0.015
+  - - 130000
+    - 0.05
+  - - 200000
+    - 0.1
+  '2024-01-01': null
+impot-revenu.bareme_igr:
+  '1950-01-01':
+  - - 0.0
+    - 0.0
+  - - 200000
+    - 0.0909090909
+  - - 365000
+    - 0.1304347826
+  - - 652500
+    - 0.1666666667
+  - - 1012500
+    - 0.2
+  - - 1762500
+    - 0.2592592593
+  - - 3112500
+    - 0.3103448276
+  - - 6737500
+    - 0.375
+  '1979-01-01':
+  - - 0.0
+    - 0.0
+  - - 300000
+    - 0.0909090909
+  - - 547000
+    - 0.1304347826
+  - - 979000
+    - 0.1666666667
+  - - 1519000
+    - 0.2
+  - - 2644000
+    - 0.2592592593
+  - - 4669000
+    - 0.3103448276
+  - - 10106000
+    - 0.375
+  '2024-01-01': null
 impot-revenu.bareme_its:
   '2024-01-01':
   - - 0.0
@@ -27,7 +174,12 @@ impot-revenu.bareme_its:
     - 0.28
   - - 8000000.0
     - 0.32
+impot-revenu.taux_is:
+  '1950-01-01': 0.015
+  '2024-01-01': null
 tva.taux_normal:
-  '1950-01-01': 0.18
+  '1950-01-01': 0.25
+  '1994-01-01': 0.2
+  '2003-01-01': 0.18
 tva.taux_reduit:
-  '1950-01-01': 0.09
+  '2003-01-01': 0.09

@@ -66,9 +66,11 @@ etapes:
 
 # Paramètres chiffrés (socle.repere), saisis d'après les circulaires des Douanes (elles font foi).
 # Bandes : 2015 (circulaire n° 1687) puis 2018 (circulaires n° 1883 et 2258, taux maintenus).
-# Prélèvements : seul l'état attesté par les circulaires de 2017 et 2023 est saisi (étape 2018) ;
-# les taux de 2015 (PCS 1 % transitoire) restent dans la prose, la date du passage à 0,8 % n'étant
-# pas établie (une ligne d'historique la daterait à tort).
+# Prélèvements : RS 1 % et PCC 0,5 % sont fixés au 1er janvier 2015 par la circulaire n° 1687 (p. 1 :
+# « respectivement fixés à 1 % et 0,5 % » ; comme dans le modèle) ; PCS 0,8 % et PUA 0,2 % ne sont
+# qu'ATTESTÉS au 1er janvier 2018 (circulaire n° 1883 du 12/12/2017 : « demeurent en vigueur » ;
+# modèle : attestee_le 2018-01-01), date d'institution non établie. Le PCS de 1 % transitoire de 2015
+# (produits hors UEMOA seulement) reste dans la prose, la date du passage à 0,8 % n'étant pas établie.
 parametres:
   - id: bandes
     type: ensemble
@@ -97,6 +99,9 @@ parametres:
     champ: Prélèvement
     unite: "%"
     valeurs:
+      "2015-01-01":
+        rs: 0.01
+        pcc: 0.005
       "2018-01-01":
         rs: 0.01
         pcc: 0.005

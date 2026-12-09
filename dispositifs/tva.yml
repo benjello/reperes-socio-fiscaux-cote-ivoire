@@ -22,8 +22,8 @@ etapes:
       (alcools hors bière et vin, parfums, pierres précieuses, armes) est ramené de 30 % à 25 % en
       1974 puis relevé à 30 % en 1982 selon le texte de l'étude, qui cite ailleurs un taux majoré
       « actuel » de 26 % (35 % hors taxe). Ces éléments viennent d'une étude de la Banque mondiale
-      (1987) qui s'appuie sur les textes ivoiriens de 1973 et 1985 ; ces textes n'ont pas été
-      retrouvés.
+      (1987) qui s'appuie sur les textes ivoiriens de 1973 et 1985 ; ces textes ne sont pas
+      disponibles.
     statut: verifie
     textes:
       - titre: Banque mondiale, DRD-227, R. Heian et T. Monson, The Value-Added Tax in the Côte d'Ivoire (février 1987)
@@ -40,7 +40,7 @@ etapes:
       11 % ; les exportations, certaines activités du secteur primaire et la construction de
       logements économiques en sont exonérées. L'annexe fiscale à la loi de finances pour 2001
       (article 6) institue un taux unique de 20 % « sur une base hors taxe ». Le texte ivoirien de
-      1994 n'a pas été retrouvé (lois de finances 1991-1999 absentes des sites nationaux).
+      1994 n'est pas disponible (lois de finances 1991-1999 absentes des sites nationaux).
     date_effet: "1994-01-01"
     statut: verifie
     textes:
@@ -72,6 +72,7 @@ etapes:
         url: https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf
 
   - periode: régime en vigueur (codifié au CGI)
+    id: tva-cgi
     nature: >
       Le Code général des impôts fixe un taux normal de 18 % (cas général) et un taux réduit de 9 %
       limitativement applicable à certains produits (lait et lait infantile, pâtes alimentaires à
@@ -108,7 +109,11 @@ etapes:
       TVA (fibres de jute et de sisal, aliments pour bétail et leurs intrants et emballages, intrants
       des engrais), soumettant les produits concernés au taux de 18 %. Pour en atténuer l'impact,
       l'ordonnance n° 2026-03 du 7 janvier 2026 institue un taux réduit de 9 % en lieu et place du
-      taux de 18 % pour ces produits ; la mesure entre en vigueur le 17 janvier 2026.
+      taux de 18 % pour ces produits. Signée le 7 janvier et publiée le 16 janvier 2026, l'ordonnance
+      « entre en vigueur à compter du samedi 17 janvier 2026 » (communiqué de la DGI) : c'est la date
+      d'effet retenue. Entre l'entrée en vigueur de l'annexe fiscale (5 janvier 2026) et le 16 janvier,
+      la TVA sur ces produits n'est pas recherchée en paiement, mais celle qui a été facturée doit être
+      reversée.
     date_effet: "2026-01-17"
     rupture: true
     statut: verifie
@@ -143,4 +148,9 @@ parametres:
       pétroliers, viande et riz de luxe
     unite: "%"
     chemin: prelevements_obligatoires.impots_indirects.tva.taux_reduit
+    # Date d'effet du taux de 9 % inconnue (texte de rétablissement non retrouvé) : 2003-01-01 est la
+    # date conventionnelle de l'étape. Attesté en vigueur au 28/12/2011 (date de l'ordonnance
+    # n° 2011-480, annexe fiscale pour 2012, art. 2, p. 34-35) : date de RÉFÉRENCE, pas date d'effet.
+    # 2026-01-17 : date d'EFFET (ordonnance n° 2026-03 signée le 07/01, publiée le 16/01, « en vigueur à
+    # compter du samedi 17 janvier 2026 », communiqué DGI du 16/01/2026) : taux inchangé, champ étendu.
     valeurs: {"2003-01-01": 0.09, "2026-01-17": 0.09}

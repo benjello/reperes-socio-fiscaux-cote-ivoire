@@ -52,7 +52,11 @@ etapes:
       25 % jusqu'à 1 500 000, 35 % jusqu'à 2 500 000, 45 % jusqu'à 5 000 000 et 60 % au-delà ; impôt
       total = impôt d'une part x nombre de parts (5 au plus) ; déductions : retraite (jusqu'à 6 %) et
       frais (jusqu'à 15 %). Les seuils du paramètre bareme_igr ci-dessous sont convertis par nos soins
-      sur le revenu avant déduction de l'IGR, comme le barème de 2022 (interprété).
+      sur le revenu avant déduction de l'IGR, comme le barème de 2022 (interprété). Texte de loi
+      non retrouvé : barème connu par ce seul résumé. Le 1er janvier 1978 est la date à laquelle
+      le résumé atteste ce barème (« Summary of the tax system, January 1978 »), pas sa date d'effet : il
+      était en vigueur à cette date, mais la loi qui l'a fixé et sa date d'effet (antérieure) ne sont
+      pas connues (ni le CGI 2026, ni les archives du FMI et de la Banque mondiale ne les donnent).
     statut: verifie
     textes:
       - titre: Banque mondiale, rapport 3113, Finance in the development of the Ivory Coast, vol. 3, Annex II (31 décembre 1981), Annex Table 12 « Ivory Coast — Summary of the tax system, January 1978 »
@@ -80,7 +84,9 @@ etapes:
       1983 à 1986 ; elle est écartée en 1990. Restent inconnus : l'assiette de l'ITS et de la
       composante (brut entier, ou 80 % du brut comme à partir de 1992), la formule du revenu imposable
       à l'IGR avant 1992, le statut de la contribution de solidarité en 1987-1991 et le nombre de parts
-      selon la situation de famille.
+      selon la situation de famille. Le texte de la loi de finances pour 1979 et les articles du Code
+      général des impôts de l'époque sont introuvables en accès libre : barèmes connus par les seuls
+      résumés du FMI.
     statut: verifie
     textes:
       - titre: FMI, SM/82/85, Ivory Coast — Recent Economic Developments (6 mai 1982), Appendix I « Summary of the Tax System, as at January 1982 » et Appendix II « Tax Changes From 1978 »
@@ -126,7 +132,8 @@ etapes:
       supérieur effectif est de 60/160 = 37,5 %. Une contribution de solidarité nationale de 1 % sur
       les salaires figure en 1992 et 1995. Les versements volontaires de retraite sont déductibles
       dans la limite de 6 % du revenu net. Le nombre de parts selon la situation de famille n'est
-      donné par aucune de ces sources.
+      donné par aucune de ces sources. Les articles du Code général des impôts (art. 115 à 120 et
+      243) ne sont connus que par le guide de la DGI : leur texte est introuvable en accès libre.
     statut: verifie
     textes:
       - titre: FMI, SM/92/224, Côte d'Ivoire — Recent Economic Developments (23 décembre 1992), Annex II « Summary of Ivoirien Tax System »
@@ -189,24 +196,32 @@ etapes:
         article: art. 16 (art. 120 bis, 143 et 146 du CGI ; p. 78-79 du PDF)
         url: https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
 
+# 1978-01-01 = date d'ATTESTATION (résumé Banque mondiale « January 1978 »), date d'effet inconnue ; le
+# modèle date ces valeurs du 1950-01-01 avec metadata.attestee_le 1978-01-01 (socle.repere rattache la
+# date conventionnelle à celle-ci). 1979-01-01 = date d'effet (loi de finances pour 1979).
 parametres:
   - id: taux_is
+    datation: paie            # retenue à la source sans décalage : date de la paie (modèle : période = année des salaires)
     etapes: {"1978-01-01": cedulaires-1978, "1979-01-01": cedulaires-1979}
     libelle: Impôt sur les traitements et salaires (IS, avant 2024)
     champ: taux appliqué à 80 % du revenu brut (art. 120 du CGI ancien) ; assiette non précisée avant 1992
     unite: "%"
+    chemin: prelevements_obligatoires.impot_revenu.impot_salaires
     valeurs: {"1978-01-01": 0.015, "2024-01-01": null}
   - id: bareme_cn
+    datation: paie            # retenue à la source sans décalage : date de la paie (modèle : période = année des salaires)
     etapes: {"1978-01-01": cedulaires-1978, "1979-01-01": cedulaires-1979}
     type: bareme
     libelle: Barème de la contribution nationale (CN, avant 2024)
     champ: barème mensuel, par tranche de salaire net imposable (loi n° 62-61 du 16 février 1962)
     unite: FCFA
+    chemin: prelevements_obligatoires.impot_revenu.contribution_nationale
     valeurs:
       "1978-01-01": [[0, 0.0], [30000, 0.015], [100000, 0.05], [150000, 0.10]]
       "1979-01-01": [[0, 0.0], [50000, 0.015], [130000, 0.05], [200000, 0.10]]
       "2024-01-01": null
   - id: bareme_igr
+    datation: paie            # retenue à la source sans décalage : date de la paie (modèle : période = année des salaires)
     etapes: {"1978-01-01": cedulaires-1978, "1979-01-01": cedulaires-1979}
     type: bareme
     libelle: Barème de l'IGR sur salaires (avant 2024)
@@ -225,6 +240,7 @@ parametres:
                      [10106000, 0.375]]
       "2024-01-01": null
   - id: bareme_its
+    datation: paie            # retenue à la source sans décalage : date de la paie (modèle : période = année des salaires)
     type: bareme
     libelle: Barème de l'ITS
     champ: barème mensuel, par tranche de revenu imposable (art. 119 bis du CGI)

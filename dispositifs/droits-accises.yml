@@ -215,9 +215,12 @@ etapes:
       boissons énergétiques et autres boissons non alcoolisées (hors eau) à 14 % ; autres taux inchangés
       (champagne 40 %, vins ordinaires 35 %, mousseux et AC 40 %, alcools de moins de 35° 40 %, de 35° et
       plus 45 %). Mélanges alcool-boisson sucrée titrant au plus 9° traités comme des bières. Taux
-      identiques dans les versions 2022, 2023, 2024 et 2026 de l'art. 418. Texte de l'ordonnance non vu :
-      sa date d'effet exacte n'est pas établie.
-    date_effet: "2018-02-14"
+      identiques dans les versions 2022, 2023, 2024 et 2026 de l'art. 418. Texte de l'ordonnance non vu
+      et JO non retrouvé : date d'effet retenue au 15 février 2018, comme pour les tabacs (même
+      ordonnance, sans clause d'effet connue, mesures annoncées le 15 février 2018) ; le 14 février 2018
+      est la date de signature. Si le JO est retrouvé, la date d'effet sera celle de sa parution plus
+      trois jours francs (décret n° 61-175 du 18 mai 1961, art. 1er).
+    date_effet: "2018-02-15"
     statut: verifie
     textes:
       - titre: Code général des impôts (HTML DGI 2026), art. 418-I et II, notes d'historique (ord. n° 2018-145, art. 2-2)
@@ -246,7 +249,11 @@ etapes:
       léger et lourd (FO 180) 10 F, graisses consistantes 20 F. Base : litres ou kilogrammes vendus,
       livrés ou importés (art. 407). La brochure DGI « Le système fiscal ivoirien » (2024) donne d'autres
       chiffres (25 à 220 F/l ; 50 F/kg ; DDO 115 F) : non retenus, contredits par le CGI 2026 et la
-      brochure 2025. Date d'effet de l'ordonnance n° 2014-50 non vérifiée (texte non vu).
+      brochure 2025. Le 4 février 2014 est la date de signature de l'ordonnance n° 2014-50 (ratifiée
+      par un projet de loi adopté au Conseil des ministres du 1er octobre 2014), pas sa date d'effet :
+      texte et JO non retrouvés, la date d'effet (parution au JO plus trois jours francs, décret
+      n° 61-175, sauf clause contraire) reste à établir ; la date de signature n'est conservée que comme
+      borne inférieure.
     date_effet: "2014-02-04"
     rupture: true
     statut: verifie
@@ -399,7 +406,7 @@ parametres:
     libelle: Taxe spéciale sur les cartouches
     champ: cartouche chargée, douille amorcée ou amorce (art. 418-IV du CGI)
     unite: FCFA par unité
-    valeurs: {"2024-01-01": 12}
+    valeurs: {"2024-01-01": 12}    # date d'ATTESTATION (DGI 2025), pas d'effet (modèle : 1950 + attestee_le)
     etapes: {"2024-01-01": eau-cartouches-2024}
   - id: boissons
     type: ensemble
@@ -415,7 +422,7 @@ parametres:
         alcools_moins_35: 0.40
         alcools_35_et_plus: 0.45
         non_alcoolisees: 0.20
-      "2018-02-14":
+      "2018-02-15":
         champagne: 0.40
         vins_ordinaires: 0.35
         vins_mousseux: 0.40
@@ -423,7 +430,7 @@ parametres:
         alcools_moins_35: 0.40
         alcools_35_et_plus: 0.45
         non_alcoolisees: 0.14
-    etapes: {"2018-01-01": boissons-2018, "2018-02-14": boissons-2018-ordonnance}
+    etapes: {"2018-01-01": boissons-2018, "2018-02-15": boissons-2018-ordonnance}
     libelles:
       champagne: Champagne
       vins_ordinaires: Vins ordinaires
@@ -437,7 +444,7 @@ parametres:
     libelle: Taxe spécifique unique sur les produits pétroliers, par litre
     champ: Produit (litre à 15 °C)
     unite: FCFA/l
-    valeurs:
+    valeurs:            # 2014-02-04 : signature de l'ordonnance n° 2014-50, date d'effet à établir (JO)
       "2014-02-04":
         super: 85
         essence_auto: 75
@@ -456,7 +463,7 @@ parametres:
     libelle: Taxe spécifique unique sur les produits pétroliers, par kilogramme
     champ: Produit
     unite: FCFA/kg
-    valeurs:
+    valeurs:            # 2014-02-04 : signature de l'ordonnance n° 2014-50, date d'effet à établir (JO)
       "2014-02-04":
         ddo: 45
         fuel_oil: 10
@@ -471,7 +478,7 @@ parametres:
     libelle: Taxe spéciale sur la consommation d'eau
     champ: Tranche de consommation
     unite: FCFA/m³
-    valeurs:
+    valeurs:            # 2024-01-01 : date d'ATTESTATION (DGI 2024-2025), pas d'effet (modèle : 1950 + attestee_le)
       "2024-01-01":
         sociale: 0
         domestique: 27

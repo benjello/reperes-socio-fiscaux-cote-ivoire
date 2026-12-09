@@ -44,8 +44,10 @@ etapes:
       ou de maladie, art. 49) et une indemnité journalière égale au salaire pour la femme salariée en
       congé de maternité (art. 53). Le taux des prestations est fixé par décret en fonction du SMIG
       (art. 50). Les montants en vigueur pendant la période (allocation familiale de 1 500 FCFA selon
-      la CNPS) relèvent de décrets non disponibles en libre accès.
-    date_effet: "1999-08-02"
+      la CNPS) relèvent de décrets non disponibles en libre accès. La loi, signée le 2 août 1999 et
+      publiée au JO du 2 septembre 1999 sans date d'effet pour ce titre, s'applique trois jours francs
+      après sa publication (décret n° 61-175 du 18 mai 1961, art. 1er), soit le 6 septembre 1999.
+    date_effet: "1999-09-06"
     rupture: true
     statut: verifie
     textes:

@@ -13,6 +13,7 @@ serie_prix: ci-ipc                 # IHPC annuel (BCEAO EDEN) ; montants constan
 denominateurs:
   recettes_fiscales: {serie: ci-recettes-fiscales, libelle: recettes fiscales}
   recettes_publiques: {serie: ci-tofe-recettes, libelle: recettes totales et dons}
+  depenses_etat: {serie: ci-tofe-depenses, libelle: dépenses totales et prêts nets}
 
 rattachements:
   - ref: impot-revenu

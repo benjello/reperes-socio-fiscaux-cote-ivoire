@@ -1,6 +1,6 @@
 # Catalogue des séries macro de la Côte d'Ivoire. Validé par socle.serie.charger_catalogue().
 # Chaque série pointe vers sa source et porte ses réserves. Couvre toutes les séries en cache
-# (data/seriescache/ : ci-pib-nominal.csv, ci-pib-nominal-{eden-long,wdi,weo}.csv, ci-recettes-fiscales.csv, ci-tofe-recettes.csv, ci-commerce-exterieur.csv, ci-ipc.csv ;
+# (data/seriescache/ : ci-pib-nominal.csv, ci-pib-nominal-{eden-long,wdi,weo}.csv, ci-recettes-fiscales.csv, ci-tofe-recettes.csv, ci-tofe-depenses.csv, ci-commerce-exterieur.csv, ci-ipc.csv ;
 # relevés documentaires data/releves/ → ci-ir-personnes-1981-1985.csv, ci-its-cns-igr-1987-1991.csv).
 
 - id: ci.pib_nominal
@@ -43,6 +43,22 @@
     - 'Snapshot : data/seriescache/ci-tofe-recettes.csv (2018-2022) ; valeurs identiques au miroir DBnomics (vérifié le 2026-12-04).'
     - 'Inclut les dons : ne pas l''utiliser comme numérateur d''une pression fiscale (voir ci.recettes_fiscales).'
     - 'Périmètre plus large que la GFS budgétaire du FMI (2018 : 4 764 contre 4 136, +15 %). Écart expliqué par le TOFE détaillé de la DGE/DPPSE : les recettes non fiscales EDEN (636) comprennent les cotisations sociales CNPS/CGRAE (479,20), et les « recettes en capital » EDEN (231) sont les recettes affectées et la parafiscalité (recettes fiscales DGE « y c. recettes affectées et parafiscalité » 3 882,35 − EDEN 3 651,1). Détail : sources-afrique-ouest/docs/notes/fmi-acces.md.'
+
+- id: ci.tofe_depenses
+  titre: Dépenses totales et prêts nets de l'État (TOFE, ligne D1)
+  unite: milliards FCFA
+  perimetre: Côte d'Ivoire (administration centrale)
+  frequence: A
+  sources:
+    - nom: BCEAO, EDEN (tableau A_2, TOFE), via DBnomics (BCEAO/TOFE, série AAAFP1023A0AP, indexée 2025-03-19)
+      url: https://api.db.nomics.world/v22/series/BCEAO/TOFE/AAAFP1023A0AP
+      consulte_le: 2026-12-09
+    - nom: Contrôle croisé, capture EDEN directe du 2026-11-27 (sources-afrique-ouest/corpus/bceao/tofe-sn-ci-ml-2018-2022.csv)
+      url: https://edenpub.bceao.int/
+      consulte_le: 2026-11-27
+  caveats:
+    - 'Snapshot : data/seriescache/ci-tofe-depenses.csv (1960-2024), écrit par socle.connecteurs.interface.vers_cache avec socle_uemoa.dbnomics_bceao.connecteur("2") (EDEN en 404 depuis le 2026-12-03). Identique à la capture EDEN directe sur 2018-2022 (à 0,1 Md près : 9 666,4 contre 9 666,3 en 2022).'
+    - 'Dénominateur depenses_etat de plan-macro.yml. Même périmètre large que ci.tofe_recettes (TOFE EDEN) : à rapprocher des recettes totales et dons, pas de la GFS du FMI. Les millésimes EDEN antérieurs n''ont pas été comparés (ruptures de format du TOFE non recherchées avant 2018) ; 2023-2024 provisoires dans ce millésime.'
 
 - id: ci.recettes_fiscales
   titre: Recettes fiscales de l'État (TOFE)

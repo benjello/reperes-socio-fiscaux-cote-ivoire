@@ -1,8 +1,10 @@
 prelevements_obligatoires.impot_revenu.abattement: valeur
+prelevements_obligatoires.impot_revenu.abattement_igr: valeur
 prelevements_obligatoires.impot_revenu.abattement_pension_its: valeur
 prelevements_obligatoires.impot_revenu.bareme: bareme
 prelevements_obligatoires.impot_revenu.bareme_its: bareme
 prelevements_obligatoires.impot_revenu.bareme_pwc: bareme
+prelevements_obligatoires.impot_revenu.contribution_nationale: bareme
 prelevements_obligatoires.impot_revenu.creances.bons_et_obligations_tresor_entre_1_an_et_5_ans: valeur
 prelevements_obligatoires.impot_revenu.creances.bons_et_obligations_tresor_moins_1_an: valeur
 prelevements_obligatoires.impot_revenu.creances.comptes_courants_entreprises: valeur
@@ -13,6 +15,7 @@ prelevements_obligatoires.impot_revenu.creances.comptes_de_depots_inferieur_a_1_
 prelevements_obligatoires.impot_revenu.creances.comptes_de_depots_superieur_a_5_ans: valeur
 prelevements_obligatoires.impot_revenu.creances.taux: valeur
 prelevements_obligatoires.impot_revenu.foncier: valeur
+prelevements_obligatoires.impot_revenu.impot_salaires: valeur
 prelevements_obligatoires.impot_revenu.reduction_retraites_its.age_minimum_exclusif: valeur
 prelevements_obligatoires.impot_revenu.reduction_retraites_its.taux: valeur
 prelevements_obligatoires.impot_revenu.ricf: bareme

@@ -44,6 +44,63 @@ pas changé de 1979 à 2023.** Pour 1987-1988, aucune modification des impôts s
 signalée : les barèmes de ces années sont présumés inchangés. Le détail, étape par étape, est dans
 la chronologie et la base législative ci-dessous.
 
+## Les barèmes d'avant la réforme
+
+::: {.callout-warning title="Barèmes sans texte de loi"}
+Ces barèmes ne sont **pas tirés des textes de loi** : la loi de finances pour 1979 et les
+articles du Code général des impôts de l'époque ne sont pas disponibles. Ils sont repris des **résumés
+du système fiscal** de la Banque mondiale (janvier 1978) et du FMI (1980 à 1997), et du guide
+*Impôts et taxes en Côte d'Ivoire* de la Direction générale des impôts (édition 2022). Ces sources
+concordent entre elles, mais elles restent des documents secondaires : le texte officiel reste à
+retrouver au Journal officiel.
+:::
+
+```{python}
+#| echo: false
+#| output: asis
+from IPython.display import Markdown as _Md
+
+def _fcfa(x):
+    return f"{x:,.0f}".replace(",", "\u202f")
+
+def _pct(x):
+    return f"{x * 100:,.1f}".replace(".", ",").replace(",0", "") + " %"
+
+from socle import instantanes as _instantanes, repere as _repere
+
+# Chiffres du modèle OpenFisca Côte d'Ivoire (instantané data/instantanes.yml) quand il les a,
+# saisie du dispositif en repli : règle « modèle d'abord » ([parametres] source du socle.toml).
+_inst = _instantanes.lire(_racine() / "data" / "instantanes.yml")
+_periodes = {"1978-01-01": "revenus de 1978", "1979-01-01": "revenus de 1979 à 2023"}
+_cn = _repere.historique(_ir, "bareme_cn", _inst)
+_igr = _repere.historique(_ir, "bareme_igr", _inst)
+_is = _repere.historique(_ir, "taux_is", _inst)["1978-01-01"]
+
+_l = [f"**Impôt sur salaire (IS)** : {_pct(_is)} du salaire, de 1978 à 2023 (appliqué à 80 % du "
+      "brut à partir de 1992 au moins ; assiette non précisée avant).", "",
+      "**Contribution nationale (CN)**, barème mensuel par tranche de salaire (FCFA) :", "",
+      "| Tranche (FCFA/mois) | " + " | ".join(_periodes.values()) + " |",
+      "|---|" + "---:|" * len(_periodes)]
+_cn_l = {d: _cn[d] for d in _periodes}
+for i in range(len(_cn_l["1978-01-01"])):
+    _l.append("| tranche " + str(i + 1) + " | " + " | ".join(
+        f"{_pct(_cn_l[d][i][1])} au-delà de {_fcfa(_cn_l[d][i][0])}" if _cn_l[d][i][0]
+        else f"{_pct(_cn_l[d][i][1])} jusqu'à {_fcfa(_cn_l[d][i + 1][0])}" for d in _periodes) + " |")
+_l += ["", "**Impôt général sur le revenu (IGR)**, barème annuel par part (5 parts au plus). "
+       "Seuils exprimés sur le revenu avant déduction de l'IGR, comme dans le guide de 2022 ; "
+       "le taux publié *t* s'applique au revenu net de l'IGR, d'où un taux effectif t/(100 + t) :", "",
+       "| Taux publié *t* | Taux effectif | Seuil, revenus de 1978 (FCFA) | Seuil, revenus de 1979 à 2023 (FCFA) |",
+       "|---:|---:|---:|---:|"]
+for (s78, r), (s79, _r) in zip(_igr["1978-01-01"], _igr["1979-01-01"]):
+    t = round(r / (1 - r), 2)
+    _l.append(f"| {_pct(t)} | {_pct(r)} | {_fcfa(s78)} | {_fcfa(s79)} |")
+_l += ["", ": Barèmes de l'IS, de la CN et de l'IGR avant la réforme de 2024 "
+       "(sources : Banque mondiale, rapport 3113 ; FMI, résumés du système fiscal 1980-1997 ; "
+       "DGI, *Impôts et taxes en Côte d'Ivoire*, 2022). Les seuils de 1978 sont convertis par nos "
+       "soins à partir du barème publié sur le revenu net de l'IGR."]
+print("\n".join(_l))
+```
+
 ::: {.callout-note title="À reconstituer via les Journaux officiels"}
 Restent introuvables en ligne : les barèmes de **1960 à 1977**, l'assiette de l'IS et de la CN avant
 1992 (salaire brut entier ou 80 % du brut), la formule du revenu imposable à l'IGR avant 1992, le
@@ -159,6 +216,15 @@ Markdown(socle_plan.rendement_md(socle_plan.charger(_racine() / "plan-macro.yml"
                                  dossier=_racine() / "data" / "seriescache", avertir=False,
                                  legende="Rendement des impôts sur le revenu des personnes, "
                                          "1981-1991"))
+```
+
+```{python}
+#| echo: false
+#| label: fig-rendement-ir
+#| fig-cap: "Impôts sur le revenu des personnes en Côte d'Ivoire, 1981-1991 : montants (Md FCFA courants et aux prix de 2024) et part du PIB (base 2015), rupture de périmètre en 1987"
+_ = socle_plan.figure_rendement_parts(socle_plan.charger(_racine() / "plan-macro.yml"),
+                                      "impot-revenu",
+                                      dossier=_racine() / "data" / "seriescache")
 ```
 
 ::: {.callout-note title="Rendement récent à reconstituer"}

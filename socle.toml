@@ -22,3 +22,12 @@ editorial_bloquant = true
 [besoins]
 index = "../sources-afrique-ouest/corpus/index.db"
 pays = ["cote_ivoire", "uemoa", "bceao"]
+
+# Source des chiffres des paramètres de dispositif (lu par `socle.repere`) : « reconcilie » =
+# valeurs du modèle OpenFisca Côte d'Ivoire (data/instantanes.yml) là où elles concordent avec
+# la saisie d'après la loi (dispositifs/*.yml) ; en cas de conflit, la mieux référencée (texte
+# officiel > source secondaire paginée), conflit signalé et à corriger à la source
+# (socle-ecarts --references). Cible : source = "modele" (valeurs du modèle, la loi en contrôle),
+# dès que socle-ecarts --references compte zéro écart restant.
+[parametres]
+source = "reconcilie"
