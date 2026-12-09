@@ -1,17 +1,17 @@
 # Figure-data — généré le 2026-12-09
-# séries : ci-ir-personnes-1981-1985, ci-its-cns-igr-1987-1991, ci-recettes-fiscales, ci-tofe-recettes, ci-tofe-depenses, ci-pib-nominal, ci-ipc
+# séries : ci-ir-personnes-1981-1985, ci-its-cns-igr-1987-1991, ci-recettes-fiscales, ci-tofe-recettes, ci-tofe-depenses, ci-pib-nominal
 # sources (citation) : 
 # fiches : 
 # méthode/hypothèses : 
-# note : Impôts sur le revenu des personnes en Côte d'Ivoire, 1981-1991 : montants (Md FCFA courants et aux prix de 2024) et part du PIB (base 2015), rupture de périmètre en 1987
-Année,"Impôts sur le revenu des personnes, prix courants (Md FCFA)","Impôts sur le revenu des personnes, aux prix de 2024 (Md FCFA)",En % des dépenses totales et prêts nets,En % du PIB
-1981,38.9,168.7,4.4,
-1982,46.2,186.6,4.6,
-1983,55.4,211.2,5.4,
-1984,53.4,195.1,5.8,
-1985,51.9,186.3,5.2,
-1987,58.2,182.8,5.5,
-1988,58.6,172.1,4.7,
-1989,55.2,160.5,4.6,
-1990,64.2,188.1,6.5,1.7
-1991,58.5,168.5,6.0,1.4
+# note : Impôts sur le revenu des personnes en Côte d'Ivoire, 1981-1991 : en % des dépenses totales et prêts nets, et du PIB (base 2015), rupture de périmètre en 1987
+Année,"Impôts sur le revenu des personnes, prix courants (Md FCFA)",En % des dépenses totales et prêts nets,En % du PIB
+1981,38.9,4.4,
+1982,46.2,4.6,
+1983,55.4,5.4,
+1984,53.4,5.8,
+1985,51.9,5.2,
+1987,58.2,5.5,
+1988,58.6,4.7,
+1989,55.2,4.6,
+1990,64.2,6.5,1.7
+1991,58.5,6.0,1.4

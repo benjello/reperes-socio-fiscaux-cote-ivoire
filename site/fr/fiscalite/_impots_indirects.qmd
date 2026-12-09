@@ -185,10 +185,9 @@ restent à établir.
 
 Dans le cadre macro-économique, les droits de douane sont une **recette fiscale** rattachée à la
 ligne **« Impôts sur le commerce extérieur »** du [TOFE](#g-tofe). Le TOFE détaillé de la BCEAO
-(base EDEN) isole cette ligne sur 2018-2022 [@bceaoeden] ; la table la donne aux prix courants et
-aux prix de 2024 (IHPC de la BCEAO), et la rapporte aux **recettes fiscales**, aux **recettes
+(base EDEN) isole cette ligne sur 2018-2022 [@bceaoeden] ; la figure la rapporte aux **recettes fiscales**, aux **recettes
 totales et dons** du TOFE et au **PIB** nominal (base 2015), pour les seules années où les deux
-séries existent. Le poids de l'ensemble des recettes dans le PIB est présenté dans
+séries existent (montant observé, en prix courants, dans l'onglet Données). Le poids de l'ensemble des recettes dans le PIB est présenté dans
 l'[annexe comptes nationaux](_annexe_comptes_nation.html).
 
 ```{python}
@@ -201,7 +200,7 @@ fr.charger_catalogue(_racine() / "catalog.yml")
 print(socle_plan.rendement_onglets(
     socle_plan.charger(_racine() / "plan-macro.yml"), "droits-douane",
     dossier=_racine() / "data" / "seriescache", slug="rendement-douane",
-    caption="Impôts sur le commerce extérieur de la Côte d'Ivoire : montants (Md FCFA courants et aux prix de 2024), en % du PIB (base 2015), des recettes fiscales et des recettes totales et dons du TOFE",
+    caption="Impôts sur le commerce extérieur de la Côte d'Ivoire : en % du PIB (base 2015), des recettes fiscales et des recettes totales et dons du TOFE",
     generated="{{< meta date >}}"))
 ```
 

@@ -209,25 +209,16 @@ manque. Le ratio au PIB n'est donné que pour 1990-1991, années où commence la
 base 2015.
 
 ```{python}
-#| output: asis
-from socle import plan as socle_plan
-from socle.quarto import racine as _racine
-Markdown(socle_plan.rendement_md(socle_plan.charger(_racine() / "plan-macro.yml"), "impot-revenu",
-                                 dossier=_racine() / "data" / "seriescache", avertir=False,
-                                 legende="Rendement des impôts sur le revenu des personnes, "
-                                         "1981-1991"))
-```
-
-```{python}
 #| echo: false
 #| output: asis
 from socle import plan as socle_plan
 from socle import figtools_riche as fr
+from socle.quarto import racine as _racine
 fr.charger_catalogue(_racine() / "catalog.yml")
 print(socle_plan.rendement_onglets(
     socle_plan.charger(_racine() / "plan-macro.yml"), "impot-revenu",
     dossier=_racine() / "data" / "seriescache", slug="rendement-ir",
-    caption="Impôts sur le revenu des personnes en Côte d'Ivoire, 1981-1991 : montants (Md FCFA courants et aux prix de 2024) et part du PIB (base 2015), rupture de périmètre en 1987",
+    caption="Impôts sur le revenu des personnes en Côte d'Ivoire, 1981-1991 : en % des dépenses totales et prêts nets, et du PIB (base 2015), rupture de périmètre en 1987",
     generated="{{< meta date >}}"))
 ```
 
