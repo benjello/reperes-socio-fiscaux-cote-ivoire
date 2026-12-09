@@ -47,10 +47,11 @@ etapes:
   - id: tabacs-2018
     periode: Tabacs — 2018
     nature: >
-      Annexe fiscale 2018 (loi n° 2017-870, art. 9) : taux unique porté de 35 % à 38 % au 1er janvier
-      2018. L'ordonnance n° 2018-145 du 14 février 2018 (art. 2) le ramène à 36 %, mesure annoncée
+      Annexe fiscale 2018 (loi n° 2017-870, art. 9) : taux unique porté de 35 % à 38 %, en vigueur le
+      2 janvier 2018 (pas de clause d'effet ; JO n° 7 spécial du 29/12/2017 + trois jours francs, décret
+      n° 61-175 ; note DGI n° 4359 du 29/12/2017). L'ordonnance n° 2018-145 du 14 février 2018 (art. 2) le ramène à 36 %, mesure annoncée
       le 15 février 2018.
-    date_effet: "2018-01-01"
+    date_effet: "2018-01-02"
     rupture: true
     statut: verifie
     textes:
@@ -194,13 +195,14 @@ etapes:
         url: https://www.dgbf.ci/wp-content/uploads/2022/03/11-ANNEXE-FISCALE-2018.pdf
 
   - id: boissons-2018
-    periode: Boissons — 1er janvier 2018
+    periode: Boissons — 2 janvier 2018
     nature: >
       Annexe fiscale 2018 (loi n° 2017-870, art. 8) : champagne 40 %, vins ordinaires 35 %, mousseux et
       AC 40 %, bières et cidres 25 %, autres alcools de moins de 35° 40 %, de plus de 35° 45 % ;
       boissons énergétiques et autres non alcoolisées 20 % ; base des boissons non alcoolisées : prix de
-      vente sortie-usine hors TVA.
-    date_effet: "2018-01-01"
+      vente sortie-usine hors TVA. En vigueur le 2 janvier 2018 (JO n° 7 spécial du 29/12/2017 + trois jours
+      francs, décret n° 61-175).
+    date_effet: "2018-01-02"
     rupture: true
     statut: verifie
     textes:
@@ -351,10 +353,11 @@ parametres:
       taux unique, toutes catégories de tabacs (cigarette électronique, pipes, chicha depuis 2022) ;
       prix de vente sortie-usine hors TVA ou valeur en douane (art. 418-III et 419 du CGI)
     unite: "%"
-    valeurs: {"2015-01-01": 0.35, "2018-01-01": 0.38, "2018-02-15": 0.36, "2019-01-01": 0.37,
+    chemin: prelevements_obligatoires.impots_indirects.droits_accises.tabacs
+    valeurs: {"2015-01-01": 0.35, "2018-01-02": 0.38, "2018-02-15": 0.36, "2019-01-01": 0.37,
               "2020-01-01": 0.38, "2021-01-01": 0.39, "2022-01-01": 0.40, "2023-01-01": 0.41, "2024-01-01": 0.42,
               "2025-01-01": 0.57}
-    etapes: {"2015-01-01": tabacs-2015, "2018-01-01": tabacs-2018,
+    etapes: {"2015-01-01": tabacs-2015, "2018-01-02": tabacs-2018,
              "2018-02-15": tabacs-2018#2, "2019-01-01": tabacs-2019,
              "2020-01-01": tabacs-2020, "2021-01-01": tabacs-2021, "2022-01-01": tabacs-2022,
              "2023-01-01": tabacs-2023, "2024-01-01": tabacs-2024, "2025-01-01": tabacs-2025}
@@ -362,12 +365,14 @@ parametres:
     libelle: Taxe spéciale pour le développement du sport
     champ: produits du tabac (art. 1085 du CGI)
     unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.droits_accises.tabacs_sport
     valeurs: {"2025-01-01": 0.07}
     etapes: {"2025-01-01": tabacs-2025}
   - id: tabacs_solidarite
     libelle: Taxe de solidarité et de lutte contre le SIDA et le tabagisme
     champ: produits du tabac (art. 1133 du CGI)
     unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.droits_accises.tabacs_solidarite
     valeurs: {"2025-01-01": 0.06}
     etapes: {"2025-01-01": tabacs-2025}
   - id: tabacs_base_hors_union
@@ -376,36 +381,42 @@ parametres:
       tabacs importés d'un État non lié à la Côte d'Ivoire par un accord d'union douanière
       (art. 419 et 1085 du CGI)
     unite: FCFA pour 1 000 cigarettes
+    chemin: prelevements_obligatoires.impots_indirects.droits_accises.tabacs_base_hors_union
     valeurs: {"2025-01-01": 20000, "2026-01-01": 25000}
     etapes: {"2025-01-01": tabacs-2025, "2026-01-01": tabacs-2026}
   - id: tabacs_base_autres
     libelle: Prix de vente sortie-usine minimal des cigarettes
     champ: autres tabacs (production locale, importations d'un État lié par un accord d'union douanière)
     unite: FCFA pour 1 000 cigarettes
+    chemin: prelevements_obligatoires.impots_indirects.droits_accises.tabacs_base_autres
     valeurs: {"2025-01-01": 20000}
     etapes: {"2025-01-01": tabacs-2025}
   - id: marbres_vehicules
     libelle: Droits d'accises sur les marbres et les véhicules de tourisme
     champ: marbres ; véhicules de tourisme d'au moins 13 chevaux
     unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.droits_accises.marbres_vehicules
     valeurs: {"2019-01-01": 0.10}
     etapes: {"2019-01-01": marbres-vehicules-2019}
   - id: cosmetiques
     libelle: Droits d'accises sur les produits de parfumerie et cosmétiques
     champ: produits de beauté, cosmétiques, parfums, extensions de cheveux et mèches
     unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.droits_accises.cosmetiques
     valeurs: {"2021-01-01": 0.10}
     etapes: {"2021-01-01": cosmetiques-2021}
   - id: cosmetiques_hydroquinone
     libelle: Droits d'accises sur les produits contenant de l'hydroquinone
     champ: produits de beauté et cosmétiques contenant de l'hydroquinone
     unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.droits_accises.cosmetiques_hydroquinone
     valeurs: {"2021-01-01": 0.50, "2022-01-01": 0.15}
     etapes: {"2021-01-01": cosmetiques-2021, "2022-01-01": cosmetiques-2022}
   - id: cartouches
     libelle: Taxe spéciale sur les cartouches
     champ: cartouche chargée, douille amorcée ou amorce (art. 418-IV du CGI)
     unite: FCFA par unité
+    chemin: prelevements_obligatoires.impots_indirects.droits_accises.cartouches
     valeurs: {"2024-01-01": 12}    # date d'ATTESTATION (DGI 2025), pas d'effet (modèle : 1950 + attestee_le)
     etapes: {"2024-01-01": eau-cartouches-2024}
   - id: boissons
@@ -413,8 +424,9 @@ parametres:
     libelle: Taxe spéciale sur les boissons
     champ: Boisson
     unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.droits_accises.boissons
     valeurs:
-      "2018-01-01":
+      "2018-01-02":
         champagne: 0.40
         vins_ordinaires: 0.35
         vins_mousseux: 0.40
@@ -430,7 +442,7 @@ parametres:
         alcools_moins_35: 0.40
         alcools_35_et_plus: 0.45
         non_alcoolisees: 0.14
-    etapes: {"2018-01-01": boissons-2018, "2018-02-15": boissons-2018-ordonnance}
+    etapes: {"2018-01-02": boissons-2018, "2018-02-15": boissons-2018-ordonnance}
     libelles:
       champagne: Champagne
       vins_ordinaires: Vins ordinaires
@@ -478,6 +490,7 @@ parametres:
     libelle: Taxe spéciale sur la consommation d'eau
     champ: Tranche de consommation
     unite: FCFA/m³
+    chemin: prelevements_obligatoires.impots_indirects.droits_accises.eau
     valeurs:            # 2024-01-01 : date d'ATTESTATION (DGI 2024-2025), pas d'effet (modèle : 1950 + attestee_le)
       "2024-01-01":
         sociale: 0

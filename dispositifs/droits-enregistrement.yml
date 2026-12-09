@@ -205,6 +205,7 @@ parametres:
     glossaire: droit-mutation
     champ: prix de cession (art. 760 du CGI)
     unite: "%"
+    chemin: prelevements_obligatoires.droits_enregistrement.vente_immeubles
     valeurs: {"2011-12-31": 0.10, "2013-05-19": 0.07, "2014-04-22": 0.06, "2015-04-14": 0.04}
     etapes: {"2014-04-22": mutation-2013#4, "2015-04-14": mutation-2013#2}
   - id: credit_bailleur
@@ -212,6 +213,7 @@ parametres:
     glossaire: credit-bail
     champ: prix d'acquisition (art. 760 du CGI)
     unite: "%"
+    chemin: prelevements_obligatoires.droits_enregistrement.credit_bailleur
     valeurs: {"2012-01-01": 0.05, "2016-01-04": 0.02}
     etapes: {"2016-01-04": mutation-2013#3}
   - id: levee_option
@@ -219,93 +221,111 @@ parametres:
     glossaire: credit-bail
     champ: prix d'acquisition (art. 760 du CGI)
     unite: "%"
+    chemin: prelevements_obligatoires.droits_enregistrement.levee_option
     valeurs: {"2012-01-01": 0.01}
   - id: associations
     libelle: Acquisition d'un immeuble par une association caritative
     champ: prix d'acquisition (art. 760 du CGI)
     unite: "%"
+    chemin: prelevements_obligatoires.droits_enregistrement.associations
     valeurs: {"2024-01-01": 0.02}     # attesté (dépliant DGI 2025), date d'effet inconnue
   - id: immeubles_etranger
     libelle: Vente d'immeubles situés à l'étranger
     champ: prix de cession (art. 764 du CGI)
     unite: "%"
+    chemin: prelevements_obligatoires.droits_enregistrement.immeubles_etranger
     valeurs: {"2024-01-01": 0.015}    # attesté (dépliant DGI 2025), date d'effet inconnue
   - id: echange_sans_retour
     libelle: Échange d'immeubles sans retour
     champ: valeur d'une des parts (art. 720 du CGI)
     unite: "%"
+    chemin: prelevements_obligatoires.droits_enregistrement.echange_sans_retour
     valeurs: {"2011-12-31": 0.06, "2019-01-01": 0.03}
   - id: echange_avec_retour
     libelle: Échange d'immeubles avec retour
     champ: moindre portion (art. 720 du CGI)
     unite: "%"
+    chemin: prelevements_obligatoires.droits_enregistrement.echange_avec_retour
     valeurs: {"2011-12-31": 0.05, "2019-01-01": 0.02}
   - id: bail_duree_limitee
     libelle: Bail d'immeuble à durée limitée
     champ: loyers (art. 713 du CGI)
     unite: "%"
+    chemin: prelevements_obligatoires.droits_enregistrement.bail_duree_limitee
     valeurs: {"2011-12-31": 0.025}
   - id: bail_credit_bail
     libelle: Bail d'immeuble en crédit-bail
     glossaire: credit-bail
     champ: loyers, pendant l'exécution du contrat (art. 713 du CGI)
     unite: "%"
+    chemin: prelevements_obligatoires.droits_enregistrement.bail_credit_bail
     valeurs: {"2012-01-01": 0.015}
   - id: bail_illimite
     libelle: Bail à vie ou à durée illimitée
     champ: loyers (art. 715 du CGI)
     unite: "%"
+    chemin: prelevements_obligatoires.droits_enregistrement.bail_illimite
     valeurs: {"2011-12-31": 0.10}
   - id: fonds_commerce
     libelle: Cession de fonds de commerce
     champ: prix (art. 721 du CGI)
     unite: "%"
+    chemin: prelevements_obligatoires.droits_enregistrement.fonds_commerce
     valeurs: {"2011-12-31": 0.10}
   - id: droits_sociaux
     libelle: Cession de droits sociaux
     champ: prix de cession (art. 764 bis du CGI)
     unite: "%"
+    chemin: prelevements_obligatoires.droits_enregistrement.droits_sociaux
     valeurs: {"2016-01-01": 0.01}
   - id: partage
     libelle: Partage
     champ: actif partagé
     unite: "%"
+    chemin: prelevements_obligatoires.droits_enregistrement.partage
     valeurs: {"2020-01-01": 0.01}     # attesté (barème DGI 2020), date d'effet inconnue
   - id: droit_fixe
     libelle: Droit fixe
     glossaire: droit-fixe
     champ: ventes et baux de meubles, actes innomés, minimum de perception
     unite: FCFA
+    chemin: prelevements_obligatoires.droits_enregistrement.droit_fixe
     valeurs: {"2020-01-01": 18000, "2024-01-01": 25000}   # 18 000 : attesté en 2020 ; 25 000 : annexe fiscale 2024 (effet)
   - id: abattement_succession
     libelle: Abattement sur les successions, par part
     champ: enfant, ascendant, conjoint survivant, frère ou sœur (art. 737 du CGI)
     unite: FCFA
+    chemin: prelevements_obligatoires.droits_enregistrement.abattement_succession
     valeurs: {"2011-12-31": 20000000, "2017-01-01": 100000000}
   - id: abattement_succession_handicap
     libelle: Abattement sur les successions, enfant gravement handicapé
     champ: part de l'enfant (art. 737 du CGI)
     unite: FCFA
+    chemin: prelevements_obligatoires.droits_enregistrement.abattement_succession_handicap
     valeurs: {"2017-01-01": 150000000}
   - id: succession_ligne_directe
     type: bareme
     libelle: Successions et donations, ligne directe et entre époux
     champ: part nette de chaque ayant droit (art. 735 du CGI)
     unite: FCFA
+    chemin: prelevements_obligatoires.droits_enregistrement.succession_ligne_directe
     valeurs: {"2017-01-01": [[0, 0.01], [2500000, 0.025], [10000000, 0.04], [50000000, 0.05]]}
   - id: succession_freres_soeurs
     type: bareme
     libelle: Successions et donations, frères et sœurs
     champ: part nette de chaque ayant droit (art. 735 du CGI)
     unite: FCFA
+    chemin: prelevements_obligatoires.droits_enregistrement.succession_freres_soeurs
     valeurs: {"2017-01-01": [[0, 0.06], [10000000, 0.085]]}
   - id: succession_parents
     libelle: Successions et donations, parents jusqu'au 4e degré
     champ: part nette de chaque ayant droit (art. 735 du CGI)
     unite: "%"
+    chemin: prelevements_obligatoires.droits_enregistrement.succession_parents
     valeurs: {"2017-01-01": 0.10}
   - id: succession_autres
     libelle: Successions et donations, au-delà du 4e degré et non-parents
     champ: part nette de chaque ayant droit (art. 735 du CGI)
     unite: "%"
+    chemin: prelevements_obligatoires.droits_enregistrement.succession_autres
     valeurs: {"2017-01-01": 0.12}
