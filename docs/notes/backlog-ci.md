@@ -386,3 +386,15 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
 - Verrou relevé (socle a7d9ac0) ; `socle-verifier-tout --tout` OK.
 - Reste : TVA sans série propre (ligne non isolée dans EDEN) ; séries 2018-2022 seulement
   (prolonger par le TOFE DGE/DPPSE 2018-2023 du catalogue).
+
+## Historique de la sécurité sociale avant 2000 (NATLEX, 2026-12-08)
+
+- Liste : `../sources-afrique-ouest/docs/notes/natlex-securite-sociale-avant-2000.csv` (colonne
+  `pays` = `cote_ivoire`) : 39 textes 1968-1999 (dont 11 accords internationaux), texte intégral
+  pour 3 seulement (`corpus/cote_ivoire/natlex/`). Repères : modifications du code de prévoyance
+  sociale (lois 71-332, 88-1115, 94-436), plafond de cotisation retraite (décret 85-320 du
+  23/04/1985), allocations familiales (décret 78-119), statut CNPS (décret 82-332).
+- Le code de prévoyance sociale lui-même (loi 68-595 du 20/12/1968) n'a pas de notice NATLEX :
+  à chercher au JO (LLMC-Digital ou ANOM, voir `precis-diffusion/docs/notes/sources-civ-mali.md`).
+- Reste : retrouver les textes sans PDF au JO, puis en tirer taux, plafonds et dates d'effet pour
+  l'historique sourcé (aujourd'hui à partir de 1999).
