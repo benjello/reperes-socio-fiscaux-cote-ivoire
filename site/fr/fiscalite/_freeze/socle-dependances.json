@@ -2,8 +2,8 @@
  "#resultats": {
   "_annexe_comptes_nation.qmd": "6555207f1dda41a2eb2d3b749258914c31f16cb0",
   "_droits_enregistrement.qmd": "b827103946850763efbd2cbea5a7886d2c2ebff4",
-  "_impot_revenu.qmd": "33dd716cda9f830a8b76b5dc2f52a307fb2396da",
-  "_impots_indirects.qmd": "b4c047b8f57f00c6b229435286c81ea40afb7e06"
+  "_impot_revenu.qmd": "306231af4e6aa3d9069155bdedd6a32bce198409",
+  "_impots_indirects.qmd": "1dd5121bf6ff6407f70c6ec19c69a620e5e615cf"
  },
  "_annexe_comptes_nation.qmd": {
   "data/seriescache/ci-pib-nominal.csv": "5378161da7d63f7917a79a3d739dedbbf1977354",
@@ -17,7 +17,7 @@
   "dispositifs/droits-enregistrement.yml": "68b5b095648a278efa464d9d4e90604fd2c9830c"
  },
  "_impot_revenu.qmd": {
-  "dispositifs/impot-revenu.yml": "a73f5e4d4738e7fc3ca6f45f9614af249942a652",
+  "dispositifs/impot-revenu.yml": "2fbd82b448e445f55d72a645c774f8027571350a",
   "site/fr/fiscalite/figdata/ir-bareme.csv": "3991d0bf5c1fe7a8f32c81700bb8f0beb7b1ef11",
   "site/fr/fiscalite/figdata/ir-bareme.csv.yml": "efebcebe88487da5a16b9b2220aa1a42dd0c27e4"
  },

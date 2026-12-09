@@ -19,6 +19,22 @@ etapes:
     textes:
       - titre: Code de prévoyance sociale antérieur à 1999 et décrets de taux (JO, non libre d'accès)
 
+  - periode: CNPS — état attesté en janvier 1986
+    regime: salariés du secteur privé
+    nature: >
+      Premier état chiffré connu, dans le résumé du système fiscal du FMI au 1er janvier 1986
+      (« Social Security contributions (Charges sociales) », au profit des caisses de sécurité
+      sociale). Prestations familiales : 5,50 % à la charge de l'employeur ; accidents du travail :
+      2,50 % à la charge de l'employeur ; ces deux branches sont plafonnées à un salaire annuel de
+      840 000 FCFA. Retraite : 1,80 % à la charge de l'employeur et 1,20 % à la charge du salarié
+      (3 % au total), sans plafond. Les textes qui fixent ces taux et leur date d'effet ne sont pas
+      dans le corpus.
+    statut: verifie
+    textes:
+      - titre: FMI, SM/86/128, Côte d'Ivoire — Recent Economic Developments (10 juin 1986), Appendix I « Summary of the Tax System, as at January 1986 », rubrique 2 « Social Security contributions »
+        article: p. 84 du PDF (p. imprimée 65), lu sur l'image
+        url: https://archivescatalog.imf.org/Details/ArchiveExecutive/125080507
+
   - periode: CNPS — 1999-2011
     regime: salariés du secteur privé
     nature: >

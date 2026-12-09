@@ -491,11 +491,64 @@ changes » en impôts directs (SM/89/230). Reste :
   Paramètres `taux_is`, `bareme_cn`, `bareme_igr` datés 1978 et 1979 ; seuils IGR de 1978 convertis sur le
   revenu avant IGR (*interprété*). Page `_impot_revenu.qmd` : paragraphe et encadré mis à jour.
   Relevé : `../sources-afrique-ouest/docs/notes/civ-imposition-salaires-1980-1997.md`.
+- Complément (09/12, non commité), pages relues sur l'image (`pdftoppm`) :
+  - `cedulaires-1979` : + SM/83/93 (p. 25, « as at January 1983 », barèmes identiques, OCR confirmé) et
+    SM/84/81 (p. 69 pivotée ; la date coupée se lit « as at January 1984 »).
+  - `cedulaires-1992-2023` : + SM/96/276 (p. 64 : ITS 1,5 % de 80 % du brut, retraite déductible ≤ 10 % et
+    300 000, barème CN 50 000 / 130 000 / 200 000 → 1,5 / 5 / 10 %). **L'IGR et la CSN n'y figurent pas**
+    (p. 63-64 : 1.2.1 BNC puis 1.2.2-1.2.3, puis 1.3) ; cité pour IS et CN seulement.
+  - `1960-1977` : la retenue à la source de l'IGR étendue aux salaires est confirmée pour la Côte d'Ivoire
+    (FMI, *Surveys of African Economies*, vol. 3, ch. 8, p. imprimée 269, en-tête « IVORY COAST 269 », lu
+    par la recherche plein texte archive.org, livre en prêt) mais par **le budget de 1968**, pas en 1969
+    comme le disait le relevé : nature corrigée, texte ajouté. Même passage : impôt cedulaire sur les
+    bénéfices porté de 25 à 32 %, TVA moyenne 28 % sur les importations. **À corriger dans le relevé**
+    (`sources-afrique-ouest`, § 2.5 : « 1969 » → « budget de 1968 »).
+  - `cotisations-sociales.yml` : nouvelle étape « CNPS — état attesté en janvier 1986 » (SM/86/128, p. 84,
+    lu sur l'image) : PF 5,50 % et AT 2,50 % employeur, plafond annuel 840 000 ; retraite 1,80 % employeur,
+    1,20 % salarié, sans plafond.
+  - Golden recapturé (cotisations privé 18 → 21 cellules ; `_impot_revenu.html` 66 → 102, ce dernier dû
+    surtout à la table de rendement de la section suivante, non commitée). Rendu fait avec
+    `--with-editable ../socle-socio-fiscal` : avec le verrou actuel, `plan-macro.yml` (liste) échoue.
 
 ### Reste / lacunes
+- **Contribution à la charge des employeurs** (taxe patronale) : aucun dispositif. Lu sur l'image, janv. 1986
+  (SM/86/128, p. 84, CGI art. 67-75) : abattement forfaitaire de 20 % ; 12,5 % personnel local (9 BGF +
+  1,5 BSIE + 2 ONFP), 20 % expatriés du privé (16,5 BGF + 1,5 BSIE + 2 ONFP) ; taxe d'apprentissage 1 %
+  (loi 66-615 du 23/12/1966), même base et abattement, ONFP. Juin 1996 (SM/96/276, p. 65, lu sur l'image) :
+  contribution employeurs 11,5 % sur les expatriés, apprentissage 0,5 %, « national contribution » 1,5 %,
+  taxe additionnelle de formation continue 1,5 %. Réformes de 1991-1992 (9 → 4 → 2,5 %, SM/92/224 p. 122)
+  déjà au relevé. → créer `dispositifs/contribution-employeurs.yml` (ou l'intégrer à un dispositif).
+- Cotisations juin 1996 (SM/96/276, p. 65, lu sur l'image), à saisir en étape : PF 5,5 %, AT 2-5 % employeur,
+  plafond annuel 840 000 ; retraite 2,4 % employeur, 1,6 % salarié, plafond mensuel 1 500 000.
 - Assiette IS/CN avant 1992 (brut ou 80 %), formule du revenu imposable IGR avant 1992, CSN 1 % de 1984
   à 1991, nombre de parts selon la famille, barèmes 1960-1977.
 - Sources : *Guide fiscal et douanier* 1985-1986 (HathiTrust, search-only), *Marchés tropicaux* 1988-1989,
   JORCI 1987-1988 (LLMC, ANOM, BnF) ; versions françaises des RED 1981-1982 (FMI, non dépouillées).
 - openfisca-cote-d-ivoire : saisir les paramètres 1978-1991 (bareme IGR, CN, IS) — PR #94 fusionnée
   (barèmes 1997-2023), les dates antérieures restent à porter.
+
+## Rendement des impôts sur le revenu 1981-1991 : relevés documentaires (09/12/2026, non commité)
+
+### Fait
+- `data/releves/ci-ir-personnes-1981-1985.yml` (FMI SM/86/128, tabl. XXVIII, p. 129 du PDF, ligne
+  « Individual », millions convertis en milliards) et `ci-its-cns-igr-1987-1991.yml` (SM/92/224, tabl. 20,
+  p. 77, ligne « Personal income (ITS/CNS/IGR) » ; 1988-1990 recoupés dans EBS/91/133, tabl. 7, p. 22).
+  Les dix valeurs relues sur l'image de la page (`lecture: image`). Caches écrits par
+  `socle-releves rafraichir` ; entrées `ci.ir_personnes_1981_1985`, `ci.its_cns_igr_1987_1991` du catalogue.
+- `plan-macro.yml` : `impot-revenu` → `serie_rendement: [ci-ir-personnes-1981-1985, ci-its-cns-igr-1987-1991]`
+  (segments, rupture marquée d'office en 1987). `_impot_revenu.qmd` : table `rendement_md` + encadré
+  « Rendement récent à reconstituer ».
+
+### Reste / lacunes
+- **Déploiement : exige un nouveau verrou socle** (`uv lock --upgrade-package socle`) une fois le socle
+  relu et commité (`socle-releves`, `serie_rendement` en liste). Avec le verrou actuel, `plan-macro.yml`
+  ne se valide plus (liste refusée) : ne pas pousser ces changements avant le verrou.
+- Golden à recapturer (`_impot_revenu.html` : cellules 66 → 102) après relecture.
+- Ratio au PIB 1990-1991 calculé sur le PIB base 2015 (rétropolé, +38 % sur l'ancienne base) alors que les
+  recettes sont celles publiées à l'époque : 1,7 % et 1,4 % contre ~2,4 % et ~2,2 % sur le PIB du tableau
+  FMI (2 693 et 2 690 Md). À trancher : PIB `ci-pib-nominal-eden-long` (couvre 1960-2024, mais « ancienne
+  série raccordée, non rebasée, saut 1989-1990 ») ou WEO (rétropolé base 2015, 1980-2024), ou pas de ratio.
+- 1986 manque (SM/89/230, tabl. 13, recettes 1986-88, p. 65, non relevé) ; 1992-1997 : annexes
+  statistiques SM/95/301 et SM/96/276 à dépouiller. 1981-1985 et 1987-1991 restent deux périmètres.
+- Chronologie : `socle.plan.chronologie_rendement_md` disponible (colonne « Rendement » par étape) ; non
+  branchée dans la page (golden), à décider.

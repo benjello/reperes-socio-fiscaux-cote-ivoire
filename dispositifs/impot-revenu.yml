@@ -27,8 +27,8 @@ etapes:
       « impôt sur salaire »), assorti d'une composante progressive qui deviendra la contribution
       nationale pour le développement économique, culturel et social de la Nation (CN, instituée par
       la loi n° 62-61 du 16 février 1962), et l'impôt général sur le revenu (IGR), calculé sur un
-      système de parts (quotient familial). La retenue à la source de l'IGR est étendue aux salaires
-      en 1969 (FMI, Surveys of African Economies, 1970). Les barèmes d'origine et les lois
+      système de parts (quotient familial). Le budget de 1968 étend aux traitements et salaires la
+      retenue à la source de l'IGR (FMI, Surveys of African Economies, vol. 3, 1970). Les barèmes d'origine et les lois
       modificatrices jusqu'en 1977 restent à reconstituer (CGI anciens et Journaux officiels non
       diffusés gratuitement) ; le premier état chiffré connu est celui de janvier 1978 (étape suivante).
     statut: a_reconstituer
@@ -37,6 +37,9 @@ etapes:
       - titre: Loi n° 62-61 du 16 février 1962 portant institution de la contribution nationale pour le développement économique, culturel et social de la Nation (citée par l'annexe fiscale pour 2023)
         article: annexe fiscale 2023, art. 13 (p. 36 du PDF)
         url: https://www.dgbf.ci/wp-content/uploads/2022/12/ANNEXE-1-ANNEXE-FISCALE-2023.pdf
+      - titre: FMI, Surveys of African Economies, vol. 3 (Dahomey, Ivory Coast, Mauritania, Niger, Senegal, Togo, Upper Volta), 1970, chapitre 8 « Ivory Coast » (« Under the 1968 budget […] the withholding procedure for the general income tax was extended to wages and salaries »)
+        article: p. imprimée 269 (livre en prêt contrôlé sur archive.org, passage lu par la recherche plein texte)
+        url: https://archive.org/details/surveysofafrican0003unse_k9u2
 
   - periode: barèmes attestés en janvier 1978 (revenus de 1978)
     id: cedulaires-1978
@@ -86,6 +89,12 @@ etapes:
       - titre: FMI, SM/81/45, Ivory Coast — Recent Economic Developments (20 février 1981), Appendix I « Summary of the Tax System, as at December 1980 »
         article: p. 77 du PDF (page pivotée)
         url: https://archivescatalog.imf.org/Details/ArchiveExecutive/125004749
+      - titre: FMI, SM/83/93, Ivory Coast — 1982 Article IV Consultation, Statistical Annex (24 mai 1983), « Summary of the Tax System, as at January 1983 »
+        article: p. 25 du PDF (1.2.2 ITS, 1.2.3 contribution de solidarité nationale, 1.2.4 IGR)
+        url: https://archivescatalog.imf.org/Details/ArchiveExecutive/125068390
+      - titre: FMI, SM/84/81, Ivory Coast — Recent Economic Developments (19 avril 1984), Appendix I « Summary of the Tax System, as at January 1984 »
+        article: p. 69 du PDF (page pivotée ; 1.2.2 à 1.2.4)
+        url: https://archivescatalog.imf.org/Details/ArchiveExecutive/125072759
       - titre: FMI, SM/85/146, Ivory Coast — Recent Economic Developments (21 mai 1985), « Summary of the Tax System, as at January 1985 »
         article: p. 74 du PDF
         url: https://archivescatalog.imf.org/Details/ArchiveExecutive/125076423
@@ -102,8 +111,8 @@ etapes:
   - periode: barèmes attestés de 1992 à 2022 (revenus jusqu'en 2023)
     id: cedulaires-1992-2023
     nature: >
-      États chiffrés concordants en décembre 1992 et juin 1995 (FMI), au 31 décembre 1997 (FMI) et en
-      2022 (DGI). IS : 1,5 % appliqué à 80 % du revenu brut, soit 1,2 % du brut (les cotisations de
+      États chiffrés concordants en décembre 1992 et juin 1995 (FMI), en juin 1996 (FMI, IS et CN
+      seulement), au 31 décembre 1997 (FMI) et en 2022 (DGI). IS : 1,5 % appliqué à 80 % du revenu brut, soit 1,2 % du brut (les cotisations de
       retraite complémentaire sont déductibles dans la double limite du dixième de la rémunération
       mensuelle brute et de 300 000 FCFA). CN, même assiette : barème mensuel de 0 % jusqu'à
       50 000 FCFA, 1,5 % de 50 001 à 130 000, 5 % de 130 001 à 200 000 et 10 % au-delà (barème du
@@ -126,6 +135,9 @@ etapes:
       - titre: FMI, SM/95/301, Côte d'Ivoire — Recent Economic Developments (1er décembre 1995), Annex IV « Summary of the Ivoirien Tax System, June 1995 »
         article: p. 123 du PDF
         url: https://archivescatalog.imf.org/Details/ArchiveExecutive/125119322
+      - titre: FMI, SM/96/276, Côte d'Ivoire — Statistical Annex (1er novembre 1996), « Summary of the Tax System, as of June 30, 1996 » (IS et CN seulement ; l'IGR et la contribution de solidarité n'y figurent pas)
+        article: p. 64 du PDF (1.2.2 ITS, 1,5 % de 80 % du brut ; 1.2.3 CN, barème mensuel)
+        url: https://archivescatalog.imf.org/Details/ArchiveExecutive/125124684
       - titre: FMI, Côte d'Ivoire — Selected Issues and Statistical Appendix, SCR 98/46, Summary of the Tax System as of December 31, 1997
         article: 1.2.2 ITS (p. 43 du PDF), 1.2.3 Contribution nationale et 1.2.4 IGR (p. 44 du PDF) ; scanné, pivoté
         url: https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf

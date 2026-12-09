@@ -17,7 +17,7 @@
   "fr/cotisations-sociales/_cotisations_sociales_agents_publics.html": {
    "empreinte": "d53e234d3b1d4d019c0e92ae1640b7322313b93a",
    "figures": 0,
-   "mots_prose": 129,
+   "mots_prose": 125,
    "n_cellules": 9,
    "titres": [
     "Table des matières",
@@ -29,7 +29,7 @@
   "fr/cotisations-sociales/_cotisations_sociales_non_salaries_et_regimes_universels.html": {
    "empreinte": "4b18fadec9cd8cb33bf4419cd04e54eaa35344ae",
    "figures": 0,
-   "mots_prose": 141,
+   "mots_prose": 135,
    "n_cellules": 6,
    "titres": [
     "Table des matières",
@@ -39,10 +39,10 @@
    ]
   },
   "fr/cotisations-sociales/_cotisations_sociales_salaries_du_secteur_prive.html": {
-   "empreinte": "67dff4029a9fbbbd1d46718855c2628391359ed5",
+   "empreinte": "e44b6401c629130f99f9c785bc7923808b930051",
    "figures": 0,
-   "mots_prose": 371,
-   "n_cellules": 18,
+   "mots_prose": 392,
+   "n_cellules": 21,
    "titres": [
     "Table des matières",
     "1 Les cotisations — les salariés du secteur privé",
@@ -158,9 +158,9 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "5d80fe5fe1fa2f9d0e4abdda29b77a94be89153c",
+   "empreinte": "df98ba0dc15c8f9479e36eb83761d77a9569fa94",
    "figures": 1,
-   "mots_prose": 1615,
+   "mots_prose": 1795,
    "n_cellules": 66,
    "titres": [
     "Table des matières",
