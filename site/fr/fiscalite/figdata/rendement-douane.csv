@@ -1,0 +1,12 @@
+# Figure-data — généré le 2026-12-09
+# séries : ci-commerce-exterieur, ci-recettes-fiscales, ci-tofe-recettes, ci-tofe-depenses, ci-pib-nominal, ci-ipc
+# sources (citation) : 
+# fiches : 
+# méthode/hypothèses : 
+# note : Impôts sur le commerce extérieur de la Côte d'Ivoire : montants (Md FCFA courants et aux prix de 2024), en % du PIB (base 2015), des recettes fiscales et des recettes totales et dons du TOFE
+Année,"Impôts sur le commerce extérieur, prix courants (Md FCFA)","Impôts sur le commerce extérieur, aux prix de 2024 (Md FCFA)",En % des recettes fiscales,En % des recettes totales et dons,En % des dépenses totales et prêts nets,En % du PIB
+2018,1602.1,1957.5,43.9,33.6,28.1,4.9
+2019,1751.8,2123.1,44.1,34.0,29.5,5.0
+2020,1955.8,2314.6,47.1,38.5,27.0,5.4
+2021,2239.7,2544.1,44.0,36.5,27.6,5.5
+2022,2097.1,2265.6,37.3,31.4,21.7,4.7

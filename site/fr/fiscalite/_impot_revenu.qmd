@@ -220,11 +220,15 @@ Markdown(socle_plan.rendement_md(socle_plan.charger(_racine() / "plan-macro.yml"
 
 ```{python}
 #| echo: false
-#| label: fig-rendement-ir
-#| fig-cap: "Impôts sur le revenu des personnes en Côte d'Ivoire, 1981-1991 : montants (Md FCFA courants et aux prix de 2024) et part du PIB (base 2015), rupture de périmètre en 1987"
-_ = socle_plan.figure_rendement_parts(socle_plan.charger(_racine() / "plan-macro.yml"),
-                                      "impot-revenu",
-                                      dossier=_racine() / "data" / "seriescache")
+#| output: asis
+from socle import plan as socle_plan
+from socle import figtools_riche as fr
+fr.charger_catalogue(_racine() / "catalog.yml")
+print(socle_plan.rendement_onglets(
+    socle_plan.charger(_racine() / "plan-macro.yml"), "impot-revenu",
+    dossier=_racine() / "data" / "seriescache", slug="rendement-ir",
+    caption="Impôts sur le revenu des personnes en Côte d'Ivoire, 1981-1991 : montants (Md FCFA courants et aux prix de 2024) et part du PIB (base 2015), rupture de périmètre en 1987",
+    generated="{{< meta date >}}"))
 ```
 
 ::: {.callout-note title="Rendement récent à reconstituer"}

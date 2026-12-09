@@ -35,7 +35,7 @@ Engendré par socle-engendrer depuis le dispositif : ne pas éditer.
 
 **Taxe spéciale sur les boissons**
 
-| Boisson | Boissons — 1er janvier 2018 | Boissons — depuis l'ordonnance n° 2018-145 (février 2018) |
+| Boisson | Boissons — 2 janvier 2018 | Boissons — depuis l'ordonnance n° 2018-145 (février 2018) |
 |---|---|---|
 | Champagne | 40 % | 40 % |
 | Vins ordinaires | 35 % | 35 % |

@@ -191,17 +191,18 @@ totales et dons** du TOFE et au **PIB** nominal (base 2015), pour les seules ann
 séries existent. Le poids de l'ensemble des recettes dans le PIB est présenté dans
 l'[annexe comptes nationaux](_annexe_comptes_nation.html).
 
-{{< include _gen/indirects-douane-rendement.md >}}
-
 ```{python}
 #| echo: false
-#| label: fig-rendement-douane
-#| fig-cap: "Impôts sur le commerce extérieur de la Côte d'Ivoire : montants (Md FCFA courants et aux prix de 2024), en % du PIB (base 2015), des recettes fiscales et des recettes totales et dons du TOFE"
+#| output: asis
 from socle import plan as socle_plan
+from socle import figtools_riche as fr
 from socle.quarto import racine as _racine
-_ = socle_plan.figure_rendement_parts(socle_plan.charger(_racine() / "plan-macro.yml"),
-                                      "droits-douane",
-                                      dossier=_racine() / "data" / "seriescache")
+fr.charger_catalogue(_racine() / "catalog.yml")
+print(socle_plan.rendement_onglets(
+    socle_plan.charger(_racine() / "plan-macro.yml"), "droits-douane",
+    dossier=_racine() / "data" / "seriescache", slug="rendement-douane",
+    caption="Impôts sur le commerce extérieur de la Côte d'Ivoire : montants (Md FCFA courants et aux prix de 2024), en % du PIB (base 2015), des recettes fiscales et des recettes totales et dons du TOFE",
+    generated="{{< meta date >}}"))
 ```
 
 ::: {.callout-important title="Portée de ces repères"}

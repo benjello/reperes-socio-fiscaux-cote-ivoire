@@ -569,3 +569,14 @@ changes » en impôts directs (SM/89/230). Reste :
   (arrondi) ; rester au 2025-03-19 (épingler le partiel retirerait 1960-2017 et 2023-2024 du contrôle).
 - [ ] `ci-tofe-recettes` et `ci-recettes-fiscales` s'arrêtent en 2022 ; le miroir 2025-03-19 va à 2024
   (R1 2023-2024, recettes fiscales 2023 = 6 508,0) : prolonger le cache le jour où une page l'emploie.
+
+## Figures riches (2026-12-09, chantier « figures riches » du socle)
+- [x] Toutes les figures des volumes passent par le composant riche du socle (onglets Graphique,
+  Données exportables, Sources détaillées tirées de `catalog.yml` par `figtools_riche.charger_catalogue`) :
+  rendement (`plan.rendement_onglets`), annexes PIB/comptes, salaire minimum (`figure_escalier_csv`,
+  FCFA courants et constants, IHPC BCEAO). Include `_gen/*-rendement.md` retiré (même table dans
+  l'onglet Données). `_freeze` régénéré, golden recapturé, `socle-verifier-tout` vert (`figures_riches : 0`).
+- [x] Commit APRÈS poussée du socle et de socle-uemoa, avec `uv lock --upgrade-package socle-socio-fiscal
+  --upgrade-package socle-uemoa` (les pages appellent les nouvelles fonctions). `.venv` local : socle en
+  éditable, `uv sync --extra site` le rétablit.
+- [x] Rendu et golden des dispositifs alignés : faits avec le commit « figures riches » (même pages _impots_indirects) ; déploiement à la prochaine poussée.

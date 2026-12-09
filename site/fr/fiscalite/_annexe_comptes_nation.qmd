@@ -126,23 +126,27 @@ _base = _racine() / "data" / "seriescache"
 _pib = {l["periode"]: _n(l["valeur"]) for l in _cache.lire("ci-pib-nominal", _base)}
 _rf = {l["periode"]: _n(l["valeur"]) for l in _cache.lire("ci-recettes-fiscales", _base)}
 
-_annees, _ratios = [], []
-_corps = ["| Année | Recettes fiscales (Md FCFA) | PIB nominal (Md FCFA) | Pression fiscale (% du PIB) |",
-          "|---|---:|---:|---:|"]
+import pandas as _pd
+from socle import figtools_riche as _fr
+_fr.charger_catalogue(_racine() / "catalog.yml")
+_annees, _ratios, _lignes = [], [], []
 for a in sorted(set(_pib) & set(_rf)):
     rf, pp = _rf[a], _pib[a]
     if rf is None or pp in (None, 0):
         continue
     r = 100.0 * rf / pp
     _annees.append(int(a)); _ratios.append(r)
-    _corps.append(f"| {a} | {rf:,.1f} | {pp:,.1f} | {r:.1f} % |".replace(",", " "))
-_tablef = "\n".join(_corps) + "\n\n: Pression fiscale stricto sensu (recettes fiscales / PIB) {#tbl-pression-fiscale}\n"
+    _lignes.append({"Année": a, "Recettes fiscales (Md FCFA)": round(rf, 1),
+                    "PIB nominal (Md FCFA)": round(pp, 1),
+                    "Pression fiscale (% du PIB)": round(r, 1)})
+_tablef = _pd.DataFrame(_lignes)
 _figf = _q2.figure_serie(_annees, _ratios, xlabel="Année",
                          ylabel="Pression fiscale (% du PIB)") if _annees else None
 _srcf = ("- Recettes fiscales : BCEAO EDEN, TOFE de la Côte d'Ivoire, ligne « Recettes fiscales » [@bceaoeden].\n"
          "- PIB nominal : BCEAO EDEN, comptes nationaux base 2015 [@bceaoeden ; @anstat2025rebasage].")
 _Markdown(_q2.figure_tabs(
-    _figf, _tablef, slug="pression-fiscale",
+    _figf, _tablef, slug="pression-fiscale", generated="{{< meta date >}}",
+    series_ids=("ci-recettes-fiscales", "ci-pib-nominal"),
     caption="Pression fiscale stricto sensu (recettes fiscales en % du PIB, base PIB 2015)",
     sources_md=_srcf,
     note_lecture=("Ratio calculé uniquement pour les années couvertes par les deux séries "
@@ -171,24 +175,24 @@ base = racine() / "data" / "seriescache"
 pib = {l["periode"]: _num2(l["valeur"]) for l in cache.lire("ci-pib-nominal", base)}
 tofe = {l["periode"]: _num2(l["valeur"]) for l in cache.lire("ci-tofe-recettes", base)}
 
-annees2, ratios2 = [], []
-corps = ["| Année | Recettes totales et dons (Md FCFA) | PIB nominal (Md FCFA) | En % du PIB |",
-         "|---|---:|---:|---:|"]
+annees2, ratios2, lignes2 = [], [], []
 for a in sorted(set(pib) & set(tofe)):
     rp, pp = tofe[a], pib[a]
     if rp is None or pp in (None, 0):
         continue
     r = 100.0 * rp / pp
     annees2.append(int(a)); ratios2.append(r)
-    corps.append(f"| {a} | {rp:,.1f} | {pp:,.1f} | {r:.1f} % |".replace(",", " "))
-table = "\n".join(corps) + "\n\n: Recettes totales et dons de l'État en % du PIB {#tbl-recettes-pib}\n"
+    lignes2.append({"Année": a, "Recettes totales et dons (Md FCFA)": round(rp, 1),
+                    "PIB nominal (Md FCFA)": round(pp, 1), "En % du PIB": round(r, 1)})
+table = _pd.DataFrame(lignes2)
 
 fig = quarto.figure_serie(annees2, ratios2, xlabel="Année",
                           ylabel="Recettes totales et dons (% du PIB)") if annees2 else None
 sources = ("- Recettes : BCEAO EDEN, TOFE de la Côte d'Ivoire, ligne « Recettes totales et dons » [@bceaoeden].\n"
            "- PIB nominal : BCEAO EDEN, comptes nationaux base 2015 [@bceaoeden ; @anstat2025rebasage].")
 Markdown(quarto.figure_tabs(
-    fig, table, slug="recettes-pib",
+    fig, table, slug="recettes-pib", generated="{{< meta date >}}",
+    series_ids=("ci-tofe-recettes", "ci-pib-nominal"),
     caption="Recettes totales et dons de l'État en % du PIB (base PIB 2015)",
     sources_md=sources,
     note_lecture=("Ratio calculé uniquement pour les années couvertes par les deux séries "

@@ -1,38 +1,48 @@
 {
  "#resultats": {
-  "_annexe_comptes_nation.qmd": "6555207f1dda41a2eb2d3b749258914c31f16cb0",
+  "_annexe_comptes_nation.qmd": "023cffdb66e4cedb0040bbb3a0528c05870e4f1f",
   "_droits_enregistrement.qmd": "3d8bfad8e0306d8a71a024b6add206bc112aa6ec",
-  "_impot_revenu.qmd": "d0d885e0163eeb72d36803f876d6e435d1c2769e",
-  "_impots_indirects.qmd": "90abf50d4fb8c7d484343e39ccaec139bc5f9e00"
+  "_impot_revenu.qmd": "fd347ab68134280944144f9dde69b06945cbd16a",
+  "_impots_indirects.qmd": "63f68b43b8db40135f52a1f99979429174d79095"
  },
  "_annexe_comptes_nation.qmd": {
+  "catalog.yml": "ee24035d6e70f987d76cf352a7126ce198df5204",
   "data/seriescache/ci-pib-nominal.csv": "5378161da7d63f7917a79a3d739dedbbf1977354",
   "data/seriescache/ci-recettes-fiscales.csv": "329528c7dc562cca90cf3967de8c1a405b6a573d",
   "data/seriescache/ci-tofe-recettes.csv": "98073c0d0126102f1f4f7faaf2caf3818df63c47",
   "dispositifs/pib.yml": "39a116e2af143f73a0f10ed1170086aa7f0c1b28",
   "site/fr/fiscalite/figdata/pib-nominal.csv": "45fc838b7cf03cec4aa1482aab72cd4cbaaf0ecf",
-  "site/fr/fiscalite/figdata/pib-nominal.csv.yml": "e3f3e56dc10bed86a7387ea4d8eef972eea35fdd"
+  "site/fr/fiscalite/figdata/pib-nominal.csv.yml": "e3f3e56dc10bed86a7387ea4d8eef972eea35fdd",
+  "site/fr/fiscalite/figdata/pression-fiscale.csv": "1524827080992325c505aae89f791e3490fe6fa5",
+  "site/fr/fiscalite/figdata/pression-fiscale.csv.yml": "bba750f98325df2aa394f5a4a1fddcd774c1fb2f",
+  "site/fr/fiscalite/figdata/recettes-pib.csv": "5c998a6e2bd41808abd7c4d041decf331f802641",
+  "site/fr/fiscalite/figdata/recettes-pib.csv.yml": "f260fdca91fd3e71c18ed219037204220394978e"
  },
  "_droits_enregistrement.qmd": {
-  "dispositifs/droits-enregistrement.yml": "215df7e195df524c6509727a1684068f3884cc87"
+  "dispositifs/droits-enregistrement.yml": "636e2b759e144c3f72e78545faac74f8e93fd960"
  },
  "_impot_revenu.qmd": {
-  "data/instantanes.yml": "4265c86d20668164fae0b97090218f781dfab0fb",
+  "catalog.yml": "ee24035d6e70f987d76cf352a7126ce198df5204",
+  "data/instantanes.yml": "4ca1dc61602afc44a047bfca44b61c1445896d68",
   "dispositifs/impot-revenu.yml": "ba94cf0a3eeb7f4e7202d4f1f609d24373d57d0e",
   "plan-macro.yml": "8c441d51282eef7a8f013fd2745c3f3cc73c28b6",
   "site/fr/fiscalite/figdata/ir-bareme.csv": "3991d0bf5c1fe7a8f32c81700bb8f0beb7b1ef11",
-  "site/fr/fiscalite/figdata/ir-bareme.csv.yml": "efebcebe88487da5a16b9b2220aa1a42dd0c27e4"
+  "site/fr/fiscalite/figdata/ir-bareme.csv.yml": "efebcebe88487da5a16b9b2220aa1a42dd0c27e4",
+  "site/fr/fiscalite/figdata/rendement-ir.csv": "6d12fb7426cb0a60453ca5f2f725a690cd770763",
+  "site/fr/fiscalite/figdata/rendement-ir.csv.yml": "29c8f5867a8adbefd31a48e86592c7e3fd0547c5"
  },
  "_impots_indirects.qmd": {
+  "catalog.yml": "ee24035d6e70f987d76cf352a7126ce198df5204",
   "dispositifs/droits-douane.yml": "db15383551cbb2ecf870b577dcae276c07fef363",
   "dispositifs/tva.yml": "fcb2f60b3dba0769c4aa503b86e073336f6512e0",
   "plan-macro.yml": "8c441d51282eef7a8f013fd2745c3f3cc73c28b6",
   "site/fr/fiscalite/_gen/indirects-base-legislative.md": "211ec4dc8c8bb89d9bd20f3e6b1a538fd699a9ea",
   "site/fr/fiscalite/_gen/indirects-douane-chronologie.md": "9f1f89e4ad64b1a5984021a7f4f45dc5ae6972a9",
   "site/fr/fiscalite/_gen/indirects-douane-prelevements.md": "3ae042ba15c702f7c27382d4282aeb76a14cde0a",
-  "site/fr/fiscalite/_gen/indirects-douane-rendement.md": "f1dcfa60bb65e3f0472662e90ed1a6480e8a6b29",
   "site/fr/fiscalite/_gen/indirects-tva-chronologie.md": "3090f9a030084e80720135fa9f225254aa2b7ca9",
   "site/fr/fiscalite/_gen/indirects-tva-historique.md": "ecbc20442e5cc2fba1bc173d2dc0033fa72d438e",
+  "site/fr/fiscalite/figdata/rendement-douane.csv": "f8ffff73914c20897719e7860cde9d54a74e7fd8",
+  "site/fr/fiscalite/figdata/rendement-douane.csv.yml": "ee92478a1f3f9b40c4e0dd60d306f91768930224",
   "site/fr/fiscalite/figdata/tec-bandes.csv": "92d95882021a7a496c9f5e4653a0962d21773cdd",
   "site/fr/fiscalite/figdata/tec-bandes.csv.yml": "484033b3e4758ad438f338506884076c4fa0ec7e",
   "site/fr/fiscalite/figdata/tva-taux.csv": "68f0b84a7ee1aaaacbd8da4f06c4637675d985ea",

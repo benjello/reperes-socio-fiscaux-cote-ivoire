@@ -74,9 +74,9 @@
    ]
   },
   "fr/fiscalite/_annexe_comptes_nation.html": {
-   "empreinte": "1c1770cba89cb74d79530af001a69541415f47ab",
+   "empreinte": "5607ffd646bb0c622a453ba951525fd30c83662e",
    "figures": 4,
-   "mots_prose": 1212,
+   "mots_prose": 1410,
    "n_cellules": 467,
    "titres": [
     "Table des matières",
@@ -90,7 +90,7 @@
    ]
   },
   "fr/fiscalite/_droits_accises.html": {
-   "empreinte": "d272b6272cad0476a454575bb257334c66bc5a54",
+   "empreinte": "dacde1bb9771785b16323572f788f41796af5959",
    "figures": 0,
    "mots_prose": 1051,
    "n_cellules": 242,
@@ -158,10 +158,10 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "b26a9b070893f13616aab7c8de72877f9e3fcc09",
+   "empreinte": "11aa7a7688d3ccf6ac4f324dd418dc68c0a69229",
    "figures": 2,
-   "mots_prose": 2179,
-   "n_cellules": 164,
+   "mots_prose": 2727,
+   "n_cellules": 219,
    "titres": [
     "Table des matières",
     "1 L'impôt sur le revenu",
@@ -176,9 +176,9 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "ae02dfd0e5257efdb528482f2f876075ab6f7195",
+   "empreinte": "2d971346b1aa0bed4edcfc8c932565363198b2bf",
    "figures": 3,
-   "mots_prose": 1831,
+   "mots_prose": 2112,
    "n_cellules": 133,
    "titres": [
     "Table des matières",
@@ -230,10 +230,10 @@
    ]
   },
   "fr/marche-travail/_salaire_minimum.html": {
-   "empreinte": "a0a21f0075d5286fb47ed7a287f557612395ce0c",
+   "empreinte": "42652f51934410afa1618e0444b8db2adc5a4a33",
    "figures": 1,
-   "mots_prose": 187,
-   "n_cellules": 12,
+   "mots_prose": 328,
+   "n_cellules": 72,
    "titres": [
     "Table des matières",
     "1 Le salaire minimum",
