@@ -3,6 +3,8 @@
 # Dates = périodes d'application (revenus). statut : verifie | annonce | a_reconstituer.
 # Vérification du 2026-12-03 sur le corpus de textes gratuits (sources/textes-officiels.yml,
 # sources/citations-jo.yml) : pages = pages du PDF publié par l'institution émettrice.
+# 2026-12-09 : barèmes 1978-1997 d'après les archives du FMI et la Banque mondiale
+# (relevé : ../sources-afrique-ouest/docs/notes/civ-imposition-salaires-1980-1997.md).
 
 id: impot-revenu
 titre: Impôt sur les traitements, salaires, pensions et rentes viagères (ITS)
@@ -18,27 +20,118 @@ etapes:
     textes:
       - loi: Décret du 18 octobre 1904 réorganisant l'Afrique occidentale française (budgets fédéral et territoriaux)
 
-  - periode: 1960-2023
+  - periode: 1960-1977
     nature: >
-      Après l'indépendance (1960), les salaires sont frappés par TROIS impôts cédulaires distincts,
-      codifiés au Code général des impôts : l'impôt sur les traitements et salaires (IS, dit « impôt
-      sur salaire »), la contribution nationale pour le développement économique, culturel et social
-      de la Nation (CN, instituée par la loi n° 62-61 du 16 février 1962) et l'impôt général sur le
-      revenu (IGR). L'IGR est calculé sur un système de parts (quotient familial) et peut, cumulé aux
-      autres cédules, porter le taux marginal effectif très haut. La base salariale bénéficie d'un
-      abattement général de 20 %. L'existence des trois cédules et de l'abattement de 20 % est
-      attestée par la doctrine et les annexes fiscales récentes ; les barèmes détaillés et les lois
-      modificatrices successives restent à reconstituer (CGI antérieurs à 2024, non diffusés
-      gratuitement).
+      Après l'indépendance (1960), les salaires sont frappés par des impôts cédulaires distincts,
+      codifiés au Code général des impôts : l'impôt sur les traitements et salaires (ITS, dit IS ou
+      « impôt sur salaire »), assorti d'une composante progressive qui deviendra la contribution
+      nationale pour le développement économique, culturel et social de la Nation (CN, instituée par
+      la loi n° 62-61 du 16 février 1962), et l'impôt général sur le revenu (IGR), calculé sur un
+      système de parts (quotient familial). La retenue à la source de l'IGR est étendue aux salaires
+      en 1969 (FMI, Surveys of African Economies, 1970). Les barèmes d'origine et les lois
+      modificatrices jusqu'en 1977 restent à reconstituer (CGI anciens et Journaux officiels non
+      diffusés gratuitement) ; le premier état chiffré connu est celui de janvier 1978 (étape suivante).
     statut: a_reconstituer
     textes:
-      - loi: Code général des impôts (impôts cédulaires sur les traitements et salaires — IS, CN, IGR) — barèmes antérieurs à 2024 à reconstituer
+      - loi: Code général des impôts (impôts cédulaires sur les traitements et salaires — IS, CN, IGR) — barèmes antérieurs à 1978 à reconstituer
       - titre: Loi n° 62-61 du 16 février 1962 portant institution de la contribution nationale pour le développement économique, culturel et social de la Nation (citée par l'annexe fiscale pour 2023)
         article: annexe fiscale 2023, art. 13 (p. 36 du PDF)
         url: https://www.dgbf.ci/wp-content/uploads/2022/12/ANNEXE-1-ANNEXE-FISCALE-2023.pdf
-      - titre: Note de service DGI n° 00026/MFB/DGI/DLCD du 3 janvier 2024 (fusion des trois impôts cédulaires IS, CN et IGR sur salaires)
-        article: p. 1 du PDF
-        url: https://dgi.gouv.ci/assets/documents/DOCTRINE%20FISCALE%202024/IMPOTS%20DIRECTS/IMPOT%20SUR%20LES%20TRAITEMENTS,%20SALAIRES,%20PENSIONS%20ET%20RENTES%20VIAGERES/N%C2%B0%2000026%20MFB%20DGI%20DLCD%20DU%2003%20JAN%202024%20Pr%C3%A9cisions%20relatives%20aux%20am%C3%A9nagements%20...%20des%20salari%C3%A9s.pdf
+
+  - periode: barèmes attestés en janvier 1978 (revenus de 1978)
+    id: cedulaires-1978
+    nature: >
+      Premier état chiffré connu, dans le résumé du système fiscal de la Banque mondiale. ITS : 1,5 %,
+      plus une composante progressive sur le salaire mensuel : exonération jusqu'à 30 000 FCFA, 1,5 %
+      de 30 000 à 100 000, 5 % de 100 001 à 150 000 et 10 % au-delà ; cotisations de retraite
+      déductibles jusqu'à 6 %. IGR, par part et par an, sur le revenu net de l'IGR : exonération
+      jusqu'à 200 000 FCFA, puis 10 % jusqu'à 350 000, 15 % jusqu'à 600 000, 20 % jusqu'à 900 000,
+      25 % jusqu'à 1 500 000, 35 % jusqu'à 2 500 000, 45 % jusqu'à 5 000 000 et 60 % au-delà ; impôt
+      total = impôt d'une part x nombre de parts (5 au plus) ; déductions : retraite (jusqu'à 6 %) et
+      frais (jusqu'à 15 %). Les seuils du paramètre bareme_igr ci-dessous sont convertis par nos soins
+      sur le revenu avant déduction de l'IGR, comme le barème de 2022 (interprété).
+    statut: verifie
+    textes:
+      - titre: Banque mondiale, rapport 3113, Finance in the development of the Ivory Coast, vol. 3, Annex II (31 décembre 1981), Annex Table 12 « Ivory Coast — Summary of the tax system, January 1978 »
+        article: ITS (Tax Code art. 47-66) et IGR (art. 85-111), p. 44-49 du PDF
+        url: https://documents1.worldbank.org/curated/en/604881468020381349/pdf/multi0page.pdf
+
+  - periode: revenus de 1979 à 1991 (loi de finances pour 1979)
+    id: cedulaires-1979
+    nature: >
+      La loi de finances pour 1979 exonère les revenus inférieurs à 300 000 FCFA par an à l'IGR et les
+      salaires inférieurs à 50 000 FCFA par mois à la composante progressive de l'ITS, et atténue les
+      taux au-dessus. Les résumés du système fiscal du FMI donnent le même barème en décembre 1980 et
+      en janvier 1982, 1983, 1984, 1985 et 1986. ITS : 1,5 % ; composante progressive mensuelle :
+      exonération jusqu'à 50 000 FCFA, 1,5 % jusqu'à 130 000, 5 % jusqu'à 200 000, 10 % au-delà.
+      IGR, par part et par an, sur le revenu net de l'IGR : exonération jusqu'à 300 000 FCFA, puis
+      10 % jusqu'à 525 000, 15 % jusqu'à 900 000, 20 % jusqu'à 1 350 000, 25 % jusqu'à 2 250 000,
+      35 % jusqu'à 3 750 000, 45 % jusqu'à 7 500 000 et 60 % au-delà ; 5 parts au plus. Réécrit sur le
+      revenu avant déduction de l'IGR, ce barème donne au franc près les seuils de 1992 et de 2022
+      (547 000, 979 000, 1 519 000, 2 644 000, 4 669 000, 10 106 000 FCFA) : le barème nominal de
+      l'IGR n'a pas changé de 1979 à 2023 (interprété). Aucune mesure sur les impôts sur les salaires
+      dans la liste des changements de 1981 à 1986 ; pour 1987-1988, le FMI note des mesures surtout
+      indirectes et « only minor changes » en impôts directs, sans changement de barème des impôts sur
+      salaires : les barèmes de 1988 sont présumés inchangés. Une contribution de solidarité nationale
+      de 1 % sur les salaires, « temporaire jusqu'au 31 décembre 1983 », figure dans les résumés de
+      1983 à 1986 ; elle est écartée en 1990. Restent inconnus : l'assiette de l'ITS et de la
+      composante (brut entier, ou 80 % du brut comme à partir de 1992), la formule du revenu imposable
+      à l'IGR avant 1992, le statut de la contribution de solidarité en 1987-1991 et le nombre de parts
+      selon la situation de famille.
+    statut: verifie
+    textes:
+      - titre: FMI, SM/82/85, Ivory Coast — Recent Economic Developments (6 mai 1982), Appendix I « Summary of the Tax System, as at January 1982 » et Appendix II « Tax Changes From 1978 »
+        article: p. 59 et 65 du PDF
+        url: https://archivescatalog.imf.org/Details/ArchiveExecutive/125001734
+      - titre: FMI, SM/81/45, Ivory Coast — Recent Economic Developments (20 février 1981), Appendix I « Summary of the Tax System, as at December 1980 »
+        article: p. 77 du PDF (page pivotée)
+        url: https://archivescatalog.imf.org/Details/ArchiveExecutive/125004749
+      - titre: FMI, SM/85/146, Ivory Coast — Recent Economic Developments (21 mai 1985), « Summary of the Tax System, as at January 1985 »
+        article: p. 74 du PDF
+        url: https://archivescatalog.imf.org/Details/ArchiveExecutive/125076423
+      - titre: FMI, SM/86/128, Côte d'Ivoire — Recent Economic Developments (10 juin 1986), Appendix I « Summary of the Tax System, as at January 1986 » et Appendix II « Tax Changes from 1981 »
+        article: p. 83-89 et 90-91 du PDF
+        url: https://archivescatalog.imf.org/Details/ArchiveExecutive/125080507
+      - titre: FMI, SM/89/230, Côte d'Ivoire — Recent Economic Developments (10 novembre 1989), ch. II.3 « Tax revenue » (mesures de 1987-1988)
+        article: p. 25-28 du PDF (p. imprimées 16-19)
+        url: https://archivescatalog.imf.org/Details/ArchiveExecutive/125091238
+      - titre: FMI, EBS/90/104 Sup. 1 (7 juin 1990), contribution de solidarité nationale écartée
+        article: p. 32 du PDF
+        url: https://archivescatalog.imf.org/Details/ArchiveExecutive/125097238
+
+  - periode: barèmes attestés de 1992 à 2022 (revenus jusqu'en 2023)
+    id: cedulaires-1992-2023
+    nature: >
+      États chiffrés concordants en décembre 1992 et juin 1995 (FMI), au 31 décembre 1997 (FMI) et en
+      2022 (DGI). IS : 1,5 % appliqué à 80 % du revenu brut, soit 1,2 % du brut (les cotisations de
+      retraite complémentaire sont déductibles dans la double limite du dixième de la rémunération
+      mensuelle brute et de 300 000 FCFA). CN, même assiette : barème mensuel de 0 % jusqu'à
+      50 000 FCFA, 1,5 % de 50 001 à 130 000, 5 % de 130 001 à 200 000 et 10 % au-delà (barème du
+      FMI ; le tableau de la DGI de 2022 imprime 1,5 % pour la tranche de 130 001 à 200 000,
+      vraisemblable coquille). IGR : revenu net imposable R = [80 % du brut - (IS + CN)] x 85 %,
+      divisé par le nombre de parts N ; impôt = R x t/(100 + t) - k x N, avec t = 0, 10, 15, 20, 25,
+      35, 45 et 60 % pour un revenu par part (barème annuel) jusqu'à 300 000 FCFA, puis au-delà de
+      300 000, 547 000, 979 000, 1 519 000, 2 644 000, 4 669 000 et 10 106 000 FCFA (le FMI imprime
+      10 600 000 pour le dernier seuil, coquille : la constante k de la DGI et le barème de 1979
+      correspondent à 10 106 000). L'IGR étant déductible de sa propre base, le taux marginal
+      supérieur effectif est de 60/160 = 37,5 %. Une contribution de solidarité nationale de 1 % sur
+      les salaires figure en 1992 et 1995. Les versements volontaires de retraite sont déductibles
+      dans la limite de 6 % du revenu net. Le nombre de parts selon la situation de famille n'est
+      donné par aucune de ces sources.
+    statut: verifie
+    textes:
+      - titre: FMI, SM/92/224, Côte d'Ivoire — Recent Economic Developments (23 décembre 1992), Annex II « Summary of Ivoirien Tax System »
+        article: p. 136-137 du PDF
+        url: https://archivescatalog.imf.org/Details/ArchiveExecutive/125104102
+      - titre: FMI, SM/95/301, Côte d'Ivoire — Recent Economic Developments (1er décembre 1995), Annex IV « Summary of the Ivoirien Tax System, June 1995 »
+        article: p. 123 du PDF
+        url: https://archivescatalog.imf.org/Details/ArchiveExecutive/125119322
+      - titre: FMI, Côte d'Ivoire — Selected Issues and Statistical Appendix, SCR 98/46, Summary of the Tax System as of December 31, 1997
+        article: 1.2.2 ITS (p. 43 du PDF), 1.2.3 Contribution nationale et 1.2.4 IGR (p. 44 du PDF) ; scanné, pivoté
+        url: https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf
+      - titre: Ministère du Budget, Direction générale des Impôts, Impôts et taxes en Côte d'Ivoire (tableau synoptique des impôts, taxes, redevances et prélèvements divers), édition 2022
+        article: 2.1.1 IS, art. 115 à 120 du CGI (p. 18-19 du PDF) ; 2.1.2 CN (p. 20) ; 2.1.3 IGR retenu sur les salaires, art. 243-4° du CGI, barèmes annuel et mensuel (p. 20-22)
+        url: https://www.ccge-ci.com/nos-ressources/item/download/8_029539181e06212e20f87a24cd712043
 
   - periode: revenus à partir de 2024
     nature: >
@@ -85,6 +178,40 @@ etapes:
         url: https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
 
 parametres:
+  - id: taux_is
+    etapes: {"1978-01-01": cedulaires-1978, "1979-01-01": cedulaires-1979}
+    libelle: Impôt sur les traitements et salaires (IS, avant 2024)
+    champ: taux appliqué à 80 % du revenu brut (art. 120 du CGI ancien) ; assiette non précisée avant 1992
+    unite: "%"
+    valeurs: {"1978-01-01": 0.015, "2024-01-01": null}
+  - id: bareme_cn
+    etapes: {"1978-01-01": cedulaires-1978, "1979-01-01": cedulaires-1979}
+    type: bareme
+    libelle: Barème de la contribution nationale (CN, avant 2024)
+    champ: barème mensuel, par tranche de salaire net imposable (loi n° 62-61 du 16 février 1962)
+    unite: FCFA
+    valeurs:
+      "1978-01-01": [[0, 0.0], [30000, 0.015], [100000, 0.05], [150000, 0.10]]
+      "1979-01-01": [[0, 0.0], [50000, 0.015], [130000, 0.05], [200000, 0.10]]
+      "2024-01-01": null
+  - id: bareme_igr
+    etapes: {"1978-01-01": cedulaires-1978, "1979-01-01": cedulaires-1979}
+    type: bareme
+    libelle: Barème de l'IGR sur salaires (avant 2024)
+    champ: >-
+      barème annuel par part (R/N), taux marginaux t/(100 + t) car l'IGR est déductible de sa
+      propre base (art. 243-4° du CGI ancien) ; avant 1992, barèmes publiés sur le revenu net de
+      l'IGR, convertis ici (interprété)
+    unite: FCFA
+    chemin: prelevements_obligatoires.impot_revenu.bareme
+    valeurs:
+      "1978-01-01": [[0, 0.0], [200000, 0.0909], [365000, 0.1304], [652500, 0.1667],
+                     [1012500, 0.2], [1762500, 0.2593], [3112500, 0.3103],
+                     [6737500, 0.375]]
+      "1979-01-01": [[0, 0.0], [300000, 0.0909], [547000, 0.1304], [979000, 0.1667],
+                     [1519000, 0.2], [2644000, 0.2593], [4669000, 0.3103],
+                     [10106000, 0.375]]
+      "2024-01-01": null
   - id: bareme_its
     type: bareme
     libelle: Barème de l'ITS

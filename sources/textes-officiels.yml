@@ -452,3 +452,16 @@ textes:
     url_pdf: https://www.cnps.ci/wp-content/uploads/2022/11/ASSURANCE-VIEILLESSE-V2.pdf
     url_page: https://www.cnps.ci/salarie/
     source: CNPS
+  - id: dgi-impots-et-taxes-2022
+    titre: Ministère du Budget, DGI — Impôts et taxes en Côte d'Ivoire (tableau synoptique des impôts, taxes, redevances et prélèvements divers), édition 2022
+    nature: document administratif
+    date: "2022 (PDF du 18 mai 2022)"
+    annee: 2022
+    url_pdf: https://www.ccge-ci.com/nos-ressources/item/download/8_029539181e06212e20f87a24cd712043
+    url_page: https://www.ccge-ci.com/
+    source: DGI (copie diffusée par le CCGE ; dgi.gouv.ci publie l'édition 2025, entrée dgi-impots-et-taxes)
+    note: >-
+      113 p., SHA-256 6c2840fb6847b0c5a71b5017461783a499191471094e87a9a9665d5c4d85d71c ; régime des
+      salaires avant la réforme de 2024 (IS p. 18-19, CN p. 20, IGR p. 20-22), TVA p. 47-48 ; ajouté
+      en fin de fichier le 2026-12-09 (rang 6 de 2022, clés existantes inchangées). Copie au corpus :
+      sources-afrique-ouest/corpus/cote_ivoire/dgi/dgi-2022-impots-et-taxes-synoptique.pdf.

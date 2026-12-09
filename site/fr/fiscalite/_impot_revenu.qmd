@@ -35,11 +35,22 @@ base salariale bénéficiait d'un abattement général de 20 % [@dgi2024doctrine
 cédulaire est l'héritière du modèle français, introduit dans l'empire colonial — la Côte d'Ivoire
 relevant alors de l'Afrique occidentale française.
 
+Les barèmes sont connus à partir de **janvier 1978**, grâce aux résumés du système fiscal publiés
+par la Banque mondiale et le FMI. La loi de finances pour 1979 relève les seuils d'exonération
+(300 000 FCFA par an et par part pour l'IGR, 50 000 FCFA par mois pour la composante progressive de
+l'IS) ; le barème de l'IGR qu'elle fixe se retrouve, au franc près, dans les états de 1992, 1997 et
+2022, une fois réécrit sur le revenu avant déduction de l'IGR. **Le barème nominal de l'IGR n'a donc
+pas changé de 1979 à 2023.** Pour 1987-1988, aucune modification des impôts sur les salaires n'est
+signalée : les barèmes de ces années sont présumés inchangés. Le détail, étape par étape, est dans
+la chronologie et la base législative ci-dessous.
+
 ::: {.callout-note title="À reconstituer via les Journaux officiels"}
-Les barèmes détaillés des trois cédules (IS, CN, IGR) et les lois qui les ont modifiés entre
-**1960 et 2023**, ainsi que les textes fiscaux de l'**époque coloniale (AOF)**, sont
-introuvables en ligne. Ils restent à reconstituer dans les **Journaux officiels de la République de
-Côte d'Ivoire** et de l'AOF.
+Restent introuvables en ligne : les barèmes de **1960 à 1977**, l'assiette de l'IS et de la CN avant
+1992 (salaire brut entier ou 80 % du brut), la formule du revenu imposable à l'IGR avant 1992, le
+sort de la contribution de solidarité nationale de 1 % entre 1984 et 1991, le nombre de parts selon
+la situation de famille, et les textes fiscaux de l'**époque coloniale (AOF)**. Ils restent à
+reconstituer dans les **Journaux officiels de la République de Côte d'Ivoire** et de l'AOF, ou dans
+le *Guide fiscal et douanier* de 1985-1986.
 :::
 
 ## Le barème progressif (depuis 2024)

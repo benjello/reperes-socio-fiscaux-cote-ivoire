@@ -8,16 +8,51 @@
 id: tva
 titre: Taxe sur la valeur ajoutée (TVA)
 etapes:
-  - periode: origines (avant 2003)
+  - periode: 1960-1993 (TVA et TPS, taux exprimés taxe comprise)
+    id: tva-1960-1993
     nature: >
-      La Côte d'Ivoire a introduit une taxe sur la valeur ajoutée dans le sillage du modèle français
-      et de l'harmonisation régionale. Le taux normal a d'abord été fixé à 20 %. Les textes
-      d'origine et les barèmes antérieurs sont à reconstituer sur source primaire (Journaux
-      officiels, versions anciennes du Code général des impôts) : la loi de finances 2002 publiée
-      par le ministère des Finances ne reproduit pas son annexe fiscale.
-    statut: a_reconstituer
+      La TVA est introduite à l'indépendance, avec une taxe sur les prestations de services (TPS) ;
+      elle remplace la taxe à la production de 1957-1959 et frappe surtout la production et les
+      importations : le commerce de gros et de détail n'y est pas soumis, l'agriculture et de
+      nombreuses activités agro-industrielles en sont exonérées, les exportations sont détaxées.
+      Le taux normal, exprimé taxe comprise, passe de 8 % (1960-1961) à 10 % (1962-1963), 13 %
+      (1964-1967), 15 % (1968-1973), 16 % (1974-1975), 17 % (1976), 18 % (1977), 19 % (1978-1981)
+      et 20 % à partir de 1982, soit 25 % hors taxe (20/80). Un taux réduit égal à la moitié du
+      taux normal et un taux majoré égal au double sont introduits en 1962 ; le taux majoré
+      (alcools hors bière et vin, parfums, pierres précieuses, armes) est ramené de 30 % à 25 % en
+      1974 puis relevé à 30 % en 1982 selon le texte de l'étude, qui cite ailleurs un taux majoré
+      « actuel » de 26 % (35 % hors taxe). Ces éléments viennent d'une étude de la Banque mondiale
+      (1987) qui s'appuie sur les textes ivoiriens de 1973 et 1985 ; ces textes n'ont pas été
+      retrouvés.
+    statut: verifie
     textes:
-      - loi: Code général des impôts (TVA au taux normal de 20 %) — textes d'origine à reconstituer
+      - titre: Banque mondiale, DRD-227, R. Heian et T. Monson, The Value-Added Tax in the Côte d'Ivoire (février 1987)
+        article: >-
+          p. 10 du PDF (introduction à l'indépendance), p. 13 (taxes antérieures, 1950-1959), p. 18-19
+          (champ et exonérations en 1984, trois taux, taux TTC), p. 27 (tableau 6, taux normal
+          par année), p. 42 (note 3, conversion TTC/HT), p. 44 (note 12, taux majoré de 26 %)
+        url: https://documents1.worldbank.org/curated/en/632961468770351612/pdf/multi-page.pdf
+
+  - periode: 1994-2002 (taux exprimés hors taxe)
+    nature: >
+      La réforme de janvier 1994 supprime le taux majoré de 35 % et ramène le taux normal de 25 %
+      à 20 %. Au 31 décembre 1997, la TVA compte un taux normal de 20 % et un taux réduit de
+      11 % ; les exportations, certaines activités du secteur primaire et la construction de
+      logements économiques en sont exonérées. L'annexe fiscale à la loi de finances pour 2001
+      (article 6) institue un taux unique de 20 % « sur une base hors taxe ». Le texte ivoirien de
+      1994 n'a pas été retrouvé (lois de finances 1991-1999 absentes des sites nationaux).
+    date_effet: "1994-01-01"
+    statut: verifie
+    textes:
+      - titre: Banque mondiale, rapport 13115-CI (Country Assistance Strategy), 7 juin 1994 (réforme de la TVA de janvier 1994)
+        article: p. 11 du PDF
+        url: https://documents1.worldbank.org/curated/en/794961468244804646/pdf/multi-page.pdf
+      - titre: FMI, Côte d'Ivoire — Selected Issues and Statistical Appendix, SCR 98/46, Summary of the Tax System as of December 31, 1997
+        article: 5.1.1 VAT (p. 46 du PDF, scanné, pivoté)
+        url: https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf
+      - titre: Loi n° 2001-338 du 14 juin 2001 portant Budget de l'État pour la gestion 2001 et son annexe fiscale (JORCI n° 26 du 28 juin 2001)
+        article: annexe fiscale, art. 6 (taux unique de 20 % hors taxe ; p. 8 du PDF, scanné)
+        url: https://finances.gouv.ci/lois-des-finances/category/175-2001?download=16
 
   - periode: à partir de 2003
     nature: >
@@ -60,6 +95,9 @@ etapes:
       - titre: Annexe fiscale à la loi de finances n° 2024-1109 du 18 décembre 2024 portant Budget de l'État pour l'année 2025
         article: art. 1-4° (art. 359 al. 2 du CGI, sixième tiret « la viande de luxe » ; p. 48 du PDF)
         url: https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
+      - titre: Ministère du Budget, Direction générale des Impôts, Impôts et taxes en Côte d'Ivoire (tableau synoptique), édition 2022
+        article: TVA, art. 339, 355 et 359 du CGI (18 % sur une base hors taxe, taux réduit de 9 % ; p. 47-48 du PDF)
+        url: https://www.ccge-ci.com/nos-ressources/item/download/8_029539181e06212e20f87a24cd712043
       - titre: Direction générale des Impôts, Impôts et taxes en Côte d'Ivoire, édition 2025 (tableau synoptique)
         article: TVA, art. 339, 355 et 359 du CGI (taux 18 % et 9 % ; p. 48-49 du PDF)
         url: https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
@@ -83,16 +121,20 @@ etapes:
 
 # Paramètres chiffrés (socle.repere) : valeurs saisies d'après les textes des étapes (elles font
 # foi), datées par la date_effet de l'étape qui les porte (2003 : régime codifié au CGI, art. 359 ;
-# 2026 : champ du taux réduit étendu par l'ordonnance n° 2026-03). Le taux d'origine de 20 % n'est
-# pas daté (étape sans date_effet). Chemin : paramètre du modèle, pour une capture éventuelle et le
+# 2026 : champ du taux réduit étendu par l'ordonnance n° 2026-03). Taux normal antérieur : 1982,
+# 20 % TTC saisi en équivalent hors taxe (25 %, DRD-227 tableau 6 ; 1er janvier conventionnel) ;
+# 1994, 20 % (BM 13115-CI). Le taux réduit d'avant 2003 (moitié du taux normal TTC, 11 % HT au
+# 31/12/1997) n'est pas saisi : sa date de suppression (taux unique de 2001) et de
+# rétablissement à 9 % ne sont pas connues. Chemin : paramètre du modèle, pour une capture éventuelle et le
 # repérage des écarts (non capturé à ce jour).
 parametres:
   - id: taux_normal
+    etapes: {"1982-01-01": tva-1960-1993}
     libelle: Taux normal
     champ: cas général (art. 359 du CGI)
     unite: "%"
     chemin: prelevements_obligatoires.impots_indirects.tva.taux_normal
-    valeurs: {"2003-01-01": 0.18}
+    valeurs: {"1982-01-01": 0.25, "1994-01-01": 0.20, "2003-01-01": 0.18}
   - id: taux_reduit
     libelle: Taux réduit
     glossaire: taux-reduit

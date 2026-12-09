@@ -15,7 +15,8 @@
 
 - **Barèmes antérieurs à 2024** : IS, CN et IGR sur salaires (1960-2023), avec les lois
   modificatrices successives. Non retrouvés en ligne ; à chercher dans les Journaux officiels de la
-  République de Côte d'Ivoire.
+  République de Côte d'Ivoire. *(2026-12-09 : état 1997-2023 chiffré, voir la section du
+  2026-12-09 en fin de fichier ; 1960-1997 reste à reconstituer.)*
 - **Fiscalité coloniale (AOF)** : capitation et cédules des années 1930-1940 ; textes précis à
   reconstituer dans les JO de l'AOF et de la colonie de Côte d'Ivoire.
 - **Détail du RICF** (barème de réduction pour charges de famille) et des seuils (fraction exonérée
@@ -398,3 +399,103 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
   à chercher au JO (LLMC-Digital ou ANOM, voir `precis-diffusion/docs/notes/sources-civ-mali.md`).
 - Reste : retrouver les textes sans PDF au JO, puis en tirer taux, plafonds et dates d'effet pour
   l'historique sourcé (aujourd'hui à partir de 1999).
+
+## Impôts sur salaires avant 2024 et TVA historique : deux sources versées (2026-12-09)
+
+Sources : (1) Ministère du Budget, DGI, *Impôts et taxes en Côte d'Ivoire* (tableau synoptique),
+**édition 2022** (113 p., PDF du 18/05/2022), URL publique ccge-ci.com, copie au corpus
+`sources-afrique-ouest/corpus/cote_ivoire/dgi/dgi-2022-impots-et-taxes-synoptique.pdf` (capture.txt
+et SHA256SUMS du dossier `dgi/`) ; (2) Banque mondiale DRD-227 (1987), déjà au corpus. Pages =
+pages du PDF.
+
+### Fait
+- `dispositifs/impot-revenu.yml` : étape `1960-2023` scindée en `1960-1997` (`a_reconstituer`) et
+  `cedulaires-1997-2023` (`verifie`, barèmes attestés au 31/12/1997 par le FMI SCR 98/46, p. 43-44,
+  et en 2022 par la DGI, p. 18-22). IS 1,5 % de 80 % du brut ; CN 0 / 1,5 / 5 / 10 % (seuils
+  mensuels 50 000, 130 000, 200 000) ; IGR R = [80 % B - (IS+CN)] x 85 %, R/N, impôt =
+  R x t/(100+t) - k x N, seuils annuels 300 000 à 10 106 000. Paramètres `taux_is`, `bareme_cn`,
+  `bareme_igr` (datés 1997-12-31, supprimés 2024-01-01).
+- `dispositifs/tva.yml` : étape d'origine remplacée par `1960-1993` (DRD-227 : taux TTC par année,
+  tableau 6 p. 27 ; trois taux p. 19) et `1994-2002` (BM 13115-CI p. 11 ; FMI p. 46 : 20 % / 11 % au
+  31/12/1997 ; LF 2001 art. 6) ; DGI 2022 citée (18 % HT, 9 %, p. 47-48). `taux_normal` :
+  1982 0,25 (équivalent HT de 20 % TTC), 1994 0,20, 2003 0,18 → **frise du taux normal possible**.
+- `sources/textes-officiels.yml` : `dgi-impots-et-taxes-2022` ajouté **en fin de fichier** (rang 6
+  de 2022 : clés existantes inchangées ; nouvelle clé cote_ivoire-2022-06, non sondée).
+
+### Reste / lacunes
+- **Date « 31 décembre 1997 » affichée « Depuis »** dans les tables de valeurs : c'est la première
+  date ATTESTÉE, pas une date d'effet ; les barèmes étaient sans doute en vigueur avant. Trouver
+  les textes d'origine (CGI ancien, LF) pour dater correctement.
+- **Barème de l'IGR de 1988** (recherché) : non trouvé. Le FMI SCR 98/46 (p. 44 du PDF) donne
+  seuils et taux nominaux au 31/12/1997, identiques à 2022 sauf le **dernier seuil (10 600 000 au
+  FMI, 10 106 000 à la DGI ; la constante k de la DGI donne 10 106 000 → coquille probable du
+  FMI)** ; il ne donne pas les constantes k ni le nombre de parts.
+- **Tableau du nombre de parts (quotient familial de l'IGR)** : absent des deux sources.
+- **CN, tranche 130 001-200 000** : la DGI 2022 (p. 20) imprime 1,5 %, le FMI 5 % ; retenu 5 %
+  (coquille probable de la DGI), à confirmer sur le CGI.
+- **Modifications entre 1997 et 2022** non recherchées (continuité supposée sur deux points).
+- **TVA, taux majoré vers 1987** : DRD-227 incohérent (30 % TTC depuis 1982 p. 19, mais « actuel »
+  26 % TTC = 35 % HT p. 44, ce que confirme le 35 % supprimé en 1994).
+- **Taux réduit** : historique non saisi (moitié du taux normal TTC dès 1962 ; 11 % au 31/12/1997 ;
+  taux unique en 2001 ; 9 % attesté fin 2011, la directive 02/2009/CM/UEMOA autorisant 5-10 %).
+  La date `2003-01-01` du taux réduit de 9 % dans `tva.yml` n'est **pas sourcée** (à revoir).
+- **Page `site/fr/fiscalite/_impot_revenu.qmd`** (encadré l. 38-42 et l. 158) dit encore les
+  barèmes 1960-2023 introuvables : à réécrire (1997-2023 désormais chiffrés). Golden
+  (`golden/contenu.json`) et `_gen/` non régénérés : à recapturer après relecture.
+- Édition **2025** du même guide dans `~/projets/jo-cote-ivoire/2025/` (129 p.), non touchée.
+- Modèle OpenFisca : écarts signalés dans `openfisca-cote-d-ivoire` (branche à créer
+  `sources-dgi-2022`) — base de l'IGR sans déduction IS+CN ni facteur 85 %, IS et CN non modélisés
+  avant 2024, taux de l'IGR arrondis (0,09 au lieu de 10/110…).
+
+## OpenFisca Côte d'Ivoire, branche `sources-dgi-2022` (v1.2.0, 09/12/2026, non commitée)
+
+Fait : IS et CN modélisés avant 2024 ; base de l'IGR conforme à la DGI 2022 ([0,8 B − (IS+CN)] × 0,85) ; taux
+exacts t/(1+t) ; inversion net → brut exacte et vectorisée (points de rupture + `np.interp`, toutes périodes,
+ITS 2024 compris) ; valeurs datées 1950 avec `attestee_le: 1997-12-31`. Reste :
+- Valeurs par défaut avant les dates attestées : CN appliquée avant la loi 62-61 (1962) ; TVA avant 1982 (taux TTC
+  annuels du DRD-227 non saisis, 25 % HT appliqué) ; taux réduit 9 % appliqué avant 2012 (11 % attesté en 1997).
+- CN 130 001-200 000 : 5 % (FMI) retenu contre 1,5 % (DGI 2022, coquille probable) — à confirmer sur une 3e source.
+- Constantes k de la DGI : écarts ≤ 25 F/part avec le barème exact (arrondis de la source).
+- Pensions avant 2024 non imposées dans le modèle ; versements volontaires de retraite (≤ 6 %) non déduits.
+- ITS 2024 : base brut − cotisations non vérifiée ; cotisation CMU (`sante_salarie`) ni déduite du net ni inversée ;
+  inversion supposant l'absence de pension (cumul salaire + pension dans la base de l'ITS).
+- Hypothèse d'un salaire mensuel constant (barèmes mensuels CN, ITS).
+- Tableau des parts 1997-2023 non sourcé (règle confirmée par deux exemples de la note DGI 00026).
+- IRF, IRC, IRVM indéfinis avant 2008 (préexistant). IS, CN et abattements non clos en 2024 (inutilisés ensuite).
+
+## Imposition des salaires 1979-1997 (dépouillement du 09/12/2026)
+
+Note : `../sources-afrique-ouest/docs/notes/civ-imposition-salaires-1980-1997.md` ; 13 PDF (FMI 1981-1996, BM 3113)
+dans `corpus/cote_ivoire/historique/` (non versionné). Barème IGR de la loi de finances 1979, attesté de déc. 1980
+à janv. 1986 (seuils sur revenu net d'IGR : 300 000 / 525 000 / 900 000 / 1 350 000 / 2 250 000 / 3 750 000 /
+7 500 000), équivalent exact au barème 1992-2022 (réécrit sur le revenu avant IGR) ; 1987-1988 : « only minor
+changes » en impôts directs (SM/89/230). Reste :
+- Assiette de l'ITS et de la CN avant 1992 : 100 % du brut (résumés 1980-1986) ou 80 % ? Date du passage à 80 %.
+- Formule R = [80 % B − (IS+CN)] × 85 % attestée seulement à partir de 1992 (avant : retraite 6 %, frais 15 %).
+- Contribution de solidarité nationale de 1 % : statut en 1988 inconnu (temporaire jusqu'à fin 1983, écartée en
+  1990, présente 1992-1995).
+- Tableau des parts : jamais donné (plafond de 5 seulement).
+- À obtenir : Guide fiscal et douanier 1985/1986 (HathiTrust, recherche seule → PEB) ; Marchés tropicaux 1988-1989 ;
+  JORCI 1987-1988 (LLMC-Digital, ANOM, BnF) ; IMF eLibrary 96/6 (captcha) ; Gallica, theses.fr, HAL non interrogés ;
+  version française des rapports FMI 1981-1982 (dans /tmp/imfarch, non dépouillée) ; pages en OCR seul à relire
+  (1983, 1995, 1996).
+- Repères : l'étape 1960-1997 d'`impot-revenu.yml` peut devenir « barème attesté 1980-1986 » ; OpenFisca : la date
+  `attestee_le` peut reculer à 1980-12 (PR #94 ou suivante), avec l'incertitude d'assiette avant 1992.
+
+## Impôts sur les salaires 1978-1997 (09/12/2026)
+
+### Fait
+- `dispositifs/impot-revenu.yml` : étapes `1960-1977` (`a_reconstituer`), `cedulaires-1978` (BM 3113,
+  janv. 1978), `cedulaires-1979` (LF 1979 ; résumés FMI déc. 1980 à janv. 1986 ; 1987-1988 présumés
+  inchangés, SM/89/230), `cedulaires-1992-2023` (ex-`cedulaires-1997-2023`, + SM/92/224 et SM/95/301).
+  Paramètres `taux_is`, `bareme_cn`, `bareme_igr` datés 1978 et 1979 ; seuils IGR de 1978 convertis sur le
+  revenu avant IGR (*interprété*). Page `_impot_revenu.qmd` : paragraphe et encadré mis à jour.
+  Relevé : `../sources-afrique-ouest/docs/notes/civ-imposition-salaires-1980-1997.md`.
+
+### Reste / lacunes
+- Assiette IS/CN avant 1992 (brut ou 80 %), formule du revenu imposable IGR avant 1992, CSN 1 % de 1984
+  à 1991, nombre de parts selon la famille, barèmes 1960-1977.
+- Sources : *Guide fiscal et douanier* 1985-1986 (HathiTrust, search-only), *Marchés tropicaux* 1988-1989,
+  JORCI 1987-1988 (LLMC, ANOM, BnF) ; versions françaises des RED 1981-1982 (FMI, non dépouillées).
+- openfisca-cote-d-ivoire : saisir les paramètres 1978-1991 (bareme IGR, CN, IS) — PR #94 fusionnée
+  (barèmes 1997-2023), les dates antérieures restent à porter.
