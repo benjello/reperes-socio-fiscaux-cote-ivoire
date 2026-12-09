@@ -1,0 +1,23 @@
+# Millésimes en vigueur des grandeurs pivots (convention : socle-socio-fiscal/docs/conventions/pivots.md).
+# Contrôle : uv run --project ../socle-socio-fiscal socle-pivots --etat
+# Dépôt de données régional : sources-afrique-ouest (pivots/pivots.yml, docs/chaines/pivots.md).
+depot_donnees: ../sources-afrique-ouest
+exclure: [local_site]
+pivots:
+  depenses-tofe-bceao-ci:
+    # Ligne D1 du TOFE (EDEN A_2, AAAFP1023A0AP) via DBnomics ; cache identique au millésime (1960-2024).
+    # L'export direct du 2026-11-27 (partiel, 2018-2022) donne 2022 = 9 666,3 contre 9 666,4 : non monté.
+    millesime: "2025-03-19"
+    series: [ci-tofe-depenses]
+  recettes-tofe-bceao-ci:
+    # Ligne R1 du TOFE (EDEN A_2, AAAFP1001A0AP). Cache 2018-2022 = export direct du 2026-11-27 = miroir 2025-03-19.
+    millesime: "2026-11-27"
+    series: [ci-tofe-recettes]
+  recettes-fiscales-tofe-bceao-ci:
+    # Recettes fiscales du TOFE (EDEN A_2, AAAFP1004A0AP). Cache 2018-2022 = export du 2026-11-27 = miroir 2025-03-19.
+    millesime: "2026-11-27"
+    series: [ci-recettes-fiscales]
+  ihpc-bceao-ci:
+    # IHPC annuel, base 2014 (EDEN A_5, AAASR3017A0BP) via DBnomics ; cache identique au millésime (1971-2024).
+    millesime: "2025-03-19"
+    series: [ci-ipc]

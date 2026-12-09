@@ -558,3 +558,14 @@ changes » en impôts directs (SM/89/230). Reste :
 - Reports : assiette 80 % et formule R non sourcées avant 1992 (formule de 1992 appliquée par défaut) ;
   contribution de solidarité 1 % non modélisée ; pas de barème des parts avant 2024 ; cotisation retraite
   salariale de 1978 non sourcée (6,3 % dans le modèle, 1,2 % selon le FMI en janvier 1986 : à porter).
+
+## Grandeurs pivots (2026-12-09, chantier veille/pivots de sources-afrique-ouest)
+`pivots.lock.yml` (nouveau) épingle quatre pivots BCEAO du dépôt régional `../sources-afrique-ouest`
+(fiche `docs/chaines/pivots.md` § Côte d'Ivoire) : `depenses-tofe-bceao-ci` (`ci-tofe-depenses`) et
+`ihpc-bceao-ci` (`ci-ipc`) au 2025-03-19, `recettes-tofe-bceao-ci` (`ci-tofe-recettes`) et
+`recettes-fiscales-tofe-bceao-ci` (`ci-recettes-fiscales`) au 2026-11-27 (export EDEN direct, partiel
+2018-2022, que le cache reprend). Contrôle : `uv run --project ../socle-socio-fiscal socle-pivots --etat`.
+- [ ] `depenses-tofe-bceao-ci` « en retard » sur l'export du 2026-11-27 : 2022 = 9 666,3 contre 9 666,4
+  (arrondi) ; rester au 2025-03-19 (épingler le partiel retirerait 1960-2017 et 2023-2024 du contrôle).
+- [ ] `ci-tofe-recettes` et `ci-recettes-fiscales` s'arrêtent en 2022 ; le miroir 2025-03-19 va à 2024
+  (R1 2023-2024, recettes fiscales 2023 = 6 508,0) : prolonger le cache le jour où une page l'emploie.
