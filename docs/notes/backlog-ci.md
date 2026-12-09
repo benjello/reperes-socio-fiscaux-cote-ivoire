@@ -570,6 +570,11 @@ changes » en impôts directs (SM/89/230). Reste :
 - [ ] `ci-tofe-recettes` et `ci-recettes-fiscales` s'arrêtent en 2022 ; le miroir 2025-03-19 va à 2024
   (R1 2023-2024, recettes fiscales 2023 = 6 508,0) : prolonger le cache le jour où une page l'emploie.
 
+## Convention de date
+
+- **Dates (décision du 10/12/2026, voir socle `.pi/agents/modeliste.md`)** : date de la valeur = entrée en vigueur (obligatoire) ; sans clause d'effet, JO + délai légal (CIV 3 jours francs, décret 61-175 ; SN lois 70-14/2021-21 ; Mali à documenter). `official_journal_date` = date réelle du JO, absente si pas de JO ou inconnue ; signature, délai, raisonnement → `documentation`.
+
+
 ## Figures riches (2026-12-09, chantier « figures riches » du socle)
 - [x] Toutes les figures des volumes passent par le composant riche du socle (onglets Graphique,
   Données exportables, Sources détaillées tirées de `catalog.yml` par `figtools_riche.charger_catalogue`) :
@@ -579,4 +584,9 @@ changes » en impôts directs (SM/89/230). Reste :
 - [x] Commit APRÈS poussée du socle et de socle-uemoa, avec `uv lock --upgrade-package socle-socio-fiscal
   --upgrade-package socle-uemoa` (les pages appellent les nouvelles fonctions). `.venv` local : socle en
   éditable, `uv sync --extra site` le rétablit.
+- [x] PR modèle https://github.com/openfisca/openfisca-cote-d-ivoire/pull/99 (1.7.0, FUSIONNÉE le 10/12, 404c5b9 ; instantané recapturé, dispositif accises aligné au 2018-01-02, 41 chemins ajoutés accises/enregistrement/foncier) : AT/PF JO 1999 sur clé
+  1999-09-06, PF 5,5 % avant 1999 (FMI SM/86/128), accises boissons/tabacs 2018-01-02. Fait.
+- [ ] Sans chemin (repli sur la loi) : accises tsu_litre, tsu_kilogramme ; douane prelevements (modèle : seul prelevement_communautaire_de_solidarite) ; foncier irf_personnes_physiques — absents du modèle.
 - [x] Rendu et golden des dispositifs alignés : faits avec le commit « figures riches » (même pages _impots_indirects) ; déploiement à la prochaine poussée.
+- [ ] Taux AT minimal/maximal avant 1999 : texte non retrouvé (FMI 1986 donne 2,5 % unique).
+- [ ] Autres paramètres droits_accises du modèle (cartouches, eau, marbres_vehicules, cosmetiques, tabacs_base_*, tabacs_solidarite, tabacs_sport) : dates non vérifiées.
