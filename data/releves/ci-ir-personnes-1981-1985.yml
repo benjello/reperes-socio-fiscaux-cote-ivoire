@@ -1,0 +1,32 @@
+# Relevé documentaire (socle.releves) : valeurs lues à la main dans un rapport scanné du FMI.
+# Cache : `socle-releves rafraichir` écrit data/seriescache/ci-ir-personnes-1981-1985.csv.
+# Origine du relevé : sources-afrique-ouest/docs/notes/civ-imposition-salaires-1980-1997.md, § 2.2.
+# PDF : sources-afrique-ouest/corpus/cote_ivoire/historique/fmi-sm-86-128-red-1986.pdf (capture.txt).
+serie: ci-ir-personnes-1981-1985
+titre: Impôt sur le revenu des personnes physiques (FMI, « Individual »)
+unite: Md FCFA
+perimetre: >-
+  Côte d'Ivoire, recettes de l'État ; ligne 1.1 « Individual » des « Taxes on income and profits »
+  du « Summary of Revenue » du FMI (impôts sur le revenu des personnes physiques : ITS, CN, IGR,
+  CSN en 1983-1985). Le tableau est en millions de FCFA ; valeurs converties en milliards.
+valeurs:
+  - {periode: 1981, valeur: 38.945, document: "FMI, SM/86/128, Côte d'Ivoire : Recent Economic Developments, 1986",
+     url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/96460.PDF",
+     page: 129, tableau: tabl. XXVIII, lecture: image, releve_le: 2026-12-09,
+     note: "38 945 millions de FCFA, lu sur l'image (pdftoppm) ; page imprimée 110"}
+  - {periode: 1982, valeur: 46.244, document: "FMI, SM/86/128, Côte d'Ivoire : Recent Economic Developments, 1986",
+     url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/96460.PDF",
+     page: 129, tableau: tabl. XXVIII, lecture: image, releve_le: 2026-12-09,
+     note: "46 244 millions de FCFA, lu sur l'image"}
+  - {periode: 1983, valeur: 55.444, document: "FMI, SM/86/128, Côte d'Ivoire : Recent Economic Developments, 1986",
+     url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/96460.PDF",
+     page: 129, tableau: tabl. XXVIII, lecture: image, releve_le: 2026-12-09,
+     note: "55 444 millions de FCFA, lu sur l'image"}
+  - {periode: 1984, valeur: 53.41, document: "FMI, SM/86/128, Côte d'Ivoire : Recent Economic Developments, 1986",
+     url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/96460.PDF",
+     page: 129, tableau: tabl. XXVIII, lecture: image, releve_le: 2026-12-09,
+     note: "53 410 millions de FCFA, lu sur l'image"}
+  - {periode: 1985, valeur: 51.937, document: "FMI, SM/86/128, Côte d'Ivoire : Recent Economic Developments, 1986",
+     url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/96460.PDF",
+     page: 129, tableau: tabl. XXVIII, lecture: image, releve_le: 2026-12-09,
+     note: "51 937 millions de FCFA, lu sur l'image ; colonne « Prov. 1985 » (provisoire)"}

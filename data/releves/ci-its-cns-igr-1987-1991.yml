@@ -1,0 +1,34 @@
+# Relevé documentaire (socle.releves) : valeurs lues à la main dans un rapport du FMI.
+# Cache : `socle-releves rafraichir` écrit data/seriescache/ci-its-cns-igr-1987-1991.csv.
+# Origine du relevé : sources-afrique-ouest/docs/notes/civ-imposition-salaires-1980-1997.md, § 2.2.
+# PDF : sources-afrique-ouest/corpus/cote_ivoire/historique/fmi-sm-92-224-red-1992.pdf et
+# fmi-ebs-91-133-staff-report-1991.pdf (capture.txt).
+serie: ci-its-cns-igr-1987-1991
+titre: Impôts sur le revenu des personnes (ITS, CNS, IGR) (FMI, « Personal income »)
+unite: Md FCFA
+perimetre: >-
+  Côte d'Ivoire, recettes fiscales de l'administration centrale ; ligne « Personal income
+  (ITS/CNS/IGR) » des impôts directs (impôt sur les traitements et salaires, contribution
+  nationale de solidarité, impôt général sur le revenu). Périmètre distinct de la ligne
+  « Individual » de 1981-1985 (ci-ir-personnes-1981-1985) : séries non raccordées.
+valeurs:
+  - {periode: 1987, valeur: 58.2, document: "FMI, SM/92/224, Côte d'Ivoire : Recent Economic Developments, 1992",
+     url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/79975.PDF",
+     page: 77, tableau: tabl. 20, lecture: image, releve_le: 2026-12-09,
+     note: "lu sur l'image (pdftoppm), couche texte concordante ; page imprimée 65"}
+  - {periode: 1988, valeur: 58.6, document: "FMI, SM/92/224, Côte d'Ivoire : Recent Economic Developments, 1992",
+     url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/79975.PDF",
+     page: 77, tableau: tabl. 20, lecture: image, releve_le: 2026-12-09,
+     note: "lu sur l'image ; même valeur dans FMI, EBS/91/133, tabl. 7, p. 22 (lue sur l'image)"}
+  - {periode: 1989, valeur: 55.2, document: "FMI, SM/92/224, Côte d'Ivoire : Recent Economic Developments, 1992",
+     url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/79975.PDF",
+     page: 77, tableau: tabl. 20, lecture: image, releve_le: 2026-12-09,
+     note: "lu sur l'image ; même valeur dans EBS/91/133, tabl. 7, p. 22"}
+  - {periode: 1990, valeur: 64.2, document: "FMI, SM/92/224, Côte d'Ivoire : Recent Economic Developments, 1992",
+     url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/79975.PDF",
+     page: 77, tableau: tabl. 20, lecture: image, releve_le: 2026-12-09,
+     note: "lu sur l'image ; même valeur (colonne « Actual ») dans EBS/91/133, tabl. 7, p. 22"}
+  - {periode: 1991, valeur: 58.5, document: "FMI, SM/92/224, Côte d'Ivoire : Recent Economic Developments, 1992",
+     url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/79975.PDF",
+     page: 77, tableau: tabl. 20, lecture: image, releve_le: 2026-12-09,
+     note: "lu sur l'image ; EBS/91/133 donnait 62,5 en programme (« Prog. »), non retenu"}

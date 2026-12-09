@@ -158,10 +158,10 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "df98ba0dc15c8f9479e36eb83761d77a9569fa94",
+   "empreinte": "c18d55e4c3402fa9d04a76ee860444fd0cd9c584",
    "figures": 1,
-   "mots_prose": 1795,
-   "n_cellules": 66,
+   "mots_prose": 1990,
+   "n_cellules": 102,
    "titres": [
     "Table des matières",
     "1 L'impôt sur le revenu",

@@ -1,6 +1,7 @@
 # Catalogue des séries macro de la Côte d'Ivoire. Validé par socle.serie.charger_catalogue().
 # Chaque série pointe vers sa source et porte ses réserves. Couvre toutes les séries en cache
-# (data/seriescache/ : ci-pib-nominal.csv, ci-pib-nominal-{eden-long,wdi,weo}.csv, ci-recettes-fiscales.csv, ci-tofe-recettes.csv, ci-commerce-exterieur.csv, ci-ipc.csv).
+# (data/seriescache/ : ci-pib-nominal.csv, ci-pib-nominal-{eden-long,wdi,weo}.csv, ci-recettes-fiscales.csv, ci-tofe-recettes.csv, ci-commerce-exterieur.csv, ci-ipc.csv ;
+# relevés documentaires data/releves/ → ci-ir-personnes-1981-1985.csv, ci-its-cns-igr-1987-1991.csv).
 
 - id: ci.pib_nominal
   titre: PIB nominal (base 2015)
@@ -146,3 +147,32 @@
       consulte_le: 2026-12-04
   caveats:
     - 'Snapshot data/seriescache/ci-pib-nominal-weo.csv. 1980-2024 (prévisions exclues). Seule série sans saut sur 1980-2024 : avant 1990, rétropolation FMI de la base 2015 (1989 : 4 303 contre 3 110 dans EDEN) ; ensuite proche d''EDEN base 2015.'
+
+- id: ci.ir_personnes_1981_1985
+  titre: Impôt sur le revenu des personnes physiques (FMI, « Individual »), 1981-1985
+  unite: milliards FCFA
+  perimetre: Côte d'Ivoire, recettes de l'État (ligne « Individual » des impôts sur le revenu et les bénéfices)
+  frequence: A
+  sources:
+    - nom: FMI, SM/86/128, Côte d'Ivoire - Recent Economic Developments, 10/06/1986, tabl. XXVIII « Summary of Revenue, 1981-85 », p. 129 du PDF (fiche archivescatalog.imf.org 125080507)
+      url: https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/96460.PDF
+      consulte_le: 2026-12-09
+  caveats:
+    - 'Relevé documentaire : data/releves/ci-ir-personnes-1981-1985.yml (socle-releves), cache data/seriescache/ci-ir-personnes-1981-1985.csv. Valeurs lues sur l''image de la page (2026-12-09), tableau en millions de FCFA converti en milliards ; 1985 provisoire.'
+    - 'Périmètre distinct de ci.its_cns_igr_1987_1991 (« Personal income (ITS/CNS/IGR) ») : deux séries, non raccordées ; 1986 manque (trou laissé tel).'
+
+- id: ci.its_cns_igr_1987_1991
+  titre: Impôts sur le revenu des personnes (ITS, CNS, IGR) (FMI, « Personal income »), 1987-1991
+  unite: milliards FCFA
+  perimetre: Côte d'Ivoire, recettes fiscales de l'administration centrale (ligne « Personal income (ITS/CNS/IGR) » des impôts directs)
+  frequence: A
+  sources:
+    - nom: FMI, SM/92/224, Côte d'Ivoire - Recent Economic Developments, 23/12/1992, tabl. 20 « Central Government Tax Revenue, 1987-91 », p. 77 du PDF (fiche 125104102)
+      url: https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/79975.PDF
+      consulte_le: 2026-12-09
+    - nom: Contrôle croisé, FMI, EBS/91/133, Staff Report 1991, 14/08/1991, tabl. 7, p. 22 du PDF (fiche 125101020) ; 1988-1990 identiques
+      url: https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/84241.PDF
+      consulte_le: 2026-12-09
+  caveats:
+    - 'Relevé documentaire : data/releves/ci-its-cns-igr-1987-1991.yml (socle-releves), cache data/seriescache/ci-its-cns-igr-1987-1991.csv. Valeurs lues sur l''image de la page (2026-12-09), couche texte concordante.'
+    - 'Périmètre distinct de ci.ir_personnes_1981_1985 ; le plan (plan-macro.yml) les met bout à bout avec une rupture marquée en 1987.'

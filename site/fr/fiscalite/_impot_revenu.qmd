@@ -144,7 +144,24 @@ Dans le cadre macro-économique, l'ITS est une **recette fiscale** rattachée à
 les [prélèvements obligatoires](#g-prelevements-obligatoires) ; leur poids dans le PIB est
 présenté dans l'[annexe comptes nationaux](_annexe_comptes_nation.html).
 
-::: {.callout-note title="Rendement à reconstituer"}
+Les rapports du Fonds monétaire international donnent le produit des impôts sur le revenu des
+personnes pour 1981-1985 (ligne « Individual » du résumé des recettes) et pour 1987-1991 (ligne
+« Personal income (ITS/CNS/IGR) » des impôts directs). Les deux lignes n'ont pas le même
+périmètre : elles sont présentées bout à bout, sans raccord, avec une rupture en 1987 ; 1986
+manque. Le ratio au PIB n'est donné que pour 1990-1991, années où commence la série du PIB en
+base 2015.
+
+```{python}
+#| output: asis
+from socle import plan as socle_plan
+from socle.quarto import racine as _racine
+Markdown(socle_plan.rendement_md(socle_plan.charger(_racine() / "plan-macro.yml"), "impot-revenu",
+                                 dossier=_racine() / "data" / "seriescache", avertir=False,
+                                 legende="Rendement des impôts sur le revenu des personnes, "
+                                         "1981-1991"))
+```
+
+::: {.callout-note title="Rendement récent à reconstituer"}
 La ligne « Impôts directs » est **nulle** (0,000) dans le TOFE détaillé de la BCEAO (base EDEN)
 pour 2018-2022 : le rendement propre de l'ITS n'y est pas isolable [@bceaoeden]. Il reste **à
 reconstituer** depuis une autre source (annuaires DGI, lois de règlement).

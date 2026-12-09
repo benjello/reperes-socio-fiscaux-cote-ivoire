@@ -20,8 +20,12 @@ rattachements:
     libelle: Impôt sur les traitements et salaires
     ligne_tofe: Impots directs
     # a_reconstituer : la ligne « Impots directs » est nulle (0,000) dans le TOFE BCEAO EDEN
-    # 2018-2022 ; le rendement de l'ITS n'y est pas isolé. Pas de snapshot.
-    serie_rendement:
+    # 2018-2022 ; le rendement de l'ITS n'y est pas isolé.
+    # 1981-1991 : deux relevés documentaires du FMI (data/releves/, socle-releves), de périmètres
+    # différents, mis bout à bout (segments ; rupture marquée d'office en 1987, 1986 manque).
+    # Exige un socle qui accepte une liste (serie_rendement en segments).
+    serie_rendement: [ci-ir-personnes-1981-1985, ci-its-cns-igr-1987-1991]
+    libelles: {rendement: Impôts sur le revenu des personnes}
 
   - ref: tva
     categorie: recette_fiscale

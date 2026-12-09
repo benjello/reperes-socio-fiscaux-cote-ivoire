@@ -339,7 +339,7 @@ Comment lire cette figure
 <div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
 <p><a href="figdata/ir-bareme.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_ad1c33f6_4cb9_41c6_a556_1b3d2d7601b7" hidden="hidden">
+<table id="itables_38b161ad_3430_4f6c_a560_c732f48375d4" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -405,7 +405,7 @@ Comment lire cette figure
     </tr>
   </tbody>
 </table>
-<div id="itables_ad1c33f6_4cb9_41c6_a556_1b3d2d7601b7_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_38b161ad_3430_4f6c_a560_c732f48375d4_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Tranche (FCFA/mois)</th>
       <th style="border:1px solid #ddd;padding:8px">Seuil (FCFA/mois)</th>
       <th style="border:1px solid #ddd;padding:8px">Taux marginal (%)</th>
@@ -416,12 +416,12 @@ Comment lire cette figure
 <tr><td style="border:1px solid #ddd;padding:8px">de 800 000 à 2 400 000 FCFA</td><td style="border:1px solid #ddd;padding:8px">800000</td><td style="border:1px solid #ddd;padding:8px">24.0</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">de 2 400 000 à 8 000 000 FCFA</td><td style="border:1px solid #ddd;padding:8px">2400000</td><td style="border:1px solid #ddd;padding:8px">28.0</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">au-delà de 8 000 000 FCFA</td><td style="border:1px solid #ddd;padding:8px">8000000</td><td style="border:1px solid #ddd;padding:8px">32.0</td></tr>
-</tbody></table></div><script>document.getElementById("itables_ad1c33f6_4cb9_41c6_a556_1b3d2d7601b7")?.removeAttribute("hidden");document.getElementById("itables_ad1c33f6_4cb9_41c6_a556_1b3d2d7601b7_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_38b161ad_3430_4f6c_a560_c732f48375d4")?.removeAttribute("hidden");document.getElementById("itables_38b161ad_3430_4f6c_a560_c732f48375d4_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_ad1c33f6_4cb9_41c6_a556_1b3d2d7601b7:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_38b161ad_3430_4f6c_a560_c732f48375d4:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -542,13 +542,110 @@ Tableau&nbsp;1.1&nbsp;— Impôt mensuel dû selon le revenu mensuel imposable (
 <section id="le-rendement" class="level2" data-number="1.5">
 <h2 data-number="1.5" class="anchored" data-anchor-id="le-rendement"><span class="header-section-number">1.5</span> Le rendement</h2>
 <p>Dans le cadre macro-économique, l’ITS est une <strong>recette fiscale</strong> rattachée à la ligne <strong>« Impôts directs »</strong> du <a href="_glossaire.html#g-tofe">TOFE</a>. Avec les cotisations, les recettes fiscales forment les <a href="_glossaire.html#g-prelevements-obligatoires">prélèvements obligatoires</a> ; leur poids dans le PIB est présenté dans l’<a href="_annexe_comptes_nation.html">annexe comptes nationaux</a>.</p>
-<div class="callout callout-style-default callout-note callout-titled" title="Rendement à reconstituer">
+<p>Les rapports du Fonds monétaire international donnent le produit des impôts sur le revenu des personnes pour 1981-1985 (ligne « Individual » du résumé des recettes) et pour 1987-1991 (ligne « Personal income (ITS/CNS/IGR) » des impôts directs). Les deux lignes n’ont pas le même périmètre : elles sont présentées bout à bout, sans raccord, avec une rupture en 1987 ; 1986 manque. Le ratio au PIB n’est donné que pour 1990-1991, années où commence la série du PIB en base 2015.</p>
+<div id="tbl-rendement-impot-revenu" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-rendement-impot-revenu-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tableau&nbsp;1.2&nbsp;— Rendement des impôts sur le revenu des personnes, 1981-1991
+</figcaption>
+<div aria-describedby="tbl-rendement-impot-revenu-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 26%">
+<col style="width: 26%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Année</th>
+<th style="text-align: right;">Impôts sur le revenu des personnes, prix courants (Md FCFA)</th>
+<th style="text-align: right;">Impôts sur le revenu des personnes, aux prix de 2024 (Md FCFA)</th>
+<th style="text-align: right;">En % du PIB</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1981</td>
+<td style="text-align: right;">38,9</td>
+<td style="text-align: right;">168,7</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td>1982</td>
+<td style="text-align: right;">46,2</td>
+<td style="text-align: right;">186,6</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td>1983</td>
+<td style="text-align: right;">55,4</td>
+<td style="text-align: right;">211,2</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td>1984</td>
+<td style="text-align: right;">53,4</td>
+<td style="text-align: right;">195,1</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td>1985</td>
+<td style="text-align: right;">51,9</td>
+<td style="text-align: right;">186,3</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td>1987<sup>a</sup></td>
+<td style="text-align: right;">58,2</td>
+<td style="text-align: right;">182,8</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td>1988</td>
+<td style="text-align: right;">58,6</td>
+<td style="text-align: right;">172,1</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td>1989</td>
+<td style="text-align: right;">55,2</td>
+<td style="text-align: right;">160,5</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td>1990</td>
+<td style="text-align: right;">64,2</td>
+<td style="text-align: right;">188,1</td>
+<td style="text-align: right;">1,7</td>
+</tr>
+<tr class="even">
+<td>1991</td>
+<td style="text-align: right;">58,5</td>
+<td style="text-align: right;">168,5</td>
+<td style="text-align: right;">1,4</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Note de lecture : les montants en monnaie constante, les parts et les ratios au PIB sont calculés, non observés ; un ratio n’est donné que l’année où ses deux séries existent.</p>
+<p><sup>a</sup> Rupture de série en 1987 : changement de périmètre : Impôts sur le revenu des personnes (ITS, CNS, IGR) (FMI, « Personal income »).</p>
+<p>Sources :</p>
+<ul>
+<li>FMI, SM/86/128, Côte d’Ivoire : Recent Economic Developments, 1986, tabl. XXVIII, p.&nbsp;129 (années 1981-1985)</li>
+<li>FMI, SM/92/224, Côte d’Ivoire : Recent Economic Developments, 1992, tabl. 20, p.&nbsp;77 (années 1987-1991)</li>
+<li>BCEAO EDEN via DBnomics (millésime 2025-03-19) (années 1990-1991)</li>
+<li>BCEAO, EDEN (tableau A_5, IHPC annuel), via DBnomics (BCEAO/IHPC, série AAASR3017A0BP, indexée 2025-03-19) (années 1981-1985, 1987-1991)</li>
+</ul>
+<div class="callout callout-style-default callout-note callout-titled" title="Rendement récent à reconstituer">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Rendement à reconstituer
+Rendement récent à reconstituer
 </div>
 </div>
 <div class="callout-body-container callout-body">
