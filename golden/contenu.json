@@ -158,20 +158,21 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "f6effb9100c6898a5aa13b1ee06898c2ca87d018",
-   "figures": 2,
-   "mots_prose": 2539,
-   "n_cellules": 161,
+   "empreinte": "d4d82a722424b732112254c7a50af7150bcd3f2f",
+   "figures": 3,
+   "mots_prose": 3081,
+   "n_cellules": 851,
    "titres": [
     "Table des matières",
     "1 L'impôt sur le revenu",
     "1.1 Avant la réforme : trois impôts cédulaires superposés",
     "1.2 Les barèmes d'avant la réforme",
-    "1.3 Le barème progressif (depuis 2024)",
-    "1.4 Quelques montants",
-    "1.5 Ce que la réforme a changé",
-    "1.6 Le rendement",
-    "1.7 Continuités et ruptures",
+    "1.3 L'IGR année par année, en FCFA constants",
+    "1.4 Le barème progressif (depuis 2024)",
+    "1.5 Quelques montants",
+    "1.6 Ce que la réforme a changé",
+    "1.7 Le rendement",
+    "1.8 Continuités et ruptures",
     "Base législative"
    ]
   },

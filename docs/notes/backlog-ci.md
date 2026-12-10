@@ -284,8 +284,11 @@ Reports (documentaliste) — ancres `<!-- RECHERCHE … -->` du chapitre :
   173,1 Md) — chiffres repérés, non vérifiés ni publiés ; compléter par lois de règlement / DGI ;
   puis figure budgétaire, part du PIB base 2015.
 - Population couverte : nombre d'actes enregistrés par catégorie (statistiques DGI).
-- Indice des prix à la consommation (INS / ANStat) pour les montants en FCFA constants (droit fixe,
-  abattement successoral, seuils du barème) : aucun indice dans le dépôt (TODO dans le chapitre).
+- Indice des prix à la consommation pour les montants en FCFA constants : l'IHPC de la BCEAO
+  (`ci-ipc`, 1971-2024) sert au barème de l'IGR année par année, 1979-2023 (2026-12-09,
+  `socle.bareme_reel`, @fig-ir-igr-annuel). Restent en FCFA courants : droit fixe, abattement
+  successoral. À vérifier dans `ci-ipc` : recul de 68,4 à 63,6 en 1997 et 66,5 en 1998 comme en 1999
+  (la Banque mondiale donne une hausse en 1997) — comparer EDEN et l'INS avant de s'y fier.
 
 Reports (bibliographe / dépôt) :
 - `dgi2024impotstaxes` : la clé dit 2024, le document à l'URL est l'édition 2025 (Word du
